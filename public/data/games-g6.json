@@ -1,0 +1,26 @@
+[
+  {
+    "id": "memory-match",
+    "title": "Memory Match",
+    "description": "Match the pairs!",
+    "icon": "brain",
+    "color": "from-primary to-accent",
+    "xpReward": 100
+  },
+  {
+    "id": "math-speed",
+    "title": "Math Speed Challenge",
+    "description": "Solve quick math problems.",
+    "icon": "calculator",
+    "color": "from-chart-1 to-chart-2",
+    "xpReward": 150
+  },
+  {
+    "id": "pattern-recognition",
+    "title": "Pattern Recognition",
+    "description": "Find the missing piece.",
+    "icon": "puzzle",
+    "color": "from-chart-4 to-chart-5",
+    "xpReward": 120
+  }
+]

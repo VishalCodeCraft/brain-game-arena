@@ -1,0 +1,20 @@
+[
+  {
+    "id": "math",
+    "name": "Basic Math",
+    "icon": "calculator",
+    "color": "from-chart-1 to-chart-2"
+  },
+  {
+    "id": "english",
+    "name": "Grammar & Words",
+    "icon": "book",
+    "color": "from-chart-3 to-chart-4"
+  },
+  {
+    "id": "logic",
+    "name": "Simple Puzzles",
+    "icon": "puzzle",
+    "color": "from-chart-5 to-primary"
+  }
+]

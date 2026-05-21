@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "science-g1-0",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-1",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Sunlight and Water",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-2",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Gold",
+      "Helium",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-3",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-4",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-5",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-6",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Soda",
+      "Darkness",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-7",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Gold",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-8",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "6",
+      "10",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-9",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Magic",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-10",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-11",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-12",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Helium",
+      "Oxygen",
+      "Gold",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-13",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-14",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Magic",
+      "Gravity",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-15",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-16",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Soda",
+      "Darkness",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-17",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Helium",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-18",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-19",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Friction",
+      "Magnetism",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-20",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Mercury",
+      "Venus",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-21",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Soda",
+      "Fire",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-22",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Water",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-23",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-24",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Friction",
+      "Gravity",
+      "Magic",
+      "Magnetism"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-25",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Mercury",
+      "Venus",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-26",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Sunlight and Water",
+      "Darkness",
+      "Soda"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-27",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Gold",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-28",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-29",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Friction",
+      "Magnetism",
+      "Gravity"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-30",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-31",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Soda",
+      "Darkness",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-32",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Gold",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-33",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "10",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-34",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-35",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-36",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Soda",
+      "Fire",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-37",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Helium",
+      "Oxygen",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-38",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "6",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-39",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magic",
+      "Magnetism",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-40",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Earth",
+      "Mars",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-41",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Soda",
+      "Darkness",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-42",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Helium",
+      "Gold",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-43",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-44",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Gravity",
+      "Magnetism",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-45",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Venus",
+      "Mars",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-46",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Soda",
+      "Sunlight and Water",
+      "Darkness",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-47",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Water",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-48",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "6",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-49",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-50",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-51",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-52",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Helium",
+      "Oxygen",
+      "Gold",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-53",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-54",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-55",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-56",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Darkness",
+      "Fire",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-57",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Helium",
+      "Oxygen",
+      "Gold",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-58",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "8",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-59",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-60",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-61",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Soda",
+      "Sunlight and Water",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-62",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Oxygen",
+      "Water",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-63",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "10",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-64",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Friction",
+      "Magnetism",
+      "Gravity"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-65",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-66",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Darkness",
+      "Soda",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-67",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Oxygen",
+      "Water",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-68",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-69",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Magic",
+      "Gravity",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-70",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Venus",
+      "Mercury",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-71",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Sunlight and Water",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-72",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Oxygen",
+      "Water",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-73",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-74",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Magic",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-75",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-76",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Darkness",
+      "Soda",
+      "Fire",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-77",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-78",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-79",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Friction",
+      "Magic",
+      "Magnetism"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-80",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Earth",
+      "Venus",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-81",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Sunlight and Water",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-82",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Helium",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-83",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-84",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Magnetism",
+      "Gravity",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-85",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Earth",
+      "Venus"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-86",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-87",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Helium",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-88",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "8",
+      "10",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-89",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Gravity",
+      "Friction",
+      "Magnetism"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-90",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-91",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Soda",
+      "Fire",
+      "Sunlight and Water",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-92",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Helium",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-93",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "10",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-94",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Friction",
+      "Magnetism",
+      "Gravity",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-95",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Earth",
+      "Venus"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-96",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Fire",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-97",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-98",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-99",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Magic",
+      "Friction",
+      "Gravity"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-100",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-101",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Sunlight and Water",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-102",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-103",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "8",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-104",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Friction",
+      "Magic",
+      "Gravity",
+      "Magnetism"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-105",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-106",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Darkness",
+      "Soda",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-107",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Helium",
+      "Water",
+      "Gold",
+      "Oxygen"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-108",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "6",
+      "10",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-109",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-110",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-111",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Fire",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-112",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Helium",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-113",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-114",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Friction",
+      "Gravity",
+      "Magnetism",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-115",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-116",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-117",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-118",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-119",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-120",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Mercury",
+      "Venus"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-121",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Fire",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-122",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Oxygen",
+      "Water",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-123",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "10",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-124",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Magnetism",
+      "Friction",
+      "Gravity"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-125",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-126",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-127",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Water",
+      "Gold",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-128",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "6",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-129",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magic",
+      "Friction",
+      "Magnetism"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-130",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-131",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Fire",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-132",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Helium",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-133",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-134",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Magic",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-135",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-136",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Darkness",
+      "Sunlight and Water",
+      "Soda",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-137",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-138",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-139",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-140",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-141",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Soda",
+      "Darkness",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-142",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-143",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-144",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Friction",
+      "Magic",
+      "Magnetism",
+      "Gravity"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-145",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Mercury",
+      "Venus"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-146",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Soda",
+      "Sunlight and Water",
+      "Darkness",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-147",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Helium",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-148",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-149",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magic",
+      "Friction",
+      "Magnetism"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-150",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-151",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-152",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Water",
+      "Helium",
+      "Oxygen"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-153",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-154",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Magic",
+      "Friction",
+      "Gravity"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-155",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Mercury",
+      "Venus"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-156",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-157",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Helium",
+      "Oxygen",
+      "Water",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-158",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-159",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Friction",
+      "Magnetism",
+      "Gravity",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-160",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-161",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Fire",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-162",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Gold",
+      "Helium",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-163",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-164",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Friction",
+      "Gravity",
+      "Magnetism",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-165",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-166",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-167",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-168",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "6",
+      "10",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-169",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Gravity",
+      "Magnetism",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-170",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-171",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Sunlight and Water",
+      "Darkness",
+      "Soda"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-172",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Gold",
+      "Helium",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-173",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-174",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Magic",
+      "Gravity",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-175",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-176",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Soda",
+      "Fire",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-177",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-178",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "8",
+      "10",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-179",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-180",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-181",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Darkness",
+      "Sunlight and Water",
+      "Soda",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-182",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Water",
+      "Gold",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-183",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "6",
+      "10",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-184",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Magic",
+      "Gravity",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-185",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-186",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Darkness",
+      "Soda",
+      "Sunlight and Water",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-187",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-188",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "8",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-189",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Magic",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-190",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-191",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Fire",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-192",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Gold",
+      "Oxygen",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-193",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-194",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Friction",
+      "Magnetism",
+      "Gravity"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  },
+  {
+    "id": "science-g1-195",
+    "question": "(Level 1) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer in science."
+  },
+  {
+    "id": "science-g1-196",
+    "question": "(Level 1) What do plants need to grow?",
+    "options": [
+      "Darkness",
+      "Soda",
+      "Fire",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-197",
+    "question": "(Level 1) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer in science."
+  },
+  {
+    "id": "science-g1-198",
+    "question": "(Level 1) How many legs does a spider have?",
+    "options": [
+      "4",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 is the correct answer in science."
+  },
+  {
+    "id": "science-g1-199",
+    "question": "(Level 1) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer in science."
+  }
+]

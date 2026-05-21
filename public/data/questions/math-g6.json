@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "math-g6-0",
+    "question": "What is 17 - 8?",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The answer is 9."
+  },
+  {
+    "id": "math-g6-1",
+    "question": "What is 60 + 27?",
+    "options": [
+      "89",
+      "86",
+      "88",
+      "87"
+    ],
+    "correctAnswer": "87",
+    "explanation": "The answer is 87."
+  },
+  {
+    "id": "math-g6-2",
+    "question": "What is 57 - 10?",
+    "options": [
+      "47",
+      "48",
+      "49",
+      "46"
+    ],
+    "correctAnswer": "47",
+    "explanation": "The answer is 47."
+  },
+  {
+    "id": "math-g6-3",
+    "question": "What is 18 + 58?",
+    "options": [
+      "76",
+      "78",
+      "77",
+      "75"
+    ],
+    "correctAnswer": "76",
+    "explanation": "The answer is 76."
+  },
+  {
+    "id": "math-g6-4",
+    "question": "What is 5 + 24?",
+    "options": [
+      "31",
+      "28",
+      "30",
+      "29"
+    ],
+    "correctAnswer": "29",
+    "explanation": "The answer is 29."
+  },
+  {
+    "id": "math-g6-5",
+    "question": "What is 47 + 8?",
+    "options": [
+      "57",
+      "54",
+      "56",
+      "55"
+    ],
+    "correctAnswer": "55",
+    "explanation": "The answer is 55."
+  },
+  {
+    "id": "math-g6-6",
+    "question": "What is 48 - 42?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The answer is 6."
+  },
+  {
+    "id": "math-g6-7",
+    "question": "What is 35 - 12?",
+    "options": [
+      "24",
+      "23",
+      "25",
+      "22"
+    ],
+    "correctAnswer": "23",
+    "explanation": "The answer is 23."
+  },
+  {
+    "id": "math-g6-8",
+    "question": "What is 4 + 3?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The answer is 7."
+  },
+  {
+    "id": "math-g6-9",
+    "question": "What is 40 + 46?",
+    "options": [
+      "86",
+      "87",
+      "88",
+      "85"
+    ],
+    "correctAnswer": "86",
+    "explanation": "The answer is 86."
+  },
+  {
+    "id": "math-g6-10",
+    "question": "What is 7 + 38?",
+    "options": [
+      "47",
+      "45",
+      "46",
+      "44"
+    ],
+    "correctAnswer": "45",
+    "explanation": "The answer is 45."
+  },
+  {
+    "id": "math-g6-11",
+    "question": "What is 53 - 5?",
+    "options": [
+      "47",
+      "49",
+      "48",
+      "50"
+    ],
+    "correctAnswer": "48",
+    "explanation": "The answer is 48."
+  },
+  {
+    "id": "math-g6-12",
+    "question": "What is 31 - 3?",
+    "options": [
+      "29",
+      "28",
+      "27",
+      "30"
+    ],
+    "correctAnswer": "28",
+    "explanation": "The answer is 28."
+  },
+  {
+    "id": "math-g6-13",
+    "question": "What is 43 - 40?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The answer is 3."
+  },
+  {
+    "id": "math-g6-14",
+    "question": "What is 29 - 2?",
+    "options": [
+      "28",
+      "27",
+      "29",
+      "26"
+    ],
+    "correctAnswer": "27",
+    "explanation": "The answer is 27."
+  },
+  {
+    "id": "math-g6-15",
+    "question": "What is 2 + 19?",
+    "options": [
+      "22",
+      "21",
+      "20",
+      "23"
+    ],
+    "correctAnswer": "21",
+    "explanation": "The answer is 21."
+  },
+  {
+    "id": "math-g6-16",
+    "question": "What is 47 - 43?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-17",
+    "question": "What is 56 - 9?",
+    "options": [
+      "46",
+      "48",
+      "47",
+      "49"
+    ],
+    "correctAnswer": "47",
+    "explanation": "The answer is 47."
+  },
+  {
+    "id": "math-g6-18",
+    "question": "What is 50 - 21?",
+    "options": [
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "correctAnswer": "29",
+    "explanation": "The answer is 29."
+  },
+  {
+    "id": "math-g6-19",
+    "question": "What is 42 - 31?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The answer is 11."
+  },
+  {
+    "id": "math-g6-20",
+    "question": "What is 48 - 14?",
+    "options": [
+      "36",
+      "33",
+      "35",
+      "34"
+    ],
+    "correctAnswer": "34",
+    "explanation": "The answer is 34."
+  },
+  {
+    "id": "math-g6-21",
+    "question": "What is 32 - 14?",
+    "options": [
+      "18",
+      "20",
+      "19",
+      "17"
+    ],
+    "correctAnswer": "18",
+    "explanation": "The answer is 18."
+  },
+  {
+    "id": "math-g6-22",
+    "question": "What is 3 + 48?",
+    "options": [
+      "51",
+      "52",
+      "50",
+      "53"
+    ],
+    "correctAnswer": "51",
+    "explanation": "The answer is 51."
+  },
+  {
+    "id": "math-g6-23",
+    "question": "What is 14 - 12?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The answer is 2."
+  },
+  {
+    "id": "math-g6-24",
+    "question": "What is 38 + 38?",
+    "options": [
+      "76",
+      "78",
+      "77",
+      "75"
+    ],
+    "correctAnswer": "76",
+    "explanation": "The answer is 76."
+  },
+  {
+    "id": "math-g6-25",
+    "question": "What is 31 - 23?",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The answer is 8."
+  },
+  {
+    "id": "math-g6-26",
+    "question": "What is 56 + 36?",
+    "options": [
+      "92",
+      "93",
+      "94",
+      "91"
+    ],
+    "correctAnswer": "92",
+    "explanation": "The answer is 92."
+  },
+  {
+    "id": "math-g6-27",
+    "question": "What is 17 - 13?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-28",
+    "question": "What is 33 - 3?",
+    "options": [
+      "32",
+      "30",
+      "29",
+      "31"
+    ],
+    "correctAnswer": "30",
+    "explanation": "The answer is 30."
+  },
+  {
+    "id": "math-g6-29",
+    "question": "What is 43 - 11?",
+    "options": [
+      "34",
+      "33",
+      "32",
+      "31"
+    ],
+    "correctAnswer": "32",
+    "explanation": "The answer is 32."
+  },
+  {
+    "id": "math-g6-30",
+    "question": "What is 5 + 31?",
+    "options": [
+      "35",
+      "37",
+      "38",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "explanation": "The answer is 36."
+  },
+  {
+    "id": "math-g6-31",
+    "question": "What is 58 - 8?",
+    "options": [
+      "50",
+      "51",
+      "49",
+      "52"
+    ],
+    "correctAnswer": "50",
+    "explanation": "The answer is 50."
+  },
+  {
+    "id": "math-g6-32",
+    "question": "What is 37 + 30?",
+    "options": [
+      "67",
+      "69",
+      "68",
+      "66"
+    ],
+    "correctAnswer": "67",
+    "explanation": "The answer is 67."
+  },
+  {
+    "id": "math-g6-33",
+    "question": "What is 30 + 8?",
+    "options": [
+      "37",
+      "39",
+      "38",
+      "40"
+    ],
+    "correctAnswer": "38",
+    "explanation": "The answer is 38."
+  },
+  {
+    "id": "math-g6-34",
+    "question": "What is 42 + 14?",
+    "options": [
+      "55",
+      "58",
+      "57",
+      "56"
+    ],
+    "correctAnswer": "56",
+    "explanation": "The answer is 56."
+  },
+  {
+    "id": "math-g6-35",
+    "question": "What is 28 + 26?",
+    "options": [
+      "55",
+      "56",
+      "54",
+      "53"
+    ],
+    "correctAnswer": "54",
+    "explanation": "The answer is 54."
+  },
+  {
+    "id": "math-g6-36",
+    "question": "What is 55 + 48?",
+    "options": [
+      "103",
+      "105",
+      "104",
+      "102"
+    ],
+    "correctAnswer": "103",
+    "explanation": "The answer is 103."
+  },
+  {
+    "id": "math-g6-37",
+    "question": "What is 57 - 2?",
+    "options": [
+      "55",
+      "56",
+      "54",
+      "57"
+    ],
+    "correctAnswer": "55",
+    "explanation": "The answer is 55."
+  },
+  {
+    "id": "math-g6-38",
+    "question": "What is 50 - 10?",
+    "options": [
+      "42",
+      "39",
+      "41",
+      "40"
+    ],
+    "correctAnswer": "40",
+    "explanation": "The answer is 40."
+  },
+  {
+    "id": "math-g6-39",
+    "question": "What is 48 + 27?",
+    "options": [
+      "76",
+      "74",
+      "75",
+      "77"
+    ],
+    "correctAnswer": "75",
+    "explanation": "The answer is 75."
+  },
+  {
+    "id": "math-g6-40",
+    "question": "What is 43 + 27?",
+    "options": [
+      "70",
+      "71",
+      "69",
+      "72"
+    ],
+    "correctAnswer": "70",
+    "explanation": "The answer is 70."
+  },
+  {
+    "id": "math-g6-41",
+    "question": "What is 6 + 24?",
+    "options": [
+      "30",
+      "32",
+      "31",
+      "29"
+    ],
+    "correctAnswer": "30",
+    "explanation": "The answer is 30."
+  },
+  {
+    "id": "math-g6-42",
+    "question": "What is 43 - 39?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-43",
+    "question": "What is 52 + 3?",
+    "options": [
+      "54",
+      "55",
+      "57",
+      "56"
+    ],
+    "correctAnswer": "55",
+    "explanation": "The answer is 55."
+  },
+  {
+    "id": "math-g6-44",
+    "question": "What is 28 - 28?",
+    "options": [
+      "0",
+      "1",
+      "0",
+      "2"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The answer is 0."
+  },
+  {
+    "id": "math-g6-45",
+    "question": "What is 45 - 3?",
+    "options": [
+      "43",
+      "42",
+      "41",
+      "44"
+    ],
+    "correctAnswer": "42",
+    "explanation": "The answer is 42."
+  },
+  {
+    "id": "math-g6-46",
+    "question": "What is 23 - 10?",
+    "options": [
+      "15",
+      "12",
+      "14",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The answer is 13."
+  },
+  {
+    "id": "math-g6-47",
+    "question": "What is 20 + 25?",
+    "options": [
+      "45",
+      "47",
+      "46",
+      "44"
+    ],
+    "correctAnswer": "45",
+    "explanation": "The answer is 45."
+  },
+  {
+    "id": "math-g6-48",
+    "question": "What is 36 + 60?",
+    "options": [
+      "98",
+      "96",
+      "97",
+      "95"
+    ],
+    "correctAnswer": "96",
+    "explanation": "The answer is 96."
+  },
+  {
+    "id": "math-g6-49",
+    "question": "What is 46 + 26?",
+    "options": [
+      "74",
+      "71",
+      "73",
+      "72"
+    ],
+    "correctAnswer": "72",
+    "explanation": "The answer is 72."
+  },
+  {
+    "id": "math-g6-50",
+    "question": "What is 27 + 49?",
+    "options": [
+      "75",
+      "77",
+      "78",
+      "76"
+    ],
+    "correctAnswer": "76",
+    "explanation": "The answer is 76."
+  },
+  {
+    "id": "math-g6-51",
+    "question": "What is 3 + 29?",
+    "options": [
+      "33",
+      "34",
+      "31",
+      "32"
+    ],
+    "correctAnswer": "32",
+    "explanation": "The answer is 32."
+  },
+  {
+    "id": "math-g6-52",
+    "question": "What is 53 - 35?",
+    "options": [
+      "18",
+      "20",
+      "19",
+      "17"
+    ],
+    "correctAnswer": "18",
+    "explanation": "The answer is 18."
+  },
+  {
+    "id": "math-g6-53",
+    "question": "What is 52 - 42?",
+    "options": [
+      "12",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The answer is 10."
+  },
+  {
+    "id": "math-g6-54",
+    "question": "What is 5 + 24?",
+    "options": [
+      "29",
+      "30",
+      "28",
+      "31"
+    ],
+    "correctAnswer": "29",
+    "explanation": "The answer is 29."
+  },
+  {
+    "id": "math-g6-55",
+    "question": "What is 39 - 23?",
+    "options": [
+      "18",
+      "16",
+      "17",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "The answer is 16."
+  },
+  {
+    "id": "math-g6-56",
+    "question": "What is 38 - 13?",
+    "options": [
+      "26",
+      "24",
+      "25",
+      "27"
+    ],
+    "correctAnswer": "25",
+    "explanation": "The answer is 25."
+  },
+  {
+    "id": "math-g6-57",
+    "question": "What is 41 + 1?",
+    "options": [
+      "44",
+      "42",
+      "43",
+      "41"
+    ],
+    "correctAnswer": "42",
+    "explanation": "The answer is 42."
+  },
+  {
+    "id": "math-g6-58",
+    "question": "What is 42 - 16?",
+    "options": [
+      "26",
+      "28",
+      "27",
+      "25"
+    ],
+    "correctAnswer": "26",
+    "explanation": "The answer is 26."
+  },
+  {
+    "id": "math-g6-59",
+    "question": "What is 47 - 43?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-60",
+    "question": "What is 27 - 18?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "11"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The answer is 9."
+  },
+  {
+    "id": "math-g6-61",
+    "question": "What is 32 + 30?",
+    "options": [
+      "62",
+      "63",
+      "61",
+      "64"
+    ],
+    "correctAnswer": "62",
+    "explanation": "The answer is 62."
+  },
+  {
+    "id": "math-g6-62",
+    "question": "What is 39 + 36?",
+    "options": [
+      "74",
+      "76",
+      "77",
+      "75"
+    ],
+    "correctAnswer": "75",
+    "explanation": "The answer is 75."
+  },
+  {
+    "id": "math-g6-63",
+    "question": "What is 40 + 14?",
+    "options": [
+      "53",
+      "55",
+      "56",
+      "54"
+    ],
+    "correctAnswer": "54",
+    "explanation": "The answer is 54."
+  },
+  {
+    "id": "math-g6-64",
+    "question": "What is 54 - 3?",
+    "options": [
+      "53",
+      "52",
+      "51",
+      "50"
+    ],
+    "correctAnswer": "51",
+    "explanation": "The answer is 51."
+  },
+  {
+    "id": "math-g6-65",
+    "question": "What is 34 + 51?",
+    "options": [
+      "85",
+      "86",
+      "84",
+      "87"
+    ],
+    "correctAnswer": "85",
+    "explanation": "The answer is 85."
+  },
+  {
+    "id": "math-g6-66",
+    "question": "What is 46 - 36?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "9"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The answer is 10."
+  },
+  {
+    "id": "math-g6-67",
+    "question": "What is 32 - 17?",
+    "options": [
+      "15",
+      "16",
+      "14",
+      "17"
+    ],
+    "correctAnswer": "15",
+    "explanation": "The answer is 15."
+  },
+  {
+    "id": "math-g6-68",
+    "question": "What is 39 - 17?",
+    "options": [
+      "22",
+      "23",
+      "21",
+      "24"
+    ],
+    "correctAnswer": "22",
+    "explanation": "The answer is 22."
+  },
+  {
+    "id": "math-g6-69",
+    "question": "What is 12 + 52?",
+    "options": [
+      "65",
+      "66",
+      "64",
+      "63"
+    ],
+    "correctAnswer": "64",
+    "explanation": "The answer is 64."
+  },
+  {
+    "id": "math-g6-70",
+    "question": "What is 50 - 33?",
+    "options": [
+      "17",
+      "18",
+      "16",
+      "19"
+    ],
+    "correctAnswer": "17",
+    "explanation": "The answer is 17."
+  },
+  {
+    "id": "math-g6-71",
+    "question": "What is 41 + 43?",
+    "options": [
+      "84",
+      "86",
+      "85",
+      "83"
+    ],
+    "correctAnswer": "84",
+    "explanation": "The answer is 84."
+  },
+  {
+    "id": "math-g6-72",
+    "question": "What is 18 + 51?",
+    "options": [
+      "69",
+      "70",
+      "68",
+      "71"
+    ],
+    "correctAnswer": "69",
+    "explanation": "The answer is 69."
+  },
+  {
+    "id": "math-g6-73",
+    "question": "What is 27 - 26?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The answer is 1."
+  },
+  {
+    "id": "math-g6-74",
+    "question": "What is 39 - 35?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-75",
+    "question": "What is 36 + 31?",
+    "options": [
+      "67",
+      "68",
+      "66",
+      "69"
+    ],
+    "correctAnswer": "67",
+    "explanation": "The answer is 67."
+  },
+  {
+    "id": "math-g6-76",
+    "question": "What is 29 - 17?",
+    "options": [
+      "13",
+      "14",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The answer is 12."
+  },
+  {
+    "id": "math-g6-77",
+    "question": "What is 37 + 56?",
+    "options": [
+      "95",
+      "92",
+      "94",
+      "93"
+    ],
+    "correctAnswer": "93",
+    "explanation": "The answer is 93."
+  },
+  {
+    "id": "math-g6-78",
+    "question": "What is 22 + 60?",
+    "options": [
+      "84",
+      "82",
+      "83",
+      "81"
+    ],
+    "correctAnswer": "82",
+    "explanation": "The answer is 82."
+  },
+  {
+    "id": "math-g6-79",
+    "question": "What is 22 + 39?",
+    "options": [
+      "62",
+      "63",
+      "60",
+      "61"
+    ],
+    "correctAnswer": "61",
+    "explanation": "The answer is 61."
+  },
+  {
+    "id": "math-g6-80",
+    "question": "What is 39 - 22?",
+    "options": [
+      "18",
+      "17",
+      "19",
+      "16"
+    ],
+    "correctAnswer": "17",
+    "explanation": "The answer is 17."
+  },
+  {
+    "id": "math-g6-81",
+    "question": "What is 31 + 31?",
+    "options": [
+      "62",
+      "63",
+      "61",
+      "64"
+    ],
+    "correctAnswer": "62",
+    "explanation": "The answer is 62."
+  },
+  {
+    "id": "math-g6-82",
+    "question": "What is 39 - 37?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The answer is 2."
+  },
+  {
+    "id": "math-g6-83",
+    "question": "What is 37 + 54?",
+    "options": [
+      "91",
+      "90",
+      "93",
+      "92"
+    ],
+    "correctAnswer": "91",
+    "explanation": "The answer is 91."
+  },
+  {
+    "id": "math-g6-84",
+    "question": "What is 50 + 41?",
+    "options": [
+      "92",
+      "91",
+      "90",
+      "93"
+    ],
+    "correctAnswer": "91",
+    "explanation": "The answer is 91."
+  },
+  {
+    "id": "math-g6-85",
+    "question": "What is 5 + 7?",
+    "options": [
+      "12",
+      "14",
+      "13",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The answer is 12."
+  },
+  {
+    "id": "math-g6-86",
+    "question": "What is 6 + 4?",
+    "options": [
+      "10",
+      "9",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The answer is 10."
+  },
+  {
+    "id": "math-g6-87",
+    "question": "What is 59 + 49?",
+    "options": [
+      "108",
+      "107",
+      "110",
+      "109"
+    ],
+    "correctAnswer": "108",
+    "explanation": "The answer is 108."
+  },
+  {
+    "id": "math-g6-88",
+    "question": "What is 21 - 15?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The answer is 6."
+  },
+  {
+    "id": "math-g6-89",
+    "question": "What is 58 - 10?",
+    "options": [
+      "48",
+      "50",
+      "49",
+      "47"
+    ],
+    "correctAnswer": "48",
+    "explanation": "The answer is 48."
+  },
+  {
+    "id": "math-g6-90",
+    "question": "What is 23 - 23?",
+    "options": [
+      "0",
+      "1",
+      "0",
+      "2"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The answer is 0."
+  },
+  {
+    "id": "math-g6-91",
+    "question": "What is 10 + 39?",
+    "options": [
+      "48",
+      "51",
+      "50",
+      "49"
+    ],
+    "correctAnswer": "49",
+    "explanation": "The answer is 49."
+  },
+  {
+    "id": "math-g6-92",
+    "question": "What is 27 + 26?",
+    "options": [
+      "53",
+      "52",
+      "54",
+      "55"
+    ],
+    "correctAnswer": "53",
+    "explanation": "The answer is 53."
+  },
+  {
+    "id": "math-g6-93",
+    "question": "What is 41 + 8?",
+    "options": [
+      "50",
+      "49",
+      "48",
+      "51"
+    ],
+    "correctAnswer": "49",
+    "explanation": "The answer is 49."
+  },
+  {
+    "id": "math-g6-94",
+    "question": "What is 55 - 49?",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The answer is 6."
+  },
+  {
+    "id": "math-g6-95",
+    "question": "What is 43 + 47?",
+    "options": [
+      "92",
+      "90",
+      "91",
+      "89"
+    ],
+    "correctAnswer": "90",
+    "explanation": "The answer is 90."
+  },
+  {
+    "id": "math-g6-96",
+    "question": "What is 43 - 8?",
+    "options": [
+      "35",
+      "34",
+      "36",
+      "37"
+    ],
+    "correctAnswer": "35",
+    "explanation": "The answer is 35."
+  },
+  {
+    "id": "math-g6-97",
+    "question": "What is 24 - 12?",
+    "options": [
+      "14",
+      "11",
+      "13",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The answer is 12."
+  },
+  {
+    "id": "math-g6-98",
+    "question": "What is 60 + 53?",
+    "options": [
+      "114",
+      "113",
+      "112",
+      "115"
+    ],
+    "correctAnswer": "113",
+    "explanation": "The answer is 113."
+  },
+  {
+    "id": "math-g6-99",
+    "question": "What is 14 - 3?",
+    "options": [
+      "11",
+      "12",
+      "10",
+      "13"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The answer is 11."
+  },
+  {
+    "id": "math-g6-100",
+    "question": "What is 15 + 25?",
+    "options": [
+      "40",
+      "41",
+      "39",
+      "42"
+    ],
+    "correctAnswer": "40",
+    "explanation": "The answer is 40."
+  },
+  {
+    "id": "math-g6-101",
+    "question": "What is 11 + 46?",
+    "options": [
+      "59",
+      "56",
+      "58",
+      "57"
+    ],
+    "correctAnswer": "57",
+    "explanation": "The answer is 57."
+  },
+  {
+    "id": "math-g6-102",
+    "question": "What is 36 - 23?",
+    "options": [
+      "13",
+      "14",
+      "12",
+      "15"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The answer is 13."
+  },
+  {
+    "id": "math-g6-103",
+    "question": "What is 54 - 21?",
+    "options": [
+      "33",
+      "35",
+      "34",
+      "32"
+    ],
+    "correctAnswer": "33",
+    "explanation": "The answer is 33."
+  },
+  {
+    "id": "math-g6-104",
+    "question": "What is 37 - 33?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-105",
+    "question": "What is 15 + 16?",
+    "options": [
+      "31",
+      "32",
+      "30",
+      "33"
+    ],
+    "correctAnswer": "31",
+    "explanation": "The answer is 31."
+  },
+  {
+    "id": "math-g6-106",
+    "question": "What is 34 - 26?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The answer is 8."
+  },
+  {
+    "id": "math-g6-107",
+    "question": "What is 51 + 27?",
+    "options": [
+      "80",
+      "78",
+      "79",
+      "77"
+    ],
+    "correctAnswer": "78",
+    "explanation": "The answer is 78."
+  },
+  {
+    "id": "math-g6-108",
+    "question": "What is 29 - 24?",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The answer is 5."
+  },
+  {
+    "id": "math-g6-109",
+    "question": "What is 19 + 2?",
+    "options": [
+      "21",
+      "22",
+      "23",
+      "20"
+    ],
+    "correctAnswer": "21",
+    "explanation": "The answer is 21."
+  },
+  {
+    "id": "math-g6-110",
+    "question": "What is 50 + 52?",
+    "options": [
+      "103",
+      "102",
+      "104",
+      "101"
+    ],
+    "correctAnswer": "102",
+    "explanation": "The answer is 102."
+  },
+  {
+    "id": "math-g6-111",
+    "question": "What is 51 - 22?",
+    "options": [
+      "31",
+      "29",
+      "30",
+      "28"
+    ],
+    "correctAnswer": "29",
+    "explanation": "The answer is 29."
+  },
+  {
+    "id": "math-g6-112",
+    "question": "What is 39 - 5?",
+    "options": [
+      "34",
+      "35",
+      "36",
+      "33"
+    ],
+    "correctAnswer": "34",
+    "explanation": "The answer is 34."
+  },
+  {
+    "id": "math-g6-113",
+    "question": "What is 58 - 12?",
+    "options": [
+      "47",
+      "46",
+      "45",
+      "48"
+    ],
+    "correctAnswer": "46",
+    "explanation": "The answer is 46."
+  },
+  {
+    "id": "math-g6-114",
+    "question": "What is 54 - 36?",
+    "options": [
+      "18",
+      "20",
+      "19",
+      "17"
+    ],
+    "correctAnswer": "18",
+    "explanation": "The answer is 18."
+  },
+  {
+    "id": "math-g6-115",
+    "question": "What is 41 - 10?",
+    "options": [
+      "33",
+      "30",
+      "32",
+      "31"
+    ],
+    "correctAnswer": "31",
+    "explanation": "The answer is 31."
+  },
+  {
+    "id": "math-g6-116",
+    "question": "What is 16 + 26?",
+    "options": [
+      "42",
+      "43",
+      "44",
+      "41"
+    ],
+    "correctAnswer": "42",
+    "explanation": "The answer is 42."
+  },
+  {
+    "id": "math-g6-117",
+    "question": "What is 27 - 5?",
+    "options": [
+      "21",
+      "24",
+      "22",
+      "23"
+    ],
+    "correctAnswer": "22",
+    "explanation": "The answer is 22."
+  },
+  {
+    "id": "math-g6-118",
+    "question": "What is 41 - 12?",
+    "options": [
+      "30",
+      "28",
+      "29",
+      "31"
+    ],
+    "correctAnswer": "29",
+    "explanation": "The answer is 29."
+  },
+  {
+    "id": "math-g6-119",
+    "question": "What is 56 + 41?",
+    "options": [
+      "98",
+      "97",
+      "99",
+      "96"
+    ],
+    "correctAnswer": "97",
+    "explanation": "The answer is 97."
+  },
+  {
+    "id": "math-g6-120",
+    "question": "What is 45 - 24?",
+    "options": [
+      "21",
+      "22",
+      "23",
+      "20"
+    ],
+    "correctAnswer": "21",
+    "explanation": "The answer is 21."
+  },
+  {
+    "id": "math-g6-121",
+    "question": "What is 55 + 20?",
+    "options": [
+      "75",
+      "76",
+      "74",
+      "77"
+    ],
+    "correctAnswer": "75",
+    "explanation": "The answer is 75."
+  },
+  {
+    "id": "math-g6-122",
+    "question": "What is 13 + 29?",
+    "options": [
+      "44",
+      "43",
+      "42",
+      "41"
+    ],
+    "correctAnswer": "42",
+    "explanation": "The answer is 42."
+  },
+  {
+    "id": "math-g6-123",
+    "question": "What is 56 - 2?",
+    "options": [
+      "54",
+      "55",
+      "53",
+      "56"
+    ],
+    "correctAnswer": "54",
+    "explanation": "The answer is 54."
+  },
+  {
+    "id": "math-g6-124",
+    "question": "What is 1 + 50?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "52"
+    ],
+    "correctAnswer": "51",
+    "explanation": "The answer is 51."
+  },
+  {
+    "id": "math-g6-125",
+    "question": "What is 58 + 55?",
+    "options": [
+      "113",
+      "114",
+      "112",
+      "115"
+    ],
+    "correctAnswer": "113",
+    "explanation": "The answer is 113."
+  },
+  {
+    "id": "math-g6-126",
+    "question": "What is 51 + 49?",
+    "options": [
+      "100",
+      "99",
+      "102",
+      "101"
+    ],
+    "correctAnswer": "100",
+    "explanation": "The answer is 100."
+  },
+  {
+    "id": "math-g6-127",
+    "question": "What is 34 + 56?",
+    "options": [
+      "91",
+      "89",
+      "92",
+      "90"
+    ],
+    "correctAnswer": "90",
+    "explanation": "The answer is 90."
+  },
+  {
+    "id": "math-g6-128",
+    "question": "What is 60 + 60?",
+    "options": [
+      "122",
+      "119",
+      "121",
+      "120"
+    ],
+    "correctAnswer": "120",
+    "explanation": "The answer is 120."
+  },
+  {
+    "id": "math-g6-129",
+    "question": "What is 21 + 23?",
+    "options": [
+      "45",
+      "46",
+      "44",
+      "43"
+    ],
+    "correctAnswer": "44",
+    "explanation": "The answer is 44."
+  },
+  {
+    "id": "math-g6-130",
+    "question": "What is 30 + 7?",
+    "options": [
+      "37",
+      "38",
+      "39",
+      "36"
+    ],
+    "correctAnswer": "37",
+    "explanation": "The answer is 37."
+  },
+  {
+    "id": "math-g6-131",
+    "question": "What is 42 - 29?",
+    "options": [
+      "15",
+      "12",
+      "14",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The answer is 13."
+  },
+  {
+    "id": "math-g6-132",
+    "question": "What is 45 - 24?",
+    "options": [
+      "21",
+      "22",
+      "20",
+      "23"
+    ],
+    "correctAnswer": "21",
+    "explanation": "The answer is 21."
+  },
+  {
+    "id": "math-g6-133",
+    "question": "What is 3 + 29?",
+    "options": [
+      "32",
+      "34",
+      "33",
+      "31"
+    ],
+    "correctAnswer": "32",
+    "explanation": "The answer is 32."
+  },
+  {
+    "id": "math-g6-134",
+    "question": "What is 9 + 23?",
+    "options": [
+      "31",
+      "34",
+      "33",
+      "32"
+    ],
+    "correctAnswer": "32",
+    "explanation": "The answer is 32."
+  },
+  {
+    "id": "math-g6-135",
+    "question": "What is 2 + 22?",
+    "options": [
+      "24",
+      "25",
+      "23",
+      "26"
+    ],
+    "correctAnswer": "24",
+    "explanation": "The answer is 24."
+  },
+  {
+    "id": "math-g6-136",
+    "question": "What is 40 + 44?",
+    "options": [
+      "84",
+      "86",
+      "83",
+      "85"
+    ],
+    "correctAnswer": "84",
+    "explanation": "The answer is 84."
+  },
+  {
+    "id": "math-g6-137",
+    "question": "What is 24 - 6?",
+    "options": [
+      "19",
+      "18",
+      "17",
+      "20"
+    ],
+    "correctAnswer": "18",
+    "explanation": "The answer is 18."
+  },
+  {
+    "id": "math-g6-138",
+    "question": "What is 52 + 32?",
+    "options": [
+      "84",
+      "83",
+      "85",
+      "86"
+    ],
+    "correctAnswer": "84",
+    "explanation": "The answer is 84."
+  },
+  {
+    "id": "math-g6-139",
+    "question": "What is 14 - 7?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The answer is 7."
+  },
+  {
+    "id": "math-g6-140",
+    "question": "What is 32 - 9?",
+    "options": [
+      "23",
+      "24",
+      "25",
+      "22"
+    ],
+    "correctAnswer": "23",
+    "explanation": "The answer is 23."
+  },
+  {
+    "id": "math-g6-141",
+    "question": "What is 56 + 11?",
+    "options": [
+      "69",
+      "66",
+      "68",
+      "67"
+    ],
+    "correctAnswer": "67",
+    "explanation": "The answer is 67."
+  },
+  {
+    "id": "math-g6-142",
+    "question": "What is 31 - 15?",
+    "options": [
+      "15",
+      "17",
+      "18",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "explanation": "The answer is 16."
+  },
+  {
+    "id": "math-g6-143",
+    "question": "What is 31 + 48?",
+    "options": [
+      "79",
+      "80",
+      "78",
+      "81"
+    ],
+    "correctAnswer": "79",
+    "explanation": "The answer is 79."
+  },
+  {
+    "id": "math-g6-144",
+    "question": "What is 60 - 33?",
+    "options": [
+      "27",
+      "28",
+      "26",
+      "29"
+    ],
+    "correctAnswer": "27",
+    "explanation": "The answer is 27."
+  },
+  {
+    "id": "math-g6-145",
+    "question": "What is 24 + 33?",
+    "options": [
+      "57",
+      "58",
+      "56",
+      "59"
+    ],
+    "correctAnswer": "57",
+    "explanation": "The answer is 57."
+  },
+  {
+    "id": "math-g6-146",
+    "question": "What is 50 + 43?",
+    "options": [
+      "92",
+      "95",
+      "94",
+      "93"
+    ],
+    "correctAnswer": "93",
+    "explanation": "The answer is 93."
+  },
+  {
+    "id": "math-g6-147",
+    "question": "What is 29 + 37?",
+    "options": [
+      "66",
+      "67",
+      "65",
+      "68"
+    ],
+    "correctAnswer": "66",
+    "explanation": "The answer is 66."
+  },
+  {
+    "id": "math-g6-148",
+    "question": "What is 41 - 27?",
+    "options": [
+      "16",
+      "15",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The answer is 14."
+  },
+  {
+    "id": "math-g6-149",
+    "question": "What is 24 - 24?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "0"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The answer is 0."
+  },
+  {
+    "id": "math-g6-150",
+    "question": "What is 55 - 24?",
+    "options": [
+      "32",
+      "33",
+      "30",
+      "31"
+    ],
+    "correctAnswer": "31",
+    "explanation": "The answer is 31."
+  },
+  {
+    "id": "math-g6-151",
+    "question": "What is 31 - 20?",
+    "options": [
+      "11",
+      "10",
+      "13",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The answer is 11."
+  },
+  {
+    "id": "math-g6-152",
+    "question": "What is 36 + 59?",
+    "options": [
+      "95",
+      "97",
+      "94",
+      "96"
+    ],
+    "correctAnswer": "95",
+    "explanation": "The answer is 95."
+  },
+  {
+    "id": "math-g6-153",
+    "question": "What is 51 - 40?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The answer is 11."
+  },
+  {
+    "id": "math-g6-154",
+    "question": "What is 53 - 29?",
+    "options": [
+      "26",
+      "25",
+      "23",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "explanation": "The answer is 24."
+  },
+  {
+    "id": "math-g6-155",
+    "question": "What is 43 + 36?",
+    "options": [
+      "80",
+      "81",
+      "78",
+      "79"
+    ],
+    "correctAnswer": "79",
+    "explanation": "The answer is 79."
+  },
+  {
+    "id": "math-g6-156",
+    "question": "What is 28 - 6?",
+    "options": [
+      "21",
+      "23",
+      "22",
+      "24"
+    ],
+    "correctAnswer": "22",
+    "explanation": "The answer is 22."
+  },
+  {
+    "id": "math-g6-157",
+    "question": "What is 25 - 6?",
+    "options": [
+      "21",
+      "18",
+      "20",
+      "19"
+    ],
+    "correctAnswer": "19",
+    "explanation": "The answer is 19."
+  },
+  {
+    "id": "math-g6-158",
+    "question": "What is 28 - 1?",
+    "options": [
+      "27",
+      "28",
+      "26",
+      "29"
+    ],
+    "correctAnswer": "27",
+    "explanation": "The answer is 27."
+  },
+  {
+    "id": "math-g6-159",
+    "question": "What is 27 + 56?",
+    "options": [
+      "85",
+      "82",
+      "84",
+      "83"
+    ],
+    "correctAnswer": "83",
+    "explanation": "The answer is 83."
+  },
+  {
+    "id": "math-g6-160",
+    "question": "What is 22 - 17?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The answer is 5."
+  },
+  {
+    "id": "math-g6-161",
+    "question": "What is 55 - 53?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The answer is 2."
+  },
+  {
+    "id": "math-g6-162",
+    "question": "What is 47 - 43?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-163",
+    "question": "What is 21 - 9?",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The answer is 12."
+  },
+  {
+    "id": "math-g6-164",
+    "question": "What is 33 - 29?",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-165",
+    "question": "What is 38 + 51?",
+    "options": [
+      "91",
+      "89",
+      "88",
+      "90"
+    ],
+    "correctAnswer": "89",
+    "explanation": "The answer is 89."
+  },
+  {
+    "id": "math-g6-166",
+    "question": "What is 47 + 31?",
+    "options": [
+      "78",
+      "79",
+      "77",
+      "80"
+    ],
+    "correctAnswer": "78",
+    "explanation": "The answer is 78."
+  },
+  {
+    "id": "math-g6-167",
+    "question": "What is 12 + 14?",
+    "options": [
+      "28",
+      "26",
+      "25",
+      "27"
+    ],
+    "correctAnswer": "26",
+    "explanation": "The answer is 26."
+  },
+  {
+    "id": "math-g6-168",
+    "question": "What is 12 + 53?",
+    "options": [
+      "66",
+      "67",
+      "65",
+      "64"
+    ],
+    "correctAnswer": "65",
+    "explanation": "The answer is 65."
+  },
+  {
+    "id": "math-g6-169",
+    "question": "What is 29 - 26?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The answer is 3."
+  },
+  {
+    "id": "math-g6-170",
+    "question": "What is 34 - 1?",
+    "options": [
+      "33",
+      "34",
+      "35",
+      "32"
+    ],
+    "correctAnswer": "33",
+    "explanation": "The answer is 33."
+  },
+  {
+    "id": "math-g6-171",
+    "question": "What is 42 + 40?",
+    "options": [
+      "82",
+      "83",
+      "81",
+      "84"
+    ],
+    "correctAnswer": "82",
+    "explanation": "The answer is 82."
+  },
+  {
+    "id": "math-g6-172",
+    "question": "What is 42 - 10?",
+    "options": [
+      "32",
+      "33",
+      "34",
+      "31"
+    ],
+    "correctAnswer": "32",
+    "explanation": "The answer is 32."
+  },
+  {
+    "id": "math-g6-173",
+    "question": "What is 47 - 43?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The answer is 4."
+  },
+  {
+    "id": "math-g6-174",
+    "question": "What is 38 + 12?",
+    "options": [
+      "49",
+      "51",
+      "50",
+      "52"
+    ],
+    "correctAnswer": "50",
+    "explanation": "The answer is 50."
+  },
+  {
+    "id": "math-g6-175",
+    "question": "What is 39 - 34?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The answer is 5."
+  },
+  {
+    "id": "math-g6-176",
+    "question": "What is 47 - 46?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The answer is 1."
+  },
+  {
+    "id": "math-g6-177",
+    "question": "What is 5 + 50?",
+    "options": [
+      "55",
+      "56",
+      "54",
+      "57"
+    ],
+    "correctAnswer": "55",
+    "explanation": "The answer is 55."
+  },
+  {
+    "id": "math-g6-178",
+    "question": "What is 38 - 2?",
+    "options": [
+      "38",
+      "37",
+      "36",
+      "35"
+    ],
+    "correctAnswer": "36",
+    "explanation": "The answer is 36."
+  },
+  {
+    "id": "math-g6-179",
+    "question": "What is 33 + 51?",
+    "options": [
+      "85",
+      "86",
+      "84",
+      "83"
+    ],
+    "correctAnswer": "84",
+    "explanation": "The answer is 84."
+  },
+  {
+    "id": "math-g6-180",
+    "question": "What is 47 - 44?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The answer is 3."
+  },
+  {
+    "id": "math-g6-181",
+    "question": "What is 59 - 39?",
+    "options": [
+      "20",
+      "21",
+      "19",
+      "22"
+    ],
+    "correctAnswer": "20",
+    "explanation": "The answer is 20."
+  },
+  {
+    "id": "math-g6-182",
+    "question": "What is 51 + 34?",
+    "options": [
+      "84",
+      "87",
+      "86",
+      "85"
+    ],
+    "correctAnswer": "85",
+    "explanation": "The answer is 85."
+  },
+  {
+    "id": "math-g6-183",
+    "question": "What is 47 + 16?",
+    "options": [
+      "64",
+      "63",
+      "62",
+      "65"
+    ],
+    "correctAnswer": "63",
+    "explanation": "The answer is 63."
+  },
+  {
+    "id": "math-g6-184",
+    "question": "What is 4 + 3?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The answer is 7."
+  },
+  {
+    "id": "math-g6-185",
+    "question": "What is 42 + 21?",
+    "options": [
+      "63",
+      "64",
+      "62",
+      "65"
+    ],
+    "correctAnswer": "63",
+    "explanation": "The answer is 63."
+  },
+  {
+    "id": "math-g6-186",
+    "question": "What is 11 + 40?",
+    "options": [
+      "51",
+      "52",
+      "50",
+      "53"
+    ],
+    "correctAnswer": "51",
+    "explanation": "The answer is 51."
+  },
+  {
+    "id": "math-g6-187",
+    "question": "What is 20 + 43?",
+    "options": [
+      "63",
+      "64",
+      "62",
+      "65"
+    ],
+    "correctAnswer": "63",
+    "explanation": "The answer is 63."
+  },
+  {
+    "id": "math-g6-188",
+    "question": "What is 54 + 28?",
+    "options": [
+      "82",
+      "81",
+      "84",
+      "83"
+    ],
+    "correctAnswer": "82",
+    "explanation": "The answer is 82."
+  },
+  {
+    "id": "math-g6-189",
+    "question": "What is 39 - 3?",
+    "options": [
+      "37",
+      "36",
+      "35",
+      "38"
+    ],
+    "correctAnswer": "36",
+    "explanation": "The answer is 36."
+  },
+  {
+    "id": "math-g6-190",
+    "question": "What is 16 - 5?",
+    "options": [
+      "12",
+      "13",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The answer is 11."
+  },
+  {
+    "id": "math-g6-191",
+    "question": "What is 46 + 22?",
+    "options": [
+      "70",
+      "68",
+      "67",
+      "69"
+    ],
+    "correctAnswer": "68",
+    "explanation": "The answer is 68."
+  },
+  {
+    "id": "math-g6-192",
+    "question": "What is 59 + 41?",
+    "options": [
+      "100",
+      "101",
+      "102",
+      "99"
+    ],
+    "correctAnswer": "100",
+    "explanation": "The answer is 100."
+  },
+  {
+    "id": "math-g6-193",
+    "question": "What is 47 - 18?",
+    "options": [
+      "31",
+      "29",
+      "30",
+      "28"
+    ],
+    "correctAnswer": "29",
+    "explanation": "The answer is 29."
+  },
+  {
+    "id": "math-g6-194",
+    "question": "What is 53 - 12?",
+    "options": [
+      "42",
+      "41",
+      "40",
+      "43"
+    ],
+    "correctAnswer": "41",
+    "explanation": "The answer is 41."
+  },
+  {
+    "id": "math-g6-195",
+    "question": "What is 44 - 28?",
+    "options": [
+      "15",
+      "17",
+      "16",
+      "18"
+    ],
+    "correctAnswer": "16",
+    "explanation": "The answer is 16."
+  },
+  {
+    "id": "math-g6-196",
+    "question": "What is 36 + 41?",
+    "options": [
+      "76",
+      "77",
+      "78",
+      "79"
+    ],
+    "correctAnswer": "77",
+    "explanation": "The answer is 77."
+  },
+  {
+    "id": "math-g6-197",
+    "question": "What is 13 - 8?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The answer is 5."
+  },
+  {
+    "id": "math-g6-198",
+    "question": "What is 43 + 10?",
+    "options": [
+      "52",
+      "55",
+      "54",
+      "53"
+    ],
+    "correctAnswer": "53",
+    "explanation": "The answer is 53."
+  },
+  {
+    "id": "math-g6-199",
+    "question": "What is 32 - 30?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The answer is 2."
+  }
+]

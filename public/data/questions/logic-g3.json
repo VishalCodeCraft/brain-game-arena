@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "log-g3-0",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-1",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "7",
+      "9",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-2",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-3",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-4",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "11",
+      "9",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-5",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "9",
+      "7",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-6",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "13",
+      "14",
+      "16",
+      "10"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-7",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "9",
+      "13",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-8",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "11",
+      "14",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-9",
+    "question": "Find next: 3, 4, 5, ?",
+    "options": [
+      "5",
+      "7",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-10",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "11",
+      "8",
+      "12",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-11",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "9",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-12",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "6",
+      "10",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-13",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "12",
+      "14",
+      "11",
+      "8"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-14",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "15",
+      "14",
+      "11",
+      "17"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-15",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "11",
+      "8",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-16",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "11",
+      "8",
+      "12",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-17",
+    "question": "Find next: 3, 4, 5, ?",
+    "options": [
+      "7",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-18",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "13",
+      "16",
+      "14",
+      "10"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-19",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "10",
+      "16",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-20",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "9",
+      "11",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-21",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "11",
+      "7",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-22",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "17",
+      "15",
+      "14",
+      "11"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-23",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-24",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "11",
+      "14",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-25",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "9",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-26",
+    "question": "Find next: 3, 4, 5, ?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-27",
+    "question": "Find next: 3, 6, 9, ?",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "9"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-28",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "8"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-29",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "4",
+      "6",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-30",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-31",
+    "question": "Find next: 3, 6, 9, ?",
+    "options": [
+      "9",
+      "13",
+      "12",
+      "15"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-32",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "13",
+      "10",
+      "14",
+      "16"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-33",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "13",
+      "14",
+      "16",
+      "10"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-34",
+    "question": "Find next: 3, 6, 9, ?",
+    "options": [
+      "12",
+      "9",
+      "15",
+      "13"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-35",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-36",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "11",
+      "14",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-37",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-38",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-39",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-40",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "7"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-41",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "14",
+      "17",
+      "11",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-42",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-43",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "11",
+      "15",
+      "17",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-44",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "9",
+      "8",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-45",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "15",
+      "11",
+      "17",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-46",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "9",
+      "8",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-47",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "7",
+      "9",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-48",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "7",
+      "9",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-49",
+    "question": "Find next: 3, 6, 9, ?",
+    "options": [
+      "9",
+      "12",
+      "13",
+      "15"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-50",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "14",
+      "17",
+      "11",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-51",
+    "question": "Find next: 4, 5, 6, ?",
+    "options": [
+      "8",
+      "7",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-52",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "5",
+      "3",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-53",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "7",
+      "9",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-54",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "11",
+      "14",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-55",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "10",
+      "12",
+      "8",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-56",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "9",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-57",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-58",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-59",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "7",
+      "9",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-60",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-61",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-62",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "7",
+      "9",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-63",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "10",
+      "6",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-64",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "11"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-65",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "15",
+      "11",
+      "17",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-66",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "10",
+      "16",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-67",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "10",
+      "13",
+      "7",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-68",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "12",
+      "8",
+      "10",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-69",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "9",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-70",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "13",
+      "12",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-71",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-72",
+    "question": "Find next: 3, 6, 9, ?",
+    "options": [
+      "9",
+      "13",
+      "15",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-73",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "11",
+      "13",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-74",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "12",
+      "8",
+      "14",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-75",
+    "question": "Find next: 3, 4, 5, ?",
+    "options": [
+      "7",
+      "7",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-76",
+    "question": "Find next: 4, 5, 6, ?",
+    "options": [
+      "6",
+      "8",
+      "8",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-77",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-78",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-79",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "11",
+      "7",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-80",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "11",
+      "17",
+      "14",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-81",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "11",
+      "15",
+      "17",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-82",
+    "question": "Find next: 3, 4, 5, ?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-83",
+    "question": "Find next: 3, 6, 9, ?",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "9"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-84",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "7",
+      "5",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-85",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "16",
+      "14",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-86",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-87",
+    "question": "Find next: 3, 4, 5, ?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-88",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "5",
+      "3",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-89",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "8",
+      "5",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-90",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-91",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-92",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-93",
+    "question": "Find next: 4, 5, 6, ?",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-94",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "9",
+      "11",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-95",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "17",
+      "14",
+      "11",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-96",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "13",
+      "11",
+      "10",
+      "7"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-97",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "12",
+      "10",
+      "11",
+      "8"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-98",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-99",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "5"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-100",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "5",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-101",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "8",
+      "5",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-102",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "7",
+      "9",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-103",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "12",
+      "10",
+      "8",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-104",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-105",
+    "question": "Find next: 4, 5, 6, ?",
+    "options": [
+      "7",
+      "8",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-106",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "12",
+      "8",
+      "14",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-107",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "7",
+      "9",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-108",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-109",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "11",
+      "7",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-110",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "15",
+      "11",
+      "17",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-111",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-112",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "7",
+      "11",
+      "9",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-113",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "16",
+      "13",
+      "14",
+      "10"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-114",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "8",
+      "5",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-115",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "10",
+      "16",
+      "14",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-116",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "8",
+      "9",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-117",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "11",
+      "7",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-118",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "13",
+      "9",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-119",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "8"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-120",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "10",
+      "11",
+      "13",
+      "7"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-121",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-122",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-123",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-124",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-125",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-126",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "12",
+      "9",
+      "13",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-127",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "9",
+      "13",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-128",
+    "question": "Find next: 3, 6, 9, ?",
+    "options": [
+      "12",
+      "15",
+      "9",
+      "13"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-129",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "11",
+      "15",
+      "14",
+      "17"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-130",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-131",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "14",
+      "8",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-132",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-133",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "8",
+      "14",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-134",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "6",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-135",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "12",
+      "9",
+      "13",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-136",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "13",
+      "12",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-137",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "5",
+      "6",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-138",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "10",
+      "12",
+      "8",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-139",
+    "question": "Find next: 4, 5, 6, ?",
+    "options": [
+      "7",
+      "8",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-140",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "9",
+      "11",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-141",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "4",
+      "6",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-142",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "11",
+      "17",
+      "14",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-143",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "6",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-144",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "6",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-145",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "8",
+      "11",
+      "12",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-146",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "9",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-147",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "13",
+      "11",
+      "12",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-148",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "13",
+      "12",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-149",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "11",
+      "7",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-150",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "7",
+      "13",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-151",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "11",
+      "8",
+      "12",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-152",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-153",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "11"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-154",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "13",
+      "16",
+      "14",
+      "10"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-155",
+    "question": "Find next: 3, 4, 5, ?",
+    "options": [
+      "6",
+      "7",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-156",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-157",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "13",
+      "16",
+      "10",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-158",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "7"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-159",
+    "question": "Find next: 3, 6, 9, ?",
+    "options": [
+      "13",
+      "12",
+      "15",
+      "9"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-160",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "10",
+      "13",
+      "7",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-161",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "10",
+      "13",
+      "11",
+      "7"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-162",
+    "question": "Find next: 4, 5, 6, ?",
+    "options": [
+      "6",
+      "8",
+      "8",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-163",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-164",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "13",
+      "9",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-165",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "9",
+      "11",
+      "10",
+      "7"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-166",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-167",
+    "question": "Find next: 4, 5, 6, ?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-168",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "9",
+      "11",
+      "10",
+      "7"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-169",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-170",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "10",
+      "6",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-171",
+    "question": "Find next: 2, 3, 4, ?",
+    "options": [
+      "6",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-172",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "17",
+      "15",
+      "14",
+      "11"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-173",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "8"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-174",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "10",
+      "7",
+      "11",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-175",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "5",
+      "3",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-176",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "11",
+      "15",
+      "14",
+      "17"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-177",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "8",
+      "14",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-178",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "13",
+      "7",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-179",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-180",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-181",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "13",
+      "16",
+      "10",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-182",
+    "question": "Find next: 5, 8, 11, ?",
+    "options": [
+      "14",
+      "17",
+      "11",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-183",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-184",
+    "question": "Find next: 4, 5, 6, ?",
+    "options": [
+      "8",
+      "6",
+      "8",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-185",
+    "question": "Find next: 3, 5, 7, ?",
+    "options": [
+      "9",
+      "11",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-186",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-187",
+    "question": "Find next: 3, 4, 5, ?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-188",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-189",
+    "question": "Find next: 5, 7, 9, ?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-190",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "8",
+      "9",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-191",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-192",
+    "question": "Find next: 5, 6, 7, ?",
+    "options": [
+      "8",
+      "9",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-193",
+    "question": "Find next: 2, 5, 8, ?",
+    "options": [
+      "8",
+      "11",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-194",
+    "question": "Find next: 2, 4, 6, ?",
+    "options": [
+      "9",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-195",
+    "question": "Find next: 4, 6, 8, ?",
+    "options": [
+      "8",
+      "12",
+      "10",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 2."
+  },
+  {
+    "id": "log-g3-196",
+    "question": "Find next: 1, 4, 7, ?",
+    "options": [
+      "13",
+      "11",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-197",
+    "question": "Find next: 1, 2, 3, ?",
+    "options": [
+      "5",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Increases by 1."
+  },
+  {
+    "id": "log-g3-198",
+    "question": "Find next: 4, 7, 10, ?",
+    "options": [
+      "10",
+      "16",
+      "14",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Increases by 3."
+  },
+  {
+    "id": "log-g3-199",
+    "question": "Find next: 1, 3, 5, ?",
+    "options": [
+      "8",
+      "5",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Increases by 2."
+  }
+]

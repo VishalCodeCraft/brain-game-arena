@@ -1,0 +1,29 @@
+[
+  {
+    "id": "memory-match",
+    "title": "Memory Match",
+    "description": "Boost your memory by matching space-themed cards!",
+    "subject": "Memory Skills",
+    "xpReward": 100,
+    "icon": "brain",
+    "color": "from-primary to-accent"
+  },
+  {
+    "id": "math-speed",
+    "title": "Math Speed Challenge",
+    "description": "Solve quick math problems before the timer runs out.",
+    "subject": "Mathematics",
+    "xpReward": 150,
+    "icon": "calculator",
+    "color": "from-chart-1 to-chart-2"
+  },
+  {
+    "id": "pattern-recognition",
+    "title": "Pattern Recognition",
+    "description": "Find the missing piece in the sequence.",
+    "subject": "Logical Reasoning",
+    "xpReward": 120,
+    "icon": "puzzle",
+    "color": "from-chart-4 to-chart-5"
+  }
+]

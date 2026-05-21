@@ -1,0 +1,26 @@
+[
+  {
+    "id": "memory-match",
+    "title": "Memory Match",
+    "description": "Match the pairs!",
+    "icon": "brain",
+    "color": "from-primary to-accent",
+    "xpReward": 100
+  },
+  {
+    "id": "alphabet-hunt",
+    "title": "Alphabet Hunt",
+    "description": "Find the missing letter.",
+    "icon": "puzzle",
+    "color": "from-chart-1 to-chart-2",
+    "xpReward": 100
+  },
+  {
+    "id": "number-catch",
+    "title": "Number Catch",
+    "description": "Catch the falling numbers.",
+    "icon": "calculator",
+    "color": "from-chart-3 to-chart-4",
+    "xpReward": 100
+  }
+]

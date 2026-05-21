@@ -1,0 +1,20 @@
+[
+  {
+    "id": "numbers",
+    "name": "Numbers 1-100",
+    "icon": "calculator",
+    "color": "from-chart-1 to-chart-2"
+  },
+  {
+    "id": "alphabets",
+    "name": "English Alphabets",
+    "icon": "book",
+    "color": "from-chart-3 to-chart-4"
+  },
+  {
+    "id": "hindi",
+    "name": "Hindi Varnamala",
+    "icon": "book",
+    "color": "from-chart-5 to-primary"
+  }
+]

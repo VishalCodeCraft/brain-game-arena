@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "sci-g4-0",
+    "question": "(Level 4) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer."
+  },
+  {
+    "id": "sci-g4-1",
+    "question": "(Level 4) What do plants need to grow?",
+    "options": [
+      "Darkness",
+      "Soda",
+      "Fire",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-2",
+    "question": "(Level 4) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Gold",
+      "Water",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-3",
+    "question": "(Level 4) What part of the plant absorbs water?",
+    "options": [
+      "Roots",
+      "Flower",
+      "Stem",
+      "Leaves"
+    ],
+    "correctAnswer": "Roots",
+    "explanation": "Roots is the correct answer."
+  },
+  {
+    "id": "sci-g4-4",
+    "question": "(Level 4) Which animal is a mammal?",
+    "options": [
+      "Parrot",
+      "Shark",
+      "Dog",
+      "Snake"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog is the correct answer."
+  },
+  {
+    "id": "sci-g4-5",
+    "question": "(Level 4) What is the largest planet in our solar system?",
+    "options": [
+      "Jupiter",
+      "Earth",
+      "Mars",
+      "Saturn"
+    ],
+    "correctAnswer": "Jupiter",
+    "explanation": "Jupiter is the correct answer."
+  },
+  {
+    "id": "sci-g4-6",
+    "question": "(Level 4) What gives plants their green color?",
+    "options": [
+      "Water",
+      "Chlorophyll",
+      "Soil",
+      "Oxygen"
+    ],
+    "correctAnswer": "Chlorophyll",
+    "explanation": "Chlorophyll is the correct answer."
+  },
+  {
+    "id": "sci-g4-7",
+    "question": "(Level 4) Which of these is a source of light?",
+    "options": [
+      "Sun",
+      "Moon",
+      "Mirror",
+      "Glass"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-8",
+    "question": "(Level 4) What do bees collect from flowers?",
+    "options": [
+      "Leaves",
+      "Water",
+      "Roots",
+      "Nectar"
+    ],
+    "correctAnswer": "Nectar",
+    "explanation": "Nectar is the correct answer."
+  },
+  {
+    "id": "sci-g4-9",
+    "question": "(Level 4) How many legs does an insect have?",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 is the correct answer."
+  },
+  {
+    "id": "sci-g4-10",
+    "question": "(Level 4) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer."
+  },
+  {
+    "id": "sci-g4-11",
+    "question": "(Level 4) What do caterpillars turn into?",
+    "options": [
+      "Butterflies",
+      "Bees",
+      "Worms",
+      "Spiders"
+    ],
+    "correctAnswer": "Butterflies",
+    "explanation": "Butterflies is the correct answer."
+  },
+  {
+    "id": "sci-g4-12",
+    "question": "(Level 4) Which of these is a liquid?",
+    "options": [
+      "Wood",
+      "Ice",
+      "Rock",
+      "Milk"
+    ],
+    "correctAnswer": "Milk",
+    "explanation": "Milk is the correct answer."
+  },
+  {
+    "id": "sci-g4-13",
+    "question": "(Level 4) What organ pumps blood in our body?",
+    "options": [
+      "Heart",
+      "Stomach",
+      "Brain",
+      "Lungs"
+    ],
+    "correctAnswer": "Heart",
+    "explanation": "Heart is the correct answer."
+  },
+  {
+    "id": "sci-g4-14",
+    "question": "(Level 4) What do we breathe in to survive?",
+    "options": [
+      "Oxygen",
+      "Carbon Dioxide",
+      "Helium",
+      "Nitrogen"
+    ],
+    "correctAnswer": "Oxygen",
+    "explanation": "Oxygen is the correct answer."
+  },
+  {
+    "id": "sci-g4-15",
+    "question": "(Level 4) What freezes into ice?",
+    "options": [
+      "Water",
+      "Juice",
+      "Milk",
+      "Oil"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-16",
+    "question": "(Level 4) What type of animal is a frog?",
+    "options": [
+      "Amphibian",
+      "Reptile",
+      "Bird",
+      "Mammal"
+    ],
+    "correctAnswer": "Amphibian",
+    "explanation": "Amphibian is the correct answer."
+  },
+  {
+    "id": "sci-g4-17",
+    "question": "(Level 4) Which planet is known as the Red Planet?",
+    "options": [
+      "Mars",
+      "Jupiter",
+      "Venus",
+      "Saturn"
+    ],
+    "correctAnswer": "Mars",
+    "explanation": "Mars is the correct answer."
+  },
+  {
+    "id": "sci-g4-18",
+    "question": "(Level 4) What is the boiling point of water?",
+    "options": [
+      "200°C",
+      "0°C",
+      "50°C",
+      "100°C"
+    ],
+    "correctAnswer": "100°C",
+    "explanation": "100°C is the correct answer."
+  },
+  {
+    "id": "sci-g4-19",
+    "question": "(Level 4) What covers most of the Earth?",
+    "options": [
+      "Water",
+      "Land",
+      "Sand",
+      "Ice"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-20",
+    "question": "(Level 4) What part of the body is used for seeing?",
+    "options": [
+      "Ears",
+      "Eyes",
+      "Nose",
+      "Mouth"
+    ],
+    "correctAnswer": "Eyes",
+    "explanation": "Eyes is the correct answer."
+  },
+  {
+    "id": "sci-g4-21",
+    "question": "(Level 4) What do birds use to fly?",
+    "options": [
+      "Tails",
+      "Legs",
+      "Wings",
+      "Fins"
+    ],
+    "correctAnswer": "Wings",
+    "explanation": "Wings is the correct answer."
+  },
+  {
+    "id": "sci-g4-22",
+    "question": "(Level 4) Which of these melts in the sun?",
+    "options": [
+      "Rock",
+      "Ice Cream",
+      "Wood",
+      "Metal"
+    ],
+    "correctAnswer": "Ice Cream",
+    "explanation": "Ice Cream is the correct answer."
+  },
+  {
+    "id": "sci-g4-23",
+    "question": "(Level 4) What is the center of our solar system?",
+    "options": [
+      "Jupiter",
+      "Moon",
+      "Earth",
+      "Sun"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-24",
+    "question": "(Level 4) What helps a fish breathe underwater?",
+    "options": [
+      "Scales",
+      "Gills",
+      "Lungs",
+      "Fins"
+    ],
+    "correctAnswer": "Gills",
+    "explanation": "Gills is the correct answer."
+  },
+  {
+    "id": "sci-g4-25",
+    "question": "(Level 4) What comes after a rainstorm?",
+    "options": [
+      "Rainbow",
+      "Snow",
+      "Tornado",
+      "Earthquake"
+    ],
+    "correctAnswer": "Rainbow",
+    "explanation": "Rainbow is the correct answer."
+  },
+  {
+    "id": "sci-g4-26",
+    "question": "(Level 4) What pushes and pulls iron objects?",
+    "options": [
+      "Tape",
+      "String",
+      "Battery",
+      "Magnet"
+    ],
+    "correctAnswer": "Magnet",
+    "explanation": "Magnet is the correct answer."
+  },
+  {
+    "id": "sci-g4-27",
+    "question": "(Level 4) Which of these is a healthy snack?",
+    "options": [
+      "Apple",
+      "Candy",
+      "Chips",
+      "Soda"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple is the correct answer."
+  },
+  {
+    "id": "sci-g4-28",
+    "question": "(Level 4) What do you use to measure temperature?",
+    "options": [
+      "Thermometer",
+      "Clock",
+      "Scale",
+      "Ruler"
+    ],
+    "correctAnswer": "Thermometer",
+    "explanation": "Thermometer is the correct answer."
+  },
+  {
+    "id": "sci-g4-29",
+    "question": "(Level 4) What protects our brain?",
+    "options": [
+      "Hair",
+      "Muscles",
+      "Skull",
+      "Skin"
+    ],
+    "correctAnswer": "Skull",
+    "explanation": "Skull is the correct answer."
+  },
+  {
+    "id": "sci-g4-30",
+    "question": "(Level 4) Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer."
+  },
+  {
+    "id": "sci-g4-31",
+    "question": "(Level 4) What do plants need to grow?",
+    "options": [
+      "Darkness",
+      "Soda",
+      "Sunlight and Water",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-32",
+    "question": "(Level 4) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Water",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-33",
+    "question": "(Level 4) What part of the plant absorbs water?",
+    "options": [
+      "Flower",
+      "Roots",
+      "Leaves",
+      "Stem"
+    ],
+    "correctAnswer": "Roots",
+    "explanation": "Roots is the correct answer."
+  },
+  {
+    "id": "sci-g4-34",
+    "question": "(Level 4) Which animal is a mammal?",
+    "options": [
+      "Parrot",
+      "Snake",
+      "Shark",
+      "Dog"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog is the correct answer."
+  },
+  {
+    "id": "sci-g4-35",
+    "question": "(Level 4) What is the largest planet in our solar system?",
+    "options": [
+      "Jupiter",
+      "Saturn",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Jupiter",
+    "explanation": "Jupiter is the correct answer."
+  },
+  {
+    "id": "sci-g4-36",
+    "question": "(Level 4) What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Water",
+      "Oxygen",
+      "Soil"
+    ],
+    "correctAnswer": "Chlorophyll",
+    "explanation": "Chlorophyll is the correct answer."
+  },
+  {
+    "id": "sci-g4-37",
+    "question": "(Level 4) Which of these is a source of light?",
+    "options": [
+      "Moon",
+      "Sun",
+      "Glass",
+      "Mirror"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-38",
+    "question": "(Level 4) What do bees collect from flowers?",
+    "options": [
+      "Nectar",
+      "Water",
+      "Leaves",
+      "Roots"
+    ],
+    "correctAnswer": "Nectar",
+    "explanation": "Nectar is the correct answer."
+  },
+  {
+    "id": "sci-g4-39",
+    "question": "(Level 4) How many legs does an insect have?",
+    "options": [
+      "4",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 is the correct answer."
+  },
+  {
+    "id": "sci-g4-40",
+    "question": "(Level 4) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Gravity",
+      "Magnetism",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer."
+  },
+  {
+    "id": "sci-g4-41",
+    "question": "(Level 4) What do caterpillars turn into?",
+    "options": [
+      "Spiders",
+      "Butterflies",
+      "Bees",
+      "Worms"
+    ],
+    "correctAnswer": "Butterflies",
+    "explanation": "Butterflies is the correct answer."
+  },
+  {
+    "id": "sci-g4-42",
+    "question": "(Level 4) Which of these is a liquid?",
+    "options": [
+      "Wood",
+      "Milk",
+      "Rock",
+      "Ice"
+    ],
+    "correctAnswer": "Milk",
+    "explanation": "Milk is the correct answer."
+  },
+  {
+    "id": "sci-g4-43",
+    "question": "(Level 4) What organ pumps blood in our body?",
+    "options": [
+      "Brain",
+      "Lungs",
+      "Heart",
+      "Stomach"
+    ],
+    "correctAnswer": "Heart",
+    "explanation": "Heart is the correct answer."
+  },
+  {
+    "id": "sci-g4-44",
+    "question": "(Level 4) What do we breathe in to survive?",
+    "options": [
+      "Oxygen",
+      "Carbon Dioxide",
+      "Helium",
+      "Nitrogen"
+    ],
+    "correctAnswer": "Oxygen",
+    "explanation": "Oxygen is the correct answer."
+  },
+  {
+    "id": "sci-g4-45",
+    "question": "(Level 4) What freezes into ice?",
+    "options": [
+      "Water",
+      "Juice",
+      "Milk",
+      "Oil"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-46",
+    "question": "(Level 4) What type of animal is a frog?",
+    "options": [
+      "Bird",
+      "Reptile",
+      "Amphibian",
+      "Mammal"
+    ],
+    "correctAnswer": "Amphibian",
+    "explanation": "Amphibian is the correct answer."
+  },
+  {
+    "id": "sci-g4-47",
+    "question": "(Level 4) Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Saturn",
+      "Mars"
+    ],
+    "correctAnswer": "Mars",
+    "explanation": "Mars is the correct answer."
+  },
+  {
+    "id": "sci-g4-48",
+    "question": "(Level 4) What is the boiling point of water?",
+    "options": [
+      "50°C",
+      "0°C",
+      "100°C",
+      "200°C"
+    ],
+    "correctAnswer": "100°C",
+    "explanation": "100°C is the correct answer."
+  },
+  {
+    "id": "sci-g4-49",
+    "question": "(Level 4) What covers most of the Earth?",
+    "options": [
+      "Water",
+      "Ice",
+      "Land",
+      "Sand"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-50",
+    "question": "(Level 4) What part of the body is used for seeing?",
+    "options": [
+      "Nose",
+      "Mouth",
+      "Ears",
+      "Eyes"
+    ],
+    "correctAnswer": "Eyes",
+    "explanation": "Eyes is the correct answer."
+  },
+  {
+    "id": "sci-g4-51",
+    "question": "(Level 4) What do birds use to fly?",
+    "options": [
+      "Wings",
+      "Legs",
+      "Fins",
+      "Tails"
+    ],
+    "correctAnswer": "Wings",
+    "explanation": "Wings is the correct answer."
+  },
+  {
+    "id": "sci-g4-52",
+    "question": "(Level 4) Which of these melts in the sun?",
+    "options": [
+      "Wood",
+      "Rock",
+      "Metal",
+      "Ice Cream"
+    ],
+    "correctAnswer": "Ice Cream",
+    "explanation": "Ice Cream is the correct answer."
+  },
+  {
+    "id": "sci-g4-53",
+    "question": "(Level 4) What is the center of our solar system?",
+    "options": [
+      "Sun",
+      "Earth",
+      "Moon",
+      "Jupiter"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-54",
+    "question": "(Level 4) What helps a fish breathe underwater?",
+    "options": [
+      "Fins",
+      "Gills",
+      "Scales",
+      "Lungs"
+    ],
+    "correctAnswer": "Gills",
+    "explanation": "Gills is the correct answer."
+  },
+  {
+    "id": "sci-g4-55",
+    "question": "(Level 4) What comes after a rainstorm?",
+    "options": [
+      "Rainbow",
+      "Snow",
+      "Earthquake",
+      "Tornado"
+    ],
+    "correctAnswer": "Rainbow",
+    "explanation": "Rainbow is the correct answer."
+  },
+  {
+    "id": "sci-g4-56",
+    "question": "(Level 4) What pushes and pulls iron objects?",
+    "options": [
+      "Battery",
+      "String",
+      "Tape",
+      "Magnet"
+    ],
+    "correctAnswer": "Magnet",
+    "explanation": "Magnet is the correct answer."
+  },
+  {
+    "id": "sci-g4-57",
+    "question": "(Level 4) Which of these is a healthy snack?",
+    "options": [
+      "Apple",
+      "Chips",
+      "Candy",
+      "Soda"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple is the correct answer."
+  },
+  {
+    "id": "sci-g4-58",
+    "question": "(Level 4) What do you use to measure temperature?",
+    "options": [
+      "Thermometer",
+      "Ruler",
+      "Clock",
+      "Scale"
+    ],
+    "correctAnswer": "Thermometer",
+    "explanation": "Thermometer is the correct answer."
+  },
+  {
+    "id": "sci-g4-59",
+    "question": "(Level 4) What protects our brain?",
+    "options": [
+      "Muscles",
+      "Hair",
+      "Skull",
+      "Skin"
+    ],
+    "correctAnswer": "Skull",
+    "explanation": "Skull is the correct answer."
+  },
+  {
+    "id": "sci-g4-60",
+    "question": "(Level 4) Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Earth",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer."
+  },
+  {
+    "id": "sci-g4-61",
+    "question": "(Level 4) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Soda",
+      "Sunlight and Water"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-62",
+    "question": "(Level 4) What is H2O?",
+    "options": [
+      "Helium",
+      "Gold",
+      "Oxygen",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-63",
+    "question": "(Level 4) What part of the plant absorbs water?",
+    "options": [
+      "Roots",
+      "Leaves",
+      "Flower",
+      "Stem"
+    ],
+    "correctAnswer": "Roots",
+    "explanation": "Roots is the correct answer."
+  },
+  {
+    "id": "sci-g4-64",
+    "question": "(Level 4) Which animal is a mammal?",
+    "options": [
+      "Parrot",
+      "Dog",
+      "Shark",
+      "Snake"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog is the correct answer."
+  },
+  {
+    "id": "sci-g4-65",
+    "question": "(Level 4) What is the largest planet in our solar system?",
+    "options": [
+      "Earth",
+      "Saturn",
+      "Jupiter",
+      "Mars"
+    ],
+    "correctAnswer": "Jupiter",
+    "explanation": "Jupiter is the correct answer."
+  },
+  {
+    "id": "sci-g4-66",
+    "question": "(Level 4) What gives plants their green color?",
+    "options": [
+      "Oxygen",
+      "Chlorophyll",
+      "Water",
+      "Soil"
+    ],
+    "correctAnswer": "Chlorophyll",
+    "explanation": "Chlorophyll is the correct answer."
+  },
+  {
+    "id": "sci-g4-67",
+    "question": "(Level 4) Which of these is a source of light?",
+    "options": [
+      "Glass",
+      "Sun",
+      "Moon",
+      "Mirror"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-68",
+    "question": "(Level 4) What do bees collect from flowers?",
+    "options": [
+      "Nectar",
+      "Water",
+      "Leaves",
+      "Roots"
+    ],
+    "correctAnswer": "Nectar",
+    "explanation": "Nectar is the correct answer."
+  },
+  {
+    "id": "sci-g4-69",
+    "question": "(Level 4) How many legs does an insect have?",
+    "options": [
+      "10",
+      "8",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 is the correct answer."
+  },
+  {
+    "id": "sci-g4-70",
+    "question": "(Level 4) What force keeps us on the ground?",
+    "options": [
+      "Friction",
+      "Magic",
+      "Gravity",
+      "Magnetism"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer."
+  },
+  {
+    "id": "sci-g4-71",
+    "question": "(Level 4) What do caterpillars turn into?",
+    "options": [
+      "Butterflies",
+      "Bees",
+      "Worms",
+      "Spiders"
+    ],
+    "correctAnswer": "Butterflies",
+    "explanation": "Butterflies is the correct answer."
+  },
+  {
+    "id": "sci-g4-72",
+    "question": "(Level 4) Which of these is a liquid?",
+    "options": [
+      "Milk",
+      "Rock",
+      "Ice",
+      "Wood"
+    ],
+    "correctAnswer": "Milk",
+    "explanation": "Milk is the correct answer."
+  },
+  {
+    "id": "sci-g4-73",
+    "question": "(Level 4) What organ pumps blood in our body?",
+    "options": [
+      "Stomach",
+      "Brain",
+      "Heart",
+      "Lungs"
+    ],
+    "correctAnswer": "Heart",
+    "explanation": "Heart is the correct answer."
+  },
+  {
+    "id": "sci-g4-74",
+    "question": "(Level 4) What do we breathe in to survive?",
+    "options": [
+      "Oxygen",
+      "Carbon Dioxide",
+      "Helium",
+      "Nitrogen"
+    ],
+    "correctAnswer": "Oxygen",
+    "explanation": "Oxygen is the correct answer."
+  },
+  {
+    "id": "sci-g4-75",
+    "question": "(Level 4) What freezes into ice?",
+    "options": [
+      "Water",
+      "Juice",
+      "Milk",
+      "Oil"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-76",
+    "question": "(Level 4) What type of animal is a frog?",
+    "options": [
+      "Reptile",
+      "Amphibian",
+      "Mammal",
+      "Bird"
+    ],
+    "correctAnswer": "Amphibian",
+    "explanation": "Amphibian is the correct answer."
+  },
+  {
+    "id": "sci-g4-77",
+    "question": "(Level 4) Which planet is known as the Red Planet?",
+    "options": [
+      "Mars",
+      "Jupiter",
+      "Venus",
+      "Saturn"
+    ],
+    "correctAnswer": "Mars",
+    "explanation": "Mars is the correct answer."
+  },
+  {
+    "id": "sci-g4-78",
+    "question": "(Level 4) What is the boiling point of water?",
+    "options": [
+      "200°C",
+      "0°C",
+      "50°C",
+      "100°C"
+    ],
+    "correctAnswer": "100°C",
+    "explanation": "100°C is the correct answer."
+  },
+  {
+    "id": "sci-g4-79",
+    "question": "(Level 4) What covers most of the Earth?",
+    "options": [
+      "Water",
+      "Sand",
+      "Ice",
+      "Land"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-80",
+    "question": "(Level 4) What part of the body is used for seeing?",
+    "options": [
+      "Mouth",
+      "Nose",
+      "Ears",
+      "Eyes"
+    ],
+    "correctAnswer": "Eyes",
+    "explanation": "Eyes is the correct answer."
+  },
+  {
+    "id": "sci-g4-81",
+    "question": "(Level 4) What do birds use to fly?",
+    "options": [
+      "Wings",
+      "Tails",
+      "Legs",
+      "Fins"
+    ],
+    "correctAnswer": "Wings",
+    "explanation": "Wings is the correct answer."
+  },
+  {
+    "id": "sci-g4-82",
+    "question": "(Level 4) Which of these melts in the sun?",
+    "options": [
+      "Metal",
+      "Rock",
+      "Ice Cream",
+      "Wood"
+    ],
+    "correctAnswer": "Ice Cream",
+    "explanation": "Ice Cream is the correct answer."
+  },
+  {
+    "id": "sci-g4-83",
+    "question": "(Level 4) What is the center of our solar system?",
+    "options": [
+      "Sun",
+      "Jupiter",
+      "Earth",
+      "Moon"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-84",
+    "question": "(Level 4) What helps a fish breathe underwater?",
+    "options": [
+      "Scales",
+      "Fins",
+      "Lungs",
+      "Gills"
+    ],
+    "correctAnswer": "Gills",
+    "explanation": "Gills is the correct answer."
+  },
+  {
+    "id": "sci-g4-85",
+    "question": "(Level 4) What comes after a rainstorm?",
+    "options": [
+      "Earthquake",
+      "Rainbow",
+      "Tornado",
+      "Snow"
+    ],
+    "correctAnswer": "Rainbow",
+    "explanation": "Rainbow is the correct answer."
+  },
+  {
+    "id": "sci-g4-86",
+    "question": "(Level 4) What pushes and pulls iron objects?",
+    "options": [
+      "Magnet",
+      "Tape",
+      "Battery",
+      "String"
+    ],
+    "correctAnswer": "Magnet",
+    "explanation": "Magnet is the correct answer."
+  },
+  {
+    "id": "sci-g4-87",
+    "question": "(Level 4) Which of these is a healthy snack?",
+    "options": [
+      "Apple",
+      "Candy",
+      "Chips",
+      "Soda"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple is the correct answer."
+  },
+  {
+    "id": "sci-g4-88",
+    "question": "(Level 4) What do you use to measure temperature?",
+    "options": [
+      "Scale",
+      "Clock",
+      "Ruler",
+      "Thermometer"
+    ],
+    "correctAnswer": "Thermometer",
+    "explanation": "Thermometer is the correct answer."
+  },
+  {
+    "id": "sci-g4-89",
+    "question": "(Level 4) What protects our brain?",
+    "options": [
+      "Muscles",
+      "Hair",
+      "Skin",
+      "Skull"
+    ],
+    "correctAnswer": "Skull",
+    "explanation": "Skull is the correct answer."
+  },
+  {
+    "id": "sci-g4-90",
+    "question": "(Level 4) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Venus",
+      "Mars",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer."
+  },
+  {
+    "id": "sci-g4-91",
+    "question": "(Level 4) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Soda",
+      "Sunlight and Water",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-92",
+    "question": "(Level 4) What is H2O?",
+    "options": [
+      "Oxygen",
+      "Helium",
+      "Gold",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-93",
+    "question": "(Level 4) What part of the plant absorbs water?",
+    "options": [
+      "Roots",
+      "Stem",
+      "Flower",
+      "Leaves"
+    ],
+    "correctAnswer": "Roots",
+    "explanation": "Roots is the correct answer."
+  },
+  {
+    "id": "sci-g4-94",
+    "question": "(Level 4) Which animal is a mammal?",
+    "options": [
+      "Shark",
+      "Snake",
+      "Dog",
+      "Parrot"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog is the correct answer."
+  },
+  {
+    "id": "sci-g4-95",
+    "question": "(Level 4) What is the largest planet in our solar system?",
+    "options": [
+      "Jupiter",
+      "Mars",
+      "Saturn",
+      "Earth"
+    ],
+    "correctAnswer": "Jupiter",
+    "explanation": "Jupiter is the correct answer."
+  },
+  {
+    "id": "sci-g4-96",
+    "question": "(Level 4) What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Oxygen",
+      "Soil",
+      "Water"
+    ],
+    "correctAnswer": "Chlorophyll",
+    "explanation": "Chlorophyll is the correct answer."
+  },
+  {
+    "id": "sci-g4-97",
+    "question": "(Level 4) Which of these is a source of light?",
+    "options": [
+      "Sun",
+      "Moon",
+      "Mirror",
+      "Glass"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-98",
+    "question": "(Level 4) What do bees collect from flowers?",
+    "options": [
+      "Nectar",
+      "Roots",
+      "Water",
+      "Leaves"
+    ],
+    "correctAnswer": "Nectar",
+    "explanation": "Nectar is the correct answer."
+  },
+  {
+    "id": "sci-g4-99",
+    "question": "(Level 4) How many legs does an insect have?",
+    "options": [
+      "10",
+      "6",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 is the correct answer."
+  },
+  {
+    "id": "sci-g4-100",
+    "question": "(Level 4) What force keeps us on the ground?",
+    "options": [
+      "Magic",
+      "Friction",
+      "Magnetism",
+      "Gravity"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer."
+  },
+  {
+    "id": "sci-g4-101",
+    "question": "(Level 4) What do caterpillars turn into?",
+    "options": [
+      "Butterflies",
+      "Bees",
+      "Worms",
+      "Spiders"
+    ],
+    "correctAnswer": "Butterflies",
+    "explanation": "Butterflies is the correct answer."
+  },
+  {
+    "id": "sci-g4-102",
+    "question": "(Level 4) Which of these is a liquid?",
+    "options": [
+      "Ice",
+      "Milk",
+      "Rock",
+      "Wood"
+    ],
+    "correctAnswer": "Milk",
+    "explanation": "Milk is the correct answer."
+  },
+  {
+    "id": "sci-g4-103",
+    "question": "(Level 4) What organ pumps blood in our body?",
+    "options": [
+      "Stomach",
+      "Lungs",
+      "Brain",
+      "Heart"
+    ],
+    "correctAnswer": "Heart",
+    "explanation": "Heart is the correct answer."
+  },
+  {
+    "id": "sci-g4-104",
+    "question": "(Level 4) What do we breathe in to survive?",
+    "options": [
+      "Carbon Dioxide",
+      "Oxygen",
+      "Helium",
+      "Nitrogen"
+    ],
+    "correctAnswer": "Oxygen",
+    "explanation": "Oxygen is the correct answer."
+  },
+  {
+    "id": "sci-g4-105",
+    "question": "(Level 4) What freezes into ice?",
+    "options": [
+      "Juice",
+      "Oil",
+      "Milk",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-106",
+    "question": "(Level 4) What type of animal is a frog?",
+    "options": [
+      "Amphibian",
+      "Reptile",
+      "Bird",
+      "Mammal"
+    ],
+    "correctAnswer": "Amphibian",
+    "explanation": "Amphibian is the correct answer."
+  },
+  {
+    "id": "sci-g4-107",
+    "question": "(Level 4) Which planet is known as the Red Planet?",
+    "options": [
+      "Saturn",
+      "Mars",
+      "Venus",
+      "Jupiter"
+    ],
+    "correctAnswer": "Mars",
+    "explanation": "Mars is the correct answer."
+  },
+  {
+    "id": "sci-g4-108",
+    "question": "(Level 4) What is the boiling point of water?",
+    "options": [
+      "50°C",
+      "200°C",
+      "100°C",
+      "0°C"
+    ],
+    "correctAnswer": "100°C",
+    "explanation": "100°C is the correct answer."
+  },
+  {
+    "id": "sci-g4-109",
+    "question": "(Level 4) What covers most of the Earth?",
+    "options": [
+      "Ice",
+      "Sand",
+      "Land",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-110",
+    "question": "(Level 4) What part of the body is used for seeing?",
+    "options": [
+      "Eyes",
+      "Mouth",
+      "Ears",
+      "Nose"
+    ],
+    "correctAnswer": "Eyes",
+    "explanation": "Eyes is the correct answer."
+  },
+  {
+    "id": "sci-g4-111",
+    "question": "(Level 4) What do birds use to fly?",
+    "options": [
+      "Tails",
+      "Legs",
+      "Wings",
+      "Fins"
+    ],
+    "correctAnswer": "Wings",
+    "explanation": "Wings is the correct answer."
+  },
+  {
+    "id": "sci-g4-112",
+    "question": "(Level 4) Which of these melts in the sun?",
+    "options": [
+      "Wood",
+      "Metal",
+      "Rock",
+      "Ice Cream"
+    ],
+    "correctAnswer": "Ice Cream",
+    "explanation": "Ice Cream is the correct answer."
+  },
+  {
+    "id": "sci-g4-113",
+    "question": "(Level 4) What is the center of our solar system?",
+    "options": [
+      "Sun",
+      "Earth",
+      "Moon",
+      "Jupiter"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-114",
+    "question": "(Level 4) What helps a fish breathe underwater?",
+    "options": [
+      "Lungs",
+      "Gills",
+      "Scales",
+      "Fins"
+    ],
+    "correctAnswer": "Gills",
+    "explanation": "Gills is the correct answer."
+  },
+  {
+    "id": "sci-g4-115",
+    "question": "(Level 4) What comes after a rainstorm?",
+    "options": [
+      "Tornado",
+      "Rainbow",
+      "Earthquake",
+      "Snow"
+    ],
+    "correctAnswer": "Rainbow",
+    "explanation": "Rainbow is the correct answer."
+  },
+  {
+    "id": "sci-g4-116",
+    "question": "(Level 4) What pushes and pulls iron objects?",
+    "options": [
+      "String",
+      "Tape",
+      "Battery",
+      "Magnet"
+    ],
+    "correctAnswer": "Magnet",
+    "explanation": "Magnet is the correct answer."
+  },
+  {
+    "id": "sci-g4-117",
+    "question": "(Level 4) Which of these is a healthy snack?",
+    "options": [
+      "Soda",
+      "Candy",
+      "Apple",
+      "Chips"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple is the correct answer."
+  },
+  {
+    "id": "sci-g4-118",
+    "question": "(Level 4) What do you use to measure temperature?",
+    "options": [
+      "Clock",
+      "Scale",
+      "Ruler",
+      "Thermometer"
+    ],
+    "correctAnswer": "Thermometer",
+    "explanation": "Thermometer is the correct answer."
+  },
+  {
+    "id": "sci-g4-119",
+    "question": "(Level 4) What protects our brain?",
+    "options": [
+      "Skull",
+      "Skin",
+      "Hair",
+      "Muscles"
+    ],
+    "correctAnswer": "Skull",
+    "explanation": "Skull is the correct answer."
+  },
+  {
+    "id": "sci-g4-120",
+    "question": "(Level 4) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer."
+  },
+  {
+    "id": "sci-g4-121",
+    "question": "(Level 4) What do plants need to grow?",
+    "options": [
+      "Fire",
+      "Darkness",
+      "Sunlight and Water",
+      "Soda"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-122",
+    "question": "(Level 4) What is H2O?",
+    "options": [
+      "Water",
+      "Gold",
+      "Oxygen",
+      "Helium"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-123",
+    "question": "(Level 4) What part of the plant absorbs water?",
+    "options": [
+      "Roots",
+      "Leaves",
+      "Stem",
+      "Flower"
+    ],
+    "correctAnswer": "Roots",
+    "explanation": "Roots is the correct answer."
+  },
+  {
+    "id": "sci-g4-124",
+    "question": "(Level 4) Which animal is a mammal?",
+    "options": [
+      "Dog",
+      "Shark",
+      "Snake",
+      "Parrot"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog is the correct answer."
+  },
+  {
+    "id": "sci-g4-125",
+    "question": "(Level 4) What is the largest planet in our solar system?",
+    "options": [
+      "Earth",
+      "Jupiter",
+      "Saturn",
+      "Mars"
+    ],
+    "correctAnswer": "Jupiter",
+    "explanation": "Jupiter is the correct answer."
+  },
+  {
+    "id": "sci-g4-126",
+    "question": "(Level 4) What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Water",
+      "Oxygen",
+      "Soil"
+    ],
+    "correctAnswer": "Chlorophyll",
+    "explanation": "Chlorophyll is the correct answer."
+  },
+  {
+    "id": "sci-g4-127",
+    "question": "(Level 4) Which of these is a source of light?",
+    "options": [
+      "Glass",
+      "Moon",
+      "Mirror",
+      "Sun"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-128",
+    "question": "(Level 4) What do bees collect from flowers?",
+    "options": [
+      "Nectar",
+      "Water",
+      "Leaves",
+      "Roots"
+    ],
+    "correctAnswer": "Nectar",
+    "explanation": "Nectar is the correct answer."
+  },
+  {
+    "id": "sci-g4-129",
+    "question": "(Level 4) How many legs does an insect have?",
+    "options": [
+      "10",
+      "8",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 is the correct answer."
+  },
+  {
+    "id": "sci-g4-130",
+    "question": "(Level 4) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer."
+  },
+  {
+    "id": "sci-g4-131",
+    "question": "(Level 4) What do caterpillars turn into?",
+    "options": [
+      "Butterflies",
+      "Bees",
+      "Worms",
+      "Spiders"
+    ],
+    "correctAnswer": "Butterflies",
+    "explanation": "Butterflies is the correct answer."
+  },
+  {
+    "id": "sci-g4-132",
+    "question": "(Level 4) Which of these is a liquid?",
+    "options": [
+      "Milk",
+      "Ice",
+      "Rock",
+      "Wood"
+    ],
+    "correctAnswer": "Milk",
+    "explanation": "Milk is the correct answer."
+  },
+  {
+    "id": "sci-g4-133",
+    "question": "(Level 4) What organ pumps blood in our body?",
+    "options": [
+      "Brain",
+      "Stomach",
+      "Lungs",
+      "Heart"
+    ],
+    "correctAnswer": "Heart",
+    "explanation": "Heart is the correct answer."
+  },
+  {
+    "id": "sci-g4-134",
+    "question": "(Level 4) What do we breathe in to survive?",
+    "options": [
+      "Nitrogen",
+      "Helium",
+      "Oxygen",
+      "Carbon Dioxide"
+    ],
+    "correctAnswer": "Oxygen",
+    "explanation": "Oxygen is the correct answer."
+  },
+  {
+    "id": "sci-g4-135",
+    "question": "(Level 4) What freezes into ice?",
+    "options": [
+      "Oil",
+      "Milk",
+      "Juice",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-136",
+    "question": "(Level 4) What type of animal is a frog?",
+    "options": [
+      "Mammal",
+      "Reptile",
+      "Amphibian",
+      "Bird"
+    ],
+    "correctAnswer": "Amphibian",
+    "explanation": "Amphibian is the correct answer."
+  },
+  {
+    "id": "sci-g4-137",
+    "question": "(Level 4) Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Saturn"
+    ],
+    "correctAnswer": "Mars",
+    "explanation": "Mars is the correct answer."
+  },
+  {
+    "id": "sci-g4-138",
+    "question": "(Level 4) What is the boiling point of water?",
+    "options": [
+      "100°C",
+      "50°C",
+      "0°C",
+      "200°C"
+    ],
+    "correctAnswer": "100°C",
+    "explanation": "100°C is the correct answer."
+  },
+  {
+    "id": "sci-g4-139",
+    "question": "(Level 4) What covers most of the Earth?",
+    "options": [
+      "Sand",
+      "Land",
+      "Ice",
+      "Water"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-140",
+    "question": "(Level 4) What part of the body is used for seeing?",
+    "options": [
+      "Ears",
+      "Eyes",
+      "Nose",
+      "Mouth"
+    ],
+    "correctAnswer": "Eyes",
+    "explanation": "Eyes is the correct answer."
+  },
+  {
+    "id": "sci-g4-141",
+    "question": "(Level 4) What do birds use to fly?",
+    "options": [
+      "Wings",
+      "Legs",
+      "Tails",
+      "Fins"
+    ],
+    "correctAnswer": "Wings",
+    "explanation": "Wings is the correct answer."
+  },
+  {
+    "id": "sci-g4-142",
+    "question": "(Level 4) Which of these melts in the sun?",
+    "options": [
+      "Ice Cream",
+      "Wood",
+      "Metal",
+      "Rock"
+    ],
+    "correctAnswer": "Ice Cream",
+    "explanation": "Ice Cream is the correct answer."
+  },
+  {
+    "id": "sci-g4-143",
+    "question": "(Level 4) What is the center of our solar system?",
+    "options": [
+      "Sun",
+      "Moon",
+      "Earth",
+      "Jupiter"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-144",
+    "question": "(Level 4) What helps a fish breathe underwater?",
+    "options": [
+      "Lungs",
+      "Gills",
+      "Scales",
+      "Fins"
+    ],
+    "correctAnswer": "Gills",
+    "explanation": "Gills is the correct answer."
+  },
+  {
+    "id": "sci-g4-145",
+    "question": "(Level 4) What comes after a rainstorm?",
+    "options": [
+      "Tornado",
+      "Earthquake",
+      "Snow",
+      "Rainbow"
+    ],
+    "correctAnswer": "Rainbow",
+    "explanation": "Rainbow is the correct answer."
+  },
+  {
+    "id": "sci-g4-146",
+    "question": "(Level 4) What pushes and pulls iron objects?",
+    "options": [
+      "String",
+      "Tape",
+      "Battery",
+      "Magnet"
+    ],
+    "correctAnswer": "Magnet",
+    "explanation": "Magnet is the correct answer."
+  },
+  {
+    "id": "sci-g4-147",
+    "question": "(Level 4) Which of these is a healthy snack?",
+    "options": [
+      "Soda",
+      "Chips",
+      "Candy",
+      "Apple"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple is the correct answer."
+  },
+  {
+    "id": "sci-g4-148",
+    "question": "(Level 4) What do you use to measure temperature?",
+    "options": [
+      "Ruler",
+      "Clock",
+      "Thermometer",
+      "Scale"
+    ],
+    "correctAnswer": "Thermometer",
+    "explanation": "Thermometer is the correct answer."
+  },
+  {
+    "id": "sci-g4-149",
+    "question": "(Level 4) What protects our brain?",
+    "options": [
+      "Hair",
+      "Skull",
+      "Skin",
+      "Muscles"
+    ],
+    "correctAnswer": "Skull",
+    "explanation": "Skull is the correct answer."
+  },
+  {
+    "id": "sci-g4-150",
+    "question": "(Level 4) Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Venus",
+      "Mars",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer."
+  },
+  {
+    "id": "sci-g4-151",
+    "question": "(Level 4) What do plants need to grow?",
+    "options": [
+      "Soda",
+      "Sunlight and Water",
+      "Darkness",
+      "Fire"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-152",
+    "question": "(Level 4) What is H2O?",
+    "options": [
+      "Helium",
+      "Oxygen",
+      "Water",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-153",
+    "question": "(Level 4) What part of the plant absorbs water?",
+    "options": [
+      "Flower",
+      "Stem",
+      "Leaves",
+      "Roots"
+    ],
+    "correctAnswer": "Roots",
+    "explanation": "Roots is the correct answer."
+  },
+  {
+    "id": "sci-g4-154",
+    "question": "(Level 4) Which animal is a mammal?",
+    "options": [
+      "Snake",
+      "Dog",
+      "Parrot",
+      "Shark"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog is the correct answer."
+  },
+  {
+    "id": "sci-g4-155",
+    "question": "(Level 4) What is the largest planet in our solar system?",
+    "options": [
+      "Earth",
+      "Saturn",
+      "Jupiter",
+      "Mars"
+    ],
+    "correctAnswer": "Jupiter",
+    "explanation": "Jupiter is the correct answer."
+  },
+  {
+    "id": "sci-g4-156",
+    "question": "(Level 4) What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Oxygen",
+      "Soil",
+      "Water"
+    ],
+    "correctAnswer": "Chlorophyll",
+    "explanation": "Chlorophyll is the correct answer."
+  },
+  {
+    "id": "sci-g4-157",
+    "question": "(Level 4) Which of these is a source of light?",
+    "options": [
+      "Moon",
+      "Mirror",
+      "Glass",
+      "Sun"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-158",
+    "question": "(Level 4) What do bees collect from flowers?",
+    "options": [
+      "Nectar",
+      "Water",
+      "Leaves",
+      "Roots"
+    ],
+    "correctAnswer": "Nectar",
+    "explanation": "Nectar is the correct answer."
+  },
+  {
+    "id": "sci-g4-159",
+    "question": "(Level 4) How many legs does an insect have?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 is the correct answer."
+  },
+  {
+    "id": "sci-g4-160",
+    "question": "(Level 4) What force keeps us on the ground?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Magic",
+      "Friction"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer."
+  },
+  {
+    "id": "sci-g4-161",
+    "question": "(Level 4) What do caterpillars turn into?",
+    "options": [
+      "Spiders",
+      "Worms",
+      "Bees",
+      "Butterflies"
+    ],
+    "correctAnswer": "Butterflies",
+    "explanation": "Butterflies is the correct answer."
+  },
+  {
+    "id": "sci-g4-162",
+    "question": "(Level 4) Which of these is a liquid?",
+    "options": [
+      "Ice",
+      "Wood",
+      "Milk",
+      "Rock"
+    ],
+    "correctAnswer": "Milk",
+    "explanation": "Milk is the correct answer."
+  },
+  {
+    "id": "sci-g4-163",
+    "question": "(Level 4) What organ pumps blood in our body?",
+    "options": [
+      "Stomach",
+      "Heart",
+      "Lungs",
+      "Brain"
+    ],
+    "correctAnswer": "Heart",
+    "explanation": "Heart is the correct answer."
+  },
+  {
+    "id": "sci-g4-164",
+    "question": "(Level 4) What do we breathe in to survive?",
+    "options": [
+      "Oxygen",
+      "Carbon Dioxide",
+      "Nitrogen",
+      "Helium"
+    ],
+    "correctAnswer": "Oxygen",
+    "explanation": "Oxygen is the correct answer."
+  },
+  {
+    "id": "sci-g4-165",
+    "question": "(Level 4) What freezes into ice?",
+    "options": [
+      "Milk",
+      "Oil",
+      "Water",
+      "Juice"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-166",
+    "question": "(Level 4) What type of animal is a frog?",
+    "options": [
+      "Amphibian",
+      "Bird",
+      "Mammal",
+      "Reptile"
+    ],
+    "correctAnswer": "Amphibian",
+    "explanation": "Amphibian is the correct answer."
+  },
+  {
+    "id": "sci-g4-167",
+    "question": "(Level 4) Which planet is known as the Red Planet?",
+    "options": [
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Venus"
+    ],
+    "correctAnswer": "Mars",
+    "explanation": "Mars is the correct answer."
+  },
+  {
+    "id": "sci-g4-168",
+    "question": "(Level 4) What is the boiling point of water?",
+    "options": [
+      "0°C",
+      "50°C",
+      "200°C",
+      "100°C"
+    ],
+    "correctAnswer": "100°C",
+    "explanation": "100°C is the correct answer."
+  },
+  {
+    "id": "sci-g4-169",
+    "question": "(Level 4) What covers most of the Earth?",
+    "options": [
+      "Ice",
+      "Water",
+      "Land",
+      "Sand"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-170",
+    "question": "(Level 4) What part of the body is used for seeing?",
+    "options": [
+      "Mouth",
+      "Nose",
+      "Ears",
+      "Eyes"
+    ],
+    "correctAnswer": "Eyes",
+    "explanation": "Eyes is the correct answer."
+  },
+  {
+    "id": "sci-g4-171",
+    "question": "(Level 4) What do birds use to fly?",
+    "options": [
+      "Wings",
+      "Legs",
+      "Tails",
+      "Fins"
+    ],
+    "correctAnswer": "Wings",
+    "explanation": "Wings is the correct answer."
+  },
+  {
+    "id": "sci-g4-172",
+    "question": "(Level 4) Which of these melts in the sun?",
+    "options": [
+      "Wood",
+      "Metal",
+      "Rock",
+      "Ice Cream"
+    ],
+    "correctAnswer": "Ice Cream",
+    "explanation": "Ice Cream is the correct answer."
+  },
+  {
+    "id": "sci-g4-173",
+    "question": "(Level 4) What is the center of our solar system?",
+    "options": [
+      "Jupiter",
+      "Moon",
+      "Earth",
+      "Sun"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-174",
+    "question": "(Level 4) What helps a fish breathe underwater?",
+    "options": [
+      "Fins",
+      "Lungs",
+      "Scales",
+      "Gills"
+    ],
+    "correctAnswer": "Gills",
+    "explanation": "Gills is the correct answer."
+  },
+  {
+    "id": "sci-g4-175",
+    "question": "(Level 4) What comes after a rainstorm?",
+    "options": [
+      "Earthquake",
+      "Tornado",
+      "Snow",
+      "Rainbow"
+    ],
+    "correctAnswer": "Rainbow",
+    "explanation": "Rainbow is the correct answer."
+  },
+  {
+    "id": "sci-g4-176",
+    "question": "(Level 4) What pushes and pulls iron objects?",
+    "options": [
+      "Magnet",
+      "Battery",
+      "String",
+      "Tape"
+    ],
+    "correctAnswer": "Magnet",
+    "explanation": "Magnet is the correct answer."
+  },
+  {
+    "id": "sci-g4-177",
+    "question": "(Level 4) Which of these is a healthy snack?",
+    "options": [
+      "Soda",
+      "Apple",
+      "Candy",
+      "Chips"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple is the correct answer."
+  },
+  {
+    "id": "sci-g4-178",
+    "question": "(Level 4) What do you use to measure temperature?",
+    "options": [
+      "Thermometer",
+      "Scale",
+      "Ruler",
+      "Clock"
+    ],
+    "correctAnswer": "Thermometer",
+    "explanation": "Thermometer is the correct answer."
+  },
+  {
+    "id": "sci-g4-179",
+    "question": "(Level 4) What protects our brain?",
+    "options": [
+      "Hair",
+      "Skin",
+      "Skull",
+      "Muscles"
+    ],
+    "correctAnswer": "Skull",
+    "explanation": "Skull is the correct answer."
+  },
+  {
+    "id": "sci-g4-180",
+    "question": "(Level 4) Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "explanation": "Mercury is the correct answer."
+  },
+  {
+    "id": "sci-g4-181",
+    "question": "(Level 4) What do plants need to grow?",
+    "options": [
+      "Sunlight and Water",
+      "Fire",
+      "Soda",
+      "Darkness"
+    ],
+    "correctAnswer": "Sunlight and Water",
+    "explanation": "Sunlight and Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-182",
+    "question": "(Level 4) What is H2O?",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Helium",
+      "Gold"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-183",
+    "question": "(Level 4) What part of the plant absorbs water?",
+    "options": [
+      "Flower",
+      "Roots",
+      "Leaves",
+      "Stem"
+    ],
+    "correctAnswer": "Roots",
+    "explanation": "Roots is the correct answer."
+  },
+  {
+    "id": "sci-g4-184",
+    "question": "(Level 4) Which animal is a mammal?",
+    "options": [
+      "Snake",
+      "Dog",
+      "Parrot",
+      "Shark"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog is the correct answer."
+  },
+  {
+    "id": "sci-g4-185",
+    "question": "(Level 4) What is the largest planet in our solar system?",
+    "options": [
+      "Jupiter",
+      "Mars",
+      "Earth",
+      "Saturn"
+    ],
+    "correctAnswer": "Jupiter",
+    "explanation": "Jupiter is the correct answer."
+  },
+  {
+    "id": "sci-g4-186",
+    "question": "(Level 4) What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Water",
+      "Soil",
+      "Oxygen"
+    ],
+    "correctAnswer": "Chlorophyll",
+    "explanation": "Chlorophyll is the correct answer."
+  },
+  {
+    "id": "sci-g4-187",
+    "question": "(Level 4) Which of these is a source of light?",
+    "options": [
+      "Sun",
+      "Moon",
+      "Mirror",
+      "Glass"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun is the correct answer."
+  },
+  {
+    "id": "sci-g4-188",
+    "question": "(Level 4) What do bees collect from flowers?",
+    "options": [
+      "Roots",
+      "Leaves",
+      "Water",
+      "Nectar"
+    ],
+    "correctAnswer": "Nectar",
+    "explanation": "Nectar is the correct answer."
+  },
+  {
+    "id": "sci-g4-189",
+    "question": "(Level 4) How many legs does an insect have?",
+    "options": [
+      "6",
+      "8",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 is the correct answer."
+  },
+  {
+    "id": "sci-g4-190",
+    "question": "(Level 4) What force keeps us on the ground?",
+    "options": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Magic"
+    ],
+    "correctAnswer": "Gravity",
+    "explanation": "Gravity is the correct answer."
+  },
+  {
+    "id": "sci-g4-191",
+    "question": "(Level 4) What do caterpillars turn into?",
+    "options": [
+      "Spiders",
+      "Worms",
+      "Bees",
+      "Butterflies"
+    ],
+    "correctAnswer": "Butterflies",
+    "explanation": "Butterflies is the correct answer."
+  },
+  {
+    "id": "sci-g4-192",
+    "question": "(Level 4) Which of these is a liquid?",
+    "options": [
+      "Rock",
+      "Milk",
+      "Wood",
+      "Ice"
+    ],
+    "correctAnswer": "Milk",
+    "explanation": "Milk is the correct answer."
+  },
+  {
+    "id": "sci-g4-193",
+    "question": "(Level 4) What organ pumps blood in our body?",
+    "options": [
+      "Lungs",
+      "Heart",
+      "Brain",
+      "Stomach"
+    ],
+    "correctAnswer": "Heart",
+    "explanation": "Heart is the correct answer."
+  },
+  {
+    "id": "sci-g4-194",
+    "question": "(Level 4) What do we breathe in to survive?",
+    "options": [
+      "Carbon Dioxide",
+      "Nitrogen",
+      "Oxygen",
+      "Helium"
+    ],
+    "correctAnswer": "Oxygen",
+    "explanation": "Oxygen is the correct answer."
+  },
+  {
+    "id": "sci-g4-195",
+    "question": "(Level 4) What freezes into ice?",
+    "options": [
+      "Oil",
+      "Water",
+      "Juice",
+      "Milk"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  },
+  {
+    "id": "sci-g4-196",
+    "question": "(Level 4) What type of animal is a frog?",
+    "options": [
+      "Mammal",
+      "Bird",
+      "Reptile",
+      "Amphibian"
+    ],
+    "correctAnswer": "Amphibian",
+    "explanation": "Amphibian is the correct answer."
+  },
+  {
+    "id": "sci-g4-197",
+    "question": "(Level 4) Which planet is known as the Red Planet?",
+    "options": [
+      "Saturn",
+      "Venus",
+      "Jupiter",
+      "Mars"
+    ],
+    "correctAnswer": "Mars",
+    "explanation": "Mars is the correct answer."
+  },
+  {
+    "id": "sci-g4-198",
+    "question": "(Level 4) What is the boiling point of water?",
+    "options": [
+      "200°C",
+      "0°C",
+      "50°C",
+      "100°C"
+    ],
+    "correctAnswer": "100°C",
+    "explanation": "100°C is the correct answer."
+  },
+  {
+    "id": "sci-g4-199",
+    "question": "(Level 4) What covers most of the Earth?",
+    "options": [
+      "Water",
+      "Land",
+      "Sand",
+      "Ice"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Water is the correct answer."
+  }
+]

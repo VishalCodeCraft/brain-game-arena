@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "eng-g2-0",
+    "question": "Which word means: \"A small furry pet that purrs.\"?",
+    "options": [
+      "Cat",
+      "Friend",
+      "Family",
+      "Run"
+    ],
+    "correctAnswer": "Cat",
+    "explanation": "Cat means A small furry pet that purrs."
+  },
+  {
+    "id": "eng-g2-1",
+    "question": "Which word means: \"Man's best friend that barks.\"?",
+    "options": [
+      "Dog",
+      "Slow",
+      "Family",
+      "Friend"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog means Man's best friend that barks."
+  },
+  {
+    "id": "eng-g2-2",
+    "question": "Which word means: \"The bright yellow star in the sky.\"?",
+    "options": [
+      "Jump",
+      "Sun",
+      "Book",
+      "Small"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun means The bright yellow star in the sky."
+  },
+  {
+    "id": "eng-g2-3",
+    "question": "Which word means: \"To move very fast on your feet.\"?",
+    "options": [
+      "Run",
+      "Sun",
+      "Jump",
+      "House"
+    ],
+    "correctAnswer": "Run",
+    "explanation": "Run means To move very fast on your feet."
+  },
+  {
+    "id": "eng-g2-4",
+    "question": "Which word means: \"To leap into the air.\"?",
+    "options": [
+      "Cat",
+      "Run",
+      "Apple",
+      "Jump"
+    ],
+    "correctAnswer": "Jump",
+    "explanation": "Jump means To leap into the air."
+  },
+  {
+    "id": "eng-g2-5",
+    "question": "Which word means: \"A red or green crunchy fruit.\"?",
+    "options": [
+      "Apple",
+      "Run",
+      "Slow",
+      "Sad"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple means A red or green crunchy fruit."
+  },
+  {
+    "id": "eng-g2-6",
+    "question": "Which word means: \"Pages with words and stories to read.\"?",
+    "options": [
+      "Family",
+      "Happy",
+      "Book",
+      "Cat"
+    ],
+    "correctAnswer": "Book",
+    "explanation": "Book means Pages with words and stories to read."
+  },
+  {
+    "id": "eng-g2-7",
+    "question": "Which word means: \"A tall plant with a trunk and leaves.\"?",
+    "options": [
+      "Happy",
+      "Slow",
+      "Tree",
+      "Cat"
+    ],
+    "correctAnswer": "Tree",
+    "explanation": "Tree means A tall plant with a trunk and leaves."
+  },
+  {
+    "id": "eng-g2-8",
+    "question": "Which word means: \"A vehicle with four wheels you drive.\"?",
+    "options": [
+      "Apple",
+      "Family",
+      "Fast",
+      "Car"
+    ],
+    "correctAnswer": "Car",
+    "explanation": "Car means A vehicle with four wheels you drive."
+  },
+  {
+    "id": "eng-g2-9",
+    "question": "Which word means: \"A building where people live.\"?",
+    "options": [
+      "Friend",
+      "House",
+      "Slow",
+      "Car"
+    ],
+    "correctAnswer": "House",
+    "explanation": "House means A building where people live."
+  },
+  {
+    "id": "eng-g2-10",
+    "question": "Which word means: \"An animal with wings that flies.\"?",
+    "options": [
+      "Bird",
+      "Friend",
+      "Sleep",
+      "Cat"
+    ],
+    "correctAnswer": "Bird",
+    "explanation": "Bird means An animal with wings that flies."
+  },
+  {
+    "id": "eng-g2-11",
+    "question": "Which word means: \"An animal that swims underwater.\"?",
+    "options": [
+      "Sing",
+      "House",
+      "Family",
+      "Fish"
+    ],
+    "correctAnswer": "Fish",
+    "explanation": "Fish means An animal that swims underwater."
+  },
+  {
+    "id": "eng-g2-12",
+    "question": "Which word means: \"Feeling joy and smiling.\"?",
+    "options": [
+      "Happy",
+      "Sad",
+      "Cat",
+      "Run"
+    ],
+    "correctAnswer": "Happy",
+    "explanation": "Happy means Feeling joy and smiling."
+  },
+  {
+    "id": "eng-g2-13",
+    "question": "Which word means: \"Feeling down or crying.\"?",
+    "options": [
+      "Jump",
+      "Sing",
+      "Sad",
+      "Big"
+    ],
+    "correctAnswer": "Sad",
+    "explanation": "Sad means Feeling down or crying."
+  },
+  {
+    "id": "eng-g2-14",
+    "question": "Which word means: \"Moving very quickly.\"?",
+    "options": [
+      "Apple",
+      "Eat",
+      "Fast",
+      "Friend"
+    ],
+    "correctAnswer": "Fast",
+    "explanation": "Fast means Moving very quickly."
+  },
+  {
+    "id": "eng-g2-15",
+    "question": "Which word means: \"Moving very carefully and not fast.\"?",
+    "options": [
+      "Jump",
+      "Slow",
+      "Read",
+      "House"
+    ],
+    "correctAnswer": "Slow",
+    "explanation": "Slow means Moving very carefully and not fast."
+  },
+  {
+    "id": "eng-g2-16",
+    "question": "Which word means: \"Large in size.\"?",
+    "options": [
+      "Run",
+      "Friend",
+      "Cat",
+      "Big"
+    ],
+    "correctAnswer": "Big",
+    "explanation": "Big means Large in size."
+  },
+  {
+    "id": "eng-g2-17",
+    "question": "Which word means: \"Tiny or little in size.\"?",
+    "options": [
+      "Small",
+      "Slow",
+      "Jump",
+      "Read"
+    ],
+    "correctAnswer": "Small",
+    "explanation": "Small means Tiny or little in size."
+  },
+  {
+    "id": "eng-g2-18",
+    "question": "Which word means: \"Having a high temperature, like fire.\"?",
+    "options": [
+      "Hot",
+      "Jump",
+      "Fast",
+      "Friend"
+    ],
+    "correctAnswer": "Hot",
+    "explanation": "Hot means Having a high temperature, like fire."
+  },
+  {
+    "id": "eng-g2-19",
+    "question": "Which word means: \"Having a low temperature, like ice.\"?",
+    "options": [
+      "Drink",
+      "Run",
+      "Sun",
+      "Cold"
+    ],
+    "correctAnswer": "Cold",
+    "explanation": "Cold means Having a low temperature, like ice."
+  },
+  {
+    "id": "eng-g2-20",
+    "question": "Which word means: \"To put food in your mouth and swallow.\"?",
+    "options": [
+      "Eat",
+      "Play",
+      "Tree",
+      "Apple"
+    ],
+    "correctAnswer": "Eat",
+    "explanation": "Eat means To put food in your mouth and swallow."
+  },
+  {
+    "id": "eng-g2-21",
+    "question": "Which word means: \"To swallow water or juice.\"?",
+    "options": [
+      "Cat",
+      "Bird",
+      "Drink",
+      "Hot"
+    ],
+    "correctAnswer": "Drink",
+    "explanation": "Drink means To swallow water or juice."
+  },
+  {
+    "id": "eng-g2-22",
+    "question": "Which word means: \"To rest with your eyes closed at night.\"?",
+    "options": [
+      "Sleep",
+      "Sad",
+      "Happy",
+      "Slow"
+    ],
+    "correctAnswer": "Sleep",
+    "explanation": "Sleep means To rest with your eyes closed at night."
+  },
+  {
+    "id": "eng-g2-23",
+    "question": "Which word means: \"To have fun with toys or games.\"?",
+    "options": [
+      "Cat",
+      "Hot",
+      "Friend",
+      "Play"
+    ],
+    "correctAnswer": "Play",
+    "explanation": "Play means To have fun with toys or games."
+  },
+  {
+    "id": "eng-g2-24",
+    "question": "Which word means: \"To look at words and understand them.\"?",
+    "options": [
+      "Family",
+      "Fish",
+      "Read",
+      "Sing"
+    ],
+    "correctAnswer": "Read",
+    "explanation": "Read means To look at words and understand them."
+  },
+  {
+    "id": "eng-g2-25",
+    "question": "Which word means: \"To make words with a pencil or pen.\"?",
+    "options": [
+      "Book",
+      "Sad",
+      "Slow",
+      "Write"
+    ],
+    "correctAnswer": "Write",
+    "explanation": "Write means To make words with a pencil or pen."
+  },
+  {
+    "id": "eng-g2-26",
+    "question": "Which word means: \"To make musical sounds with your voice.\"?",
+    "options": [
+      "Apple",
+      "Small",
+      "Tree",
+      "Sing"
+    ],
+    "correctAnswer": "Sing",
+    "explanation": "Sing means To make musical sounds with your voice."
+  },
+  {
+    "id": "eng-g2-27",
+    "question": "Which word means: \"To move your body to music.\"?",
+    "options": [
+      "Dance",
+      "Run",
+      "Sleep",
+      "Write"
+    ],
+    "correctAnswer": "Dance",
+    "explanation": "Dance means To move your body to music."
+  },
+  {
+    "id": "eng-g2-28",
+    "question": "Which word means: \"Someone you like and play with.\"?",
+    "options": [
+      "House",
+      "Jump",
+      "Friend",
+      "Book"
+    ],
+    "correctAnswer": "Friend",
+    "explanation": "Friend means Someone you like and play with."
+  },
+  {
+    "id": "eng-g2-29",
+    "question": "Which word means: \"People related to you, like parents.\"?",
+    "options": [
+      "Sun",
+      "Dog",
+      "Family",
+      "Slow"
+    ],
+    "correctAnswer": "Family",
+    "explanation": "Family means People related to you, like parents."
+  },
+  {
+    "id": "eng-g2-30",
+    "question": "Which word means: \"A small furry pet that purrs.\"?",
+    "options": [
+      "Sleep",
+      "Small",
+      "Family",
+      "Cat"
+    ],
+    "correctAnswer": "Cat",
+    "explanation": "Cat means A small furry pet that purrs."
+  },
+  {
+    "id": "eng-g2-31",
+    "question": "Which word means: \"Man's best friend that barks.\"?",
+    "options": [
+      "Run",
+      "Dog",
+      "Sun",
+      "Sing"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog means Man's best friend that barks."
+  },
+  {
+    "id": "eng-g2-32",
+    "question": "Which word means: \"The bright yellow star in the sky.\"?",
+    "options": [
+      "Eat",
+      "Jump",
+      "Sing",
+      "Sun"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun means The bright yellow star in the sky."
+  },
+  {
+    "id": "eng-g2-33",
+    "question": "Which word means: \"To move very fast on your feet.\"?",
+    "options": [
+      "Sing",
+      "Cat",
+      "Fast",
+      "Run"
+    ],
+    "correctAnswer": "Run",
+    "explanation": "Run means To move very fast on your feet."
+  },
+  {
+    "id": "eng-g2-34",
+    "question": "Which word means: \"To leap into the air.\"?",
+    "options": [
+      "Small",
+      "Sing",
+      "Jump",
+      "Tree"
+    ],
+    "correctAnswer": "Jump",
+    "explanation": "Jump means To leap into the air."
+  },
+  {
+    "id": "eng-g2-35",
+    "question": "Which word means: \"A red or green crunchy fruit.\"?",
+    "options": [
+      "Car",
+      "Read",
+      "Apple",
+      "Bird"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple means A red or green crunchy fruit."
+  },
+  {
+    "id": "eng-g2-36",
+    "question": "Which word means: \"Pages with words and stories to read.\"?",
+    "options": [
+      "Write",
+      "Family",
+      "Book",
+      "Car"
+    ],
+    "correctAnswer": "Book",
+    "explanation": "Book means Pages with words and stories to read."
+  },
+  {
+    "id": "eng-g2-37",
+    "question": "Which word means: \"A tall plant with a trunk and leaves.\"?",
+    "options": [
+      "Tree",
+      "Read",
+      "Run",
+      "Car"
+    ],
+    "correctAnswer": "Tree",
+    "explanation": "Tree means A tall plant with a trunk and leaves."
+  },
+  {
+    "id": "eng-g2-38",
+    "question": "Which word means: \"A vehicle with four wheels you drive.\"?",
+    "options": [
+      "Fast",
+      "Hot",
+      "Car",
+      "Jump"
+    ],
+    "correctAnswer": "Car",
+    "explanation": "Car means A vehicle with four wheels you drive."
+  },
+  {
+    "id": "eng-g2-39",
+    "question": "Which word means: \"A building where people live.\"?",
+    "options": [
+      "Family",
+      "House",
+      "Cold",
+      "Play"
+    ],
+    "correctAnswer": "House",
+    "explanation": "House means A building where people live."
+  },
+  {
+    "id": "eng-g2-40",
+    "question": "Which word means: \"An animal with wings that flies.\"?",
+    "options": [
+      "Friend",
+      "Cat",
+      "Run",
+      "Bird"
+    ],
+    "correctAnswer": "Bird",
+    "explanation": "Bird means An animal with wings that flies."
+  },
+  {
+    "id": "eng-g2-41",
+    "question": "Which word means: \"An animal that swims underwater.\"?",
+    "options": [
+      "Sing",
+      "Eat",
+      "Cat",
+      "Fish"
+    ],
+    "correctAnswer": "Fish",
+    "explanation": "Fish means An animal that swims underwater."
+  },
+  {
+    "id": "eng-g2-42",
+    "question": "Which word means: \"Feeling joy and smiling.\"?",
+    "options": [
+      "Happy",
+      "Read",
+      "Tree",
+      "Cat"
+    ],
+    "correctAnswer": "Happy",
+    "explanation": "Happy means Feeling joy and smiling."
+  },
+  {
+    "id": "eng-g2-43",
+    "question": "Which word means: \"Feeling down or crying.\"?",
+    "options": [
+      "Sad",
+      "Dance",
+      "Cold",
+      "Eat"
+    ],
+    "correctAnswer": "Sad",
+    "explanation": "Sad means Feeling down or crying."
+  },
+  {
+    "id": "eng-g2-44",
+    "question": "Which word means: \"Moving very quickly.\"?",
+    "options": [
+      "Fast",
+      "Play",
+      "Hot",
+      "Dog"
+    ],
+    "correctAnswer": "Fast",
+    "explanation": "Fast means Moving very quickly."
+  },
+  {
+    "id": "eng-g2-45",
+    "question": "Which word means: \"Moving very carefully and not fast.\"?",
+    "options": [
+      "Tree",
+      "Happy",
+      "Dog",
+      "Slow"
+    ],
+    "correctAnswer": "Slow",
+    "explanation": "Slow means Moving very carefully and not fast."
+  },
+  {
+    "id": "eng-g2-46",
+    "question": "Which word means: \"Large in size.\"?",
+    "options": [
+      "Big",
+      "Sad",
+      "Fast",
+      "Drink"
+    ],
+    "correctAnswer": "Big",
+    "explanation": "Big means Large in size."
+  },
+  {
+    "id": "eng-g2-47",
+    "question": "Which word means: \"Tiny or little in size.\"?",
+    "options": [
+      "Small",
+      "Friend",
+      "Cat",
+      "Cold"
+    ],
+    "correctAnswer": "Small",
+    "explanation": "Small means Tiny or little in size."
+  },
+  {
+    "id": "eng-g2-48",
+    "question": "Which word means: \"Having a high temperature, like fire.\"?",
+    "options": [
+      "Small",
+      "Tree",
+      "Sun",
+      "Hot"
+    ],
+    "correctAnswer": "Hot",
+    "explanation": "Hot means Having a high temperature, like fire."
+  },
+  {
+    "id": "eng-g2-49",
+    "question": "Which word means: \"Having a low temperature, like ice.\"?",
+    "options": [
+      "Cat",
+      "Friend",
+      "Cold",
+      "Slow"
+    ],
+    "correctAnswer": "Cold",
+    "explanation": "Cold means Having a low temperature, like ice."
+  },
+  {
+    "id": "eng-g2-50",
+    "question": "Which word means: \"To put food in your mouth and swallow.\"?",
+    "options": [
+      "Cat",
+      "Slow",
+      "Fish",
+      "Eat"
+    ],
+    "correctAnswer": "Eat",
+    "explanation": "Eat means To put food in your mouth and swallow."
+  },
+  {
+    "id": "eng-g2-51",
+    "question": "Which word means: \"To swallow water or juice.\"?",
+    "options": [
+      "Drink",
+      "Apple",
+      "Jump",
+      "Hot"
+    ],
+    "correctAnswer": "Drink",
+    "explanation": "Drink means To swallow water or juice."
+  },
+  {
+    "id": "eng-g2-52",
+    "question": "Which word means: \"To rest with your eyes closed at night.\"?",
+    "options": [
+      "Sleep",
+      "Tree",
+      "Dog",
+      "Write"
+    ],
+    "correctAnswer": "Sleep",
+    "explanation": "Sleep means To rest with your eyes closed at night."
+  },
+  {
+    "id": "eng-g2-53",
+    "question": "Which word means: \"To have fun with toys or games.\"?",
+    "options": [
+      "Run",
+      "Play",
+      "Slow",
+      "Happy"
+    ],
+    "correctAnswer": "Play",
+    "explanation": "Play means To have fun with toys or games."
+  },
+  {
+    "id": "eng-g2-54",
+    "question": "Which word means: \"To look at words and understand them.\"?",
+    "options": [
+      "Big",
+      "Car",
+      "Read",
+      "Small"
+    ],
+    "correctAnswer": "Read",
+    "explanation": "Read means To look at words and understand them."
+  },
+  {
+    "id": "eng-g2-55",
+    "question": "Which word means: \"To make words with a pencil or pen.\"?",
+    "options": [
+      "Bird",
+      "Write",
+      "Family",
+      "Apple"
+    ],
+    "correctAnswer": "Write",
+    "explanation": "Write means To make words with a pencil or pen."
+  },
+  {
+    "id": "eng-g2-56",
+    "question": "Which word means: \"To make musical sounds with your voice.\"?",
+    "options": [
+      "Sing",
+      "Jump",
+      "Happy",
+      "House"
+    ],
+    "correctAnswer": "Sing",
+    "explanation": "Sing means To make musical sounds with your voice."
+  },
+  {
+    "id": "eng-g2-57",
+    "question": "Which word means: \"To move your body to music.\"?",
+    "options": [
+      "Jump",
+      "Sing",
+      "Sad",
+      "Dance"
+    ],
+    "correctAnswer": "Dance",
+    "explanation": "Dance means To move your body to music."
+  },
+  {
+    "id": "eng-g2-58",
+    "question": "Which word means: \"Someone you like and play with.\"?",
+    "options": [
+      "Cat",
+      "Friend",
+      "Write",
+      "Sleep"
+    ],
+    "correctAnswer": "Friend",
+    "explanation": "Friend means Someone you like and play with."
+  },
+  {
+    "id": "eng-g2-59",
+    "question": "Which word means: \"People related to you, like parents.\"?",
+    "options": [
+      "Family",
+      "Sleep",
+      "Cold",
+      "Jump"
+    ],
+    "correctAnswer": "Family",
+    "explanation": "Family means People related to you, like parents."
+  },
+  {
+    "id": "eng-g2-60",
+    "question": "Which word means: \"A small furry pet that purrs.\"?",
+    "options": [
+      "Book",
+      "Bird",
+      "Cat",
+      "Dog"
+    ],
+    "correctAnswer": "Cat",
+    "explanation": "Cat means A small furry pet that purrs."
+  },
+  {
+    "id": "eng-g2-61",
+    "question": "Which word means: \"Man's best friend that barks.\"?",
+    "options": [
+      "Hot",
+      "Happy",
+      "Dog",
+      "Drink"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog means Man's best friend that barks."
+  },
+  {
+    "id": "eng-g2-62",
+    "question": "Which word means: \"The bright yellow star in the sky.\"?",
+    "options": [
+      "Eat",
+      "Sun",
+      "Sleep",
+      "Family"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun means The bright yellow star in the sky."
+  },
+  {
+    "id": "eng-g2-63",
+    "question": "Which word means: \"To move very fast on your feet.\"?",
+    "options": [
+      "Read",
+      "Apple",
+      "Happy",
+      "Run"
+    ],
+    "correctAnswer": "Run",
+    "explanation": "Run means To move very fast on your feet."
+  },
+  {
+    "id": "eng-g2-64",
+    "question": "Which word means: \"To leap into the air.\"?",
+    "options": [
+      "Jump",
+      "Cat",
+      "Eat",
+      "Book"
+    ],
+    "correctAnswer": "Jump",
+    "explanation": "Jump means To leap into the air."
+  },
+  {
+    "id": "eng-g2-65",
+    "question": "Which word means: \"A red or green crunchy fruit.\"?",
+    "options": [
+      "Apple",
+      "Big",
+      "Sun",
+      "Small"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple means A red or green crunchy fruit."
+  },
+  {
+    "id": "eng-g2-66",
+    "question": "Which word means: \"Pages with words and stories to read.\"?",
+    "options": [
+      "Book",
+      "House",
+      "Dog",
+      "Run"
+    ],
+    "correctAnswer": "Book",
+    "explanation": "Book means Pages with words and stories to read."
+  },
+  {
+    "id": "eng-g2-67",
+    "question": "Which word means: \"A tall plant with a trunk and leaves.\"?",
+    "options": [
+      "Tree",
+      "Dog",
+      "Slow",
+      "Jump"
+    ],
+    "correctAnswer": "Tree",
+    "explanation": "Tree means A tall plant with a trunk and leaves."
+  },
+  {
+    "id": "eng-g2-68",
+    "question": "Which word means: \"A vehicle with four wheels you drive.\"?",
+    "options": [
+      "Cat",
+      "Car",
+      "Jump",
+      "Play"
+    ],
+    "correctAnswer": "Car",
+    "explanation": "Car means A vehicle with four wheels you drive."
+  },
+  {
+    "id": "eng-g2-69",
+    "question": "Which word means: \"A building where people live.\"?",
+    "options": [
+      "House",
+      "Cat",
+      "Run",
+      "Small"
+    ],
+    "correctAnswer": "House",
+    "explanation": "House means A building where people live."
+  },
+  {
+    "id": "eng-g2-70",
+    "question": "Which word means: \"An animal with wings that flies.\"?",
+    "options": [
+      "Bird",
+      "Sad",
+      "Apple",
+      "Dog"
+    ],
+    "correctAnswer": "Bird",
+    "explanation": "Bird means An animal with wings that flies."
+  },
+  {
+    "id": "eng-g2-71",
+    "question": "Which word means: \"An animal that swims underwater.\"?",
+    "options": [
+      "Big",
+      "Apple",
+      "Fish",
+      "Bird"
+    ],
+    "correctAnswer": "Fish",
+    "explanation": "Fish means An animal that swims underwater."
+  },
+  {
+    "id": "eng-g2-72",
+    "question": "Which word means: \"Feeling joy and smiling.\"?",
+    "options": [
+      "House",
+      "Happy",
+      "Hot",
+      "Fast"
+    ],
+    "correctAnswer": "Happy",
+    "explanation": "Happy means Feeling joy and smiling."
+  },
+  {
+    "id": "eng-g2-73",
+    "question": "Which word means: \"Feeling down or crying.\"?",
+    "options": [
+      "Drink",
+      "Happy",
+      "Sad",
+      "Dance"
+    ],
+    "correctAnswer": "Sad",
+    "explanation": "Sad means Feeling down or crying."
+  },
+  {
+    "id": "eng-g2-74",
+    "question": "Which word means: \"Moving very quickly.\"?",
+    "options": [
+      "Dog",
+      "Sing",
+      "Cat",
+      "Fast"
+    ],
+    "correctAnswer": "Fast",
+    "explanation": "Fast means Moving very quickly."
+  },
+  {
+    "id": "eng-g2-75",
+    "question": "Which word means: \"Moving very carefully and not fast.\"?",
+    "options": [
+      "Dance",
+      "Eat",
+      "Slow",
+      "Fast"
+    ],
+    "correctAnswer": "Slow",
+    "explanation": "Slow means Moving very carefully and not fast."
+  },
+  {
+    "id": "eng-g2-76",
+    "question": "Which word means: \"Large in size.\"?",
+    "options": [
+      "Cat",
+      "Big",
+      "Sleep",
+      "Tree"
+    ],
+    "correctAnswer": "Big",
+    "explanation": "Big means Large in size."
+  },
+  {
+    "id": "eng-g2-77",
+    "question": "Which word means: \"Tiny or little in size.\"?",
+    "options": [
+      "Read",
+      "Happy",
+      "Play",
+      "Small"
+    ],
+    "correctAnswer": "Small",
+    "explanation": "Small means Tiny or little in size."
+  },
+  {
+    "id": "eng-g2-78",
+    "question": "Which word means: \"Having a high temperature, like fire.\"?",
+    "options": [
+      "Drink",
+      "Jump",
+      "Tree",
+      "Hot"
+    ],
+    "correctAnswer": "Hot",
+    "explanation": "Hot means Having a high temperature, like fire."
+  },
+  {
+    "id": "eng-g2-79",
+    "question": "Which word means: \"Having a low temperature, like ice.\"?",
+    "options": [
+      "Cold",
+      "Cat",
+      "Dog",
+      "Book"
+    ],
+    "correctAnswer": "Cold",
+    "explanation": "Cold means Having a low temperature, like ice."
+  },
+  {
+    "id": "eng-g2-80",
+    "question": "Which word means: \"To put food in your mouth and swallow.\"?",
+    "options": [
+      "Jump",
+      "Big",
+      "Eat",
+      "Dance"
+    ],
+    "correctAnswer": "Eat",
+    "explanation": "Eat means To put food in your mouth and swallow."
+  },
+  {
+    "id": "eng-g2-81",
+    "question": "Which word means: \"To swallow water or juice.\"?",
+    "options": [
+      "Dog",
+      "Sad",
+      "Read",
+      "Drink"
+    ],
+    "correctAnswer": "Drink",
+    "explanation": "Drink means To swallow water or juice."
+  },
+  {
+    "id": "eng-g2-82",
+    "question": "Which word means: \"To rest with your eyes closed at night.\"?",
+    "options": [
+      "Play",
+      "Sleep",
+      "Eat",
+      "Slow"
+    ],
+    "correctAnswer": "Sleep",
+    "explanation": "Sleep means To rest with your eyes closed at night."
+  },
+  {
+    "id": "eng-g2-83",
+    "question": "Which word means: \"To have fun with toys or games.\"?",
+    "options": [
+      "Book",
+      "Tree",
+      "Read",
+      "Play"
+    ],
+    "correctAnswer": "Play",
+    "explanation": "Play means To have fun with toys or games."
+  },
+  {
+    "id": "eng-g2-84",
+    "question": "Which word means: \"To look at words and understand them.\"?",
+    "options": [
+      "Family",
+      "Read",
+      "Hot",
+      "Eat"
+    ],
+    "correctAnswer": "Read",
+    "explanation": "Read means To look at words and understand them."
+  },
+  {
+    "id": "eng-g2-85",
+    "question": "Which word means: \"To make words with a pencil or pen.\"?",
+    "options": [
+      "Fish",
+      "Sing",
+      "Sun",
+      "Write"
+    ],
+    "correctAnswer": "Write",
+    "explanation": "Write means To make words with a pencil or pen."
+  },
+  {
+    "id": "eng-g2-86",
+    "question": "Which word means: \"To make musical sounds with your voice.\"?",
+    "options": [
+      "Sing",
+      "Play",
+      "Book",
+      "Run"
+    ],
+    "correctAnswer": "Sing",
+    "explanation": "Sing means To make musical sounds with your voice."
+  },
+  {
+    "id": "eng-g2-87",
+    "question": "Which word means: \"To move your body to music.\"?",
+    "options": [
+      "Small",
+      "Dance",
+      "Apple",
+      "Cold"
+    ],
+    "correctAnswer": "Dance",
+    "explanation": "Dance means To move your body to music."
+  },
+  {
+    "id": "eng-g2-88",
+    "question": "Which word means: \"Someone you like and play with.\"?",
+    "options": [
+      "Cat",
+      "Friend",
+      "Dog",
+      "Family"
+    ],
+    "correctAnswer": "Friend",
+    "explanation": "Friend means Someone you like and play with."
+  },
+  {
+    "id": "eng-g2-89",
+    "question": "Which word means: \"People related to you, like parents.\"?",
+    "options": [
+      "Hot",
+      "Run",
+      "Bird",
+      "Family"
+    ],
+    "correctAnswer": "Family",
+    "explanation": "Family means People related to you, like parents."
+  },
+  {
+    "id": "eng-g2-90",
+    "question": "Which word means: \"A small furry pet that purrs.\"?",
+    "options": [
+      "Cat",
+      "Big",
+      "Friend",
+      "Happy"
+    ],
+    "correctAnswer": "Cat",
+    "explanation": "Cat means A small furry pet that purrs."
+  },
+  {
+    "id": "eng-g2-91",
+    "question": "Which word means: \"Man's best friend that barks.\"?",
+    "options": [
+      "Dog",
+      "Happy",
+      "Write",
+      "Cat"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog means Man's best friend that barks."
+  },
+  {
+    "id": "eng-g2-92",
+    "question": "Which word means: \"The bright yellow star in the sky.\"?",
+    "options": [
+      "Sun",
+      "Jump",
+      "Fish",
+      "Big"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun means The bright yellow star in the sky."
+  },
+  {
+    "id": "eng-g2-93",
+    "question": "Which word means: \"To move very fast on your feet.\"?",
+    "options": [
+      "Hot",
+      "Run",
+      "Cold",
+      "Happy"
+    ],
+    "correctAnswer": "Run",
+    "explanation": "Run means To move very fast on your feet."
+  },
+  {
+    "id": "eng-g2-94",
+    "question": "Which word means: \"To leap into the air.\"?",
+    "options": [
+      "Read",
+      "Small",
+      "Cat",
+      "Jump"
+    ],
+    "correctAnswer": "Jump",
+    "explanation": "Jump means To leap into the air."
+  },
+  {
+    "id": "eng-g2-95",
+    "question": "Which word means: \"A red or green crunchy fruit.\"?",
+    "options": [
+      "Fast",
+      "Tree",
+      "Apple",
+      "Sun"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple means A red or green crunchy fruit."
+  },
+  {
+    "id": "eng-g2-96",
+    "question": "Which word means: \"Pages with words and stories to read.\"?",
+    "options": [
+      "Book",
+      "Fish",
+      "Drink",
+      "Jump"
+    ],
+    "correctAnswer": "Book",
+    "explanation": "Book means Pages with words and stories to read."
+  },
+  {
+    "id": "eng-g2-97",
+    "question": "Which word means: \"A tall plant with a trunk and leaves.\"?",
+    "options": [
+      "Tree",
+      "Hot",
+      "Book",
+      "Play"
+    ],
+    "correctAnswer": "Tree",
+    "explanation": "Tree means A tall plant with a trunk and leaves."
+  },
+  {
+    "id": "eng-g2-98",
+    "question": "Which word means: \"A vehicle with four wheels you drive.\"?",
+    "options": [
+      "Read",
+      "Sleep",
+      "Sad",
+      "Car"
+    ],
+    "correctAnswer": "Car",
+    "explanation": "Car means A vehicle with four wheels you drive."
+  },
+  {
+    "id": "eng-g2-99",
+    "question": "Which word means: \"A building where people live.\"?",
+    "options": [
+      "Read",
+      "Write",
+      "Sad",
+      "House"
+    ],
+    "correctAnswer": "House",
+    "explanation": "House means A building where people live."
+  },
+  {
+    "id": "eng-g2-100",
+    "question": "Which word means: \"An animal with wings that flies.\"?",
+    "options": [
+      "Cat",
+      "Fish",
+      "Apple",
+      "Bird"
+    ],
+    "correctAnswer": "Bird",
+    "explanation": "Bird means An animal with wings that flies."
+  },
+  {
+    "id": "eng-g2-101",
+    "question": "Which word means: \"An animal that swims underwater.\"?",
+    "options": [
+      "Run",
+      "Fish",
+      "Small",
+      "House"
+    ],
+    "correctAnswer": "Fish",
+    "explanation": "Fish means An animal that swims underwater."
+  },
+  {
+    "id": "eng-g2-102",
+    "question": "Which word means: \"Feeling joy and smiling.\"?",
+    "options": [
+      "Slow",
+      "Fast",
+      "Happy",
+      "Jump"
+    ],
+    "correctAnswer": "Happy",
+    "explanation": "Happy means Feeling joy and smiling."
+  },
+  {
+    "id": "eng-g2-103",
+    "question": "Which word means: \"Feeling down or crying.\"?",
+    "options": [
+      "Cat",
+      "Eat",
+      "Small",
+      "Sad"
+    ],
+    "correctAnswer": "Sad",
+    "explanation": "Sad means Feeling down or crying."
+  },
+  {
+    "id": "eng-g2-104",
+    "question": "Which word means: \"Moving very quickly.\"?",
+    "options": [
+      "Fast",
+      "Bird",
+      "Tree",
+      "Write"
+    ],
+    "correctAnswer": "Fast",
+    "explanation": "Fast means Moving very quickly."
+  },
+  {
+    "id": "eng-g2-105",
+    "question": "Which word means: \"Moving very carefully and not fast.\"?",
+    "options": [
+      "Slow",
+      "Drink",
+      "Cat",
+      "Friend"
+    ],
+    "correctAnswer": "Slow",
+    "explanation": "Slow means Moving very carefully and not fast."
+  },
+  {
+    "id": "eng-g2-106",
+    "question": "Which word means: \"Large in size.\"?",
+    "options": [
+      "Big",
+      "Fish",
+      "Sing",
+      "Run"
+    ],
+    "correctAnswer": "Big",
+    "explanation": "Big means Large in size."
+  },
+  {
+    "id": "eng-g2-107",
+    "question": "Which word means: \"Tiny or little in size.\"?",
+    "options": [
+      "Write",
+      "Sad",
+      "Book",
+      "Small"
+    ],
+    "correctAnswer": "Small",
+    "explanation": "Small means Tiny or little in size."
+  },
+  {
+    "id": "eng-g2-108",
+    "question": "Which word means: \"Having a high temperature, like fire.\"?",
+    "options": [
+      "Dog",
+      "Sun",
+      "Fast",
+      "Hot"
+    ],
+    "correctAnswer": "Hot",
+    "explanation": "Hot means Having a high temperature, like fire."
+  },
+  {
+    "id": "eng-g2-109",
+    "question": "Which word means: \"Having a low temperature, like ice.\"?",
+    "options": [
+      "Cold",
+      "Slow",
+      "Bird",
+      "Drink"
+    ],
+    "correctAnswer": "Cold",
+    "explanation": "Cold means Having a low temperature, like ice."
+  },
+  {
+    "id": "eng-g2-110",
+    "question": "Which word means: \"To put food in your mouth and swallow.\"?",
+    "options": [
+      "Happy",
+      "Run",
+      "Friend",
+      "Eat"
+    ],
+    "correctAnswer": "Eat",
+    "explanation": "Eat means To put food in your mouth and swallow."
+  },
+  {
+    "id": "eng-g2-111",
+    "question": "Which word means: \"To swallow water or juice.\"?",
+    "options": [
+      "Drink",
+      "Family",
+      "Write",
+      "Book"
+    ],
+    "correctAnswer": "Drink",
+    "explanation": "Drink means To swallow water or juice."
+  },
+  {
+    "id": "eng-g2-112",
+    "question": "Which word means: \"To rest with your eyes closed at night.\"?",
+    "options": [
+      "Sad",
+      "Book",
+      "Sleep",
+      "Cold"
+    ],
+    "correctAnswer": "Sleep",
+    "explanation": "Sleep means To rest with your eyes closed at night."
+  },
+  {
+    "id": "eng-g2-113",
+    "question": "Which word means: \"To have fun with toys or games.\"?",
+    "options": [
+      "Eat",
+      "Play",
+      "Small",
+      "Tree"
+    ],
+    "correctAnswer": "Play",
+    "explanation": "Play means To have fun with toys or games."
+  },
+  {
+    "id": "eng-g2-114",
+    "question": "Which word means: \"To look at words and understand them.\"?",
+    "options": [
+      "Read",
+      "Dog",
+      "Drink",
+      "Hot"
+    ],
+    "correctAnswer": "Read",
+    "explanation": "Read means To look at words and understand them."
+  },
+  {
+    "id": "eng-g2-115",
+    "question": "Which word means: \"To make words with a pencil or pen.\"?",
+    "options": [
+      "Small",
+      "Book",
+      "Write",
+      "Friend"
+    ],
+    "correctAnswer": "Write",
+    "explanation": "Write means To make words with a pencil or pen."
+  },
+  {
+    "id": "eng-g2-116",
+    "question": "Which word means: \"To make musical sounds with your voice.\"?",
+    "options": [
+      "Write",
+      "Dog",
+      "Bird",
+      "Sing"
+    ],
+    "correctAnswer": "Sing",
+    "explanation": "Sing means To make musical sounds with your voice."
+  },
+  {
+    "id": "eng-g2-117",
+    "question": "Which word means: \"To move your body to music.\"?",
+    "options": [
+      "Slow",
+      "Bird",
+      "Apple",
+      "Dance"
+    ],
+    "correctAnswer": "Dance",
+    "explanation": "Dance means To move your body to music."
+  },
+  {
+    "id": "eng-g2-118",
+    "question": "Which word means: \"Someone you like and play with.\"?",
+    "options": [
+      "Cat",
+      "Happy",
+      "Play",
+      "Friend"
+    ],
+    "correctAnswer": "Friend",
+    "explanation": "Friend means Someone you like and play with."
+  },
+  {
+    "id": "eng-g2-119",
+    "question": "Which word means: \"People related to you, like parents.\"?",
+    "options": [
+      "Family",
+      "Play",
+      "Cat",
+      "Friend"
+    ],
+    "correctAnswer": "Family",
+    "explanation": "Family means People related to you, like parents."
+  },
+  {
+    "id": "eng-g2-120",
+    "question": "Which word means: \"A small furry pet that purrs.\"?",
+    "options": [
+      "Run",
+      "House",
+      "Friend",
+      "Cat"
+    ],
+    "correctAnswer": "Cat",
+    "explanation": "Cat means A small furry pet that purrs."
+  },
+  {
+    "id": "eng-g2-121",
+    "question": "Which word means: \"Man's best friend that barks.\"?",
+    "options": [
+      "Dog",
+      "Car",
+      "Fast",
+      "Eat"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog means Man's best friend that barks."
+  },
+  {
+    "id": "eng-g2-122",
+    "question": "Which word means: \"The bright yellow star in the sky.\"?",
+    "options": [
+      "Car",
+      "Read",
+      "Sun",
+      "Fish"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun means The bright yellow star in the sky."
+  },
+  {
+    "id": "eng-g2-123",
+    "question": "Which word means: \"To move very fast on your feet.\"?",
+    "options": [
+      "Run",
+      "Tree",
+      "Sing",
+      "Fast"
+    ],
+    "correctAnswer": "Run",
+    "explanation": "Run means To move very fast on your feet."
+  },
+  {
+    "id": "eng-g2-124",
+    "question": "Which word means: \"To leap into the air.\"?",
+    "options": [
+      "Play",
+      "Small",
+      "Friend",
+      "Jump"
+    ],
+    "correctAnswer": "Jump",
+    "explanation": "Jump means To leap into the air."
+  },
+  {
+    "id": "eng-g2-125",
+    "question": "Which word means: \"A red or green crunchy fruit.\"?",
+    "options": [
+      "Sleep",
+      "Sun",
+      "Big",
+      "Apple"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple means A red or green crunchy fruit."
+  },
+  {
+    "id": "eng-g2-126",
+    "question": "Which word means: \"Pages with words and stories to read.\"?",
+    "options": [
+      "House",
+      "Book",
+      "Hot",
+      "Fast"
+    ],
+    "correctAnswer": "Book",
+    "explanation": "Book means Pages with words and stories to read."
+  },
+  {
+    "id": "eng-g2-127",
+    "question": "Which word means: \"A tall plant with a trunk and leaves.\"?",
+    "options": [
+      "Read",
+      "Cat",
+      "Fast",
+      "Tree"
+    ],
+    "correctAnswer": "Tree",
+    "explanation": "Tree means A tall plant with a trunk and leaves."
+  },
+  {
+    "id": "eng-g2-128",
+    "question": "Which word means: \"A vehicle with four wheels you drive.\"?",
+    "options": [
+      "Tree",
+      "Big",
+      "Dance",
+      "Car"
+    ],
+    "correctAnswer": "Car",
+    "explanation": "Car means A vehicle with four wheels you drive."
+  },
+  {
+    "id": "eng-g2-129",
+    "question": "Which word means: \"A building where people live.\"?",
+    "options": [
+      "Dance",
+      "Big",
+      "House",
+      "Sing"
+    ],
+    "correctAnswer": "House",
+    "explanation": "House means A building where people live."
+  },
+  {
+    "id": "eng-g2-130",
+    "question": "Which word means: \"An animal with wings that flies.\"?",
+    "options": [
+      "Fast",
+      "Fish",
+      "Run",
+      "Bird"
+    ],
+    "correctAnswer": "Bird",
+    "explanation": "Bird means An animal with wings that flies."
+  },
+  {
+    "id": "eng-g2-131",
+    "question": "Which word means: \"An animal that swims underwater.\"?",
+    "options": [
+      "Tree",
+      "Fish",
+      "House",
+      "Bird"
+    ],
+    "correctAnswer": "Fish",
+    "explanation": "Fish means An animal that swims underwater."
+  },
+  {
+    "id": "eng-g2-132",
+    "question": "Which word means: \"Feeling joy and smiling.\"?",
+    "options": [
+      "Happy",
+      "Family",
+      "Fast",
+      "Run"
+    ],
+    "correctAnswer": "Happy",
+    "explanation": "Happy means Feeling joy and smiling."
+  },
+  {
+    "id": "eng-g2-133",
+    "question": "Which word means: \"Feeling down or crying.\"?",
+    "options": [
+      "Sad",
+      "Tree",
+      "Dog",
+      "Cat"
+    ],
+    "correctAnswer": "Sad",
+    "explanation": "Sad means Feeling down or crying."
+  },
+  {
+    "id": "eng-g2-134",
+    "question": "Which word means: \"Moving very quickly.\"?",
+    "options": [
+      "Slow",
+      "Fast",
+      "Write",
+      "Jump"
+    ],
+    "correctAnswer": "Fast",
+    "explanation": "Fast means Moving very quickly."
+  },
+  {
+    "id": "eng-g2-135",
+    "question": "Which word means: \"Moving very carefully and not fast.\"?",
+    "options": [
+      "Slow",
+      "Fish",
+      "Drink",
+      "Dog"
+    ],
+    "correctAnswer": "Slow",
+    "explanation": "Slow means Moving very carefully and not fast."
+  },
+  {
+    "id": "eng-g2-136",
+    "question": "Which word means: \"Large in size.\"?",
+    "options": [
+      "Big",
+      "Cat",
+      "Tree",
+      "Drink"
+    ],
+    "correctAnswer": "Big",
+    "explanation": "Big means Large in size."
+  },
+  {
+    "id": "eng-g2-137",
+    "question": "Which word means: \"Tiny or little in size.\"?",
+    "options": [
+      "Slow",
+      "Jump",
+      "Small",
+      "Fast"
+    ],
+    "correctAnswer": "Small",
+    "explanation": "Small means Tiny or little in size."
+  },
+  {
+    "id": "eng-g2-138",
+    "question": "Which word means: \"Having a high temperature, like fire.\"?",
+    "options": [
+      "Hot",
+      "Read",
+      "Cat",
+      "Sad"
+    ],
+    "correctAnswer": "Hot",
+    "explanation": "Hot means Having a high temperature, like fire."
+  },
+  {
+    "id": "eng-g2-139",
+    "question": "Which word means: \"Having a low temperature, like ice.\"?",
+    "options": [
+      "Cold",
+      "Cat",
+      "Friend",
+      "Small"
+    ],
+    "correctAnswer": "Cold",
+    "explanation": "Cold means Having a low temperature, like ice."
+  },
+  {
+    "id": "eng-g2-140",
+    "question": "Which word means: \"To put food in your mouth and swallow.\"?",
+    "options": [
+      "Eat",
+      "Tree",
+      "Run",
+      "Cold"
+    ],
+    "correctAnswer": "Eat",
+    "explanation": "Eat means To put food in your mouth and swallow."
+  },
+  {
+    "id": "eng-g2-141",
+    "question": "Which word means: \"To swallow water or juice.\"?",
+    "options": [
+      "Cat",
+      "Sad",
+      "Hot",
+      "Drink"
+    ],
+    "correctAnswer": "Drink",
+    "explanation": "Drink means To swallow water or juice."
+  },
+  {
+    "id": "eng-g2-142",
+    "question": "Which word means: \"To rest with your eyes closed at night.\"?",
+    "options": [
+      "Sleep",
+      "Friend",
+      "Big",
+      "Fish"
+    ],
+    "correctAnswer": "Sleep",
+    "explanation": "Sleep means To rest with your eyes closed at night."
+  },
+  {
+    "id": "eng-g2-143",
+    "question": "Which word means: \"To have fun with toys or games.\"?",
+    "options": [
+      "Eat",
+      "House",
+      "Car",
+      "Play"
+    ],
+    "correctAnswer": "Play",
+    "explanation": "Play means To have fun with toys or games."
+  },
+  {
+    "id": "eng-g2-144",
+    "question": "Which word means: \"To look at words and understand them.\"?",
+    "options": [
+      "Dog",
+      "Friend",
+      "Read",
+      "Sun"
+    ],
+    "correctAnswer": "Read",
+    "explanation": "Read means To look at words and understand them."
+  },
+  {
+    "id": "eng-g2-145",
+    "question": "Which word means: \"To make words with a pencil or pen.\"?",
+    "options": [
+      "Sleep",
+      "Sun",
+      "Write",
+      "Sing"
+    ],
+    "correctAnswer": "Write",
+    "explanation": "Write means To make words with a pencil or pen."
+  },
+  {
+    "id": "eng-g2-146",
+    "question": "Which word means: \"To make musical sounds with your voice.\"?",
+    "options": [
+      "Car",
+      "Book",
+      "Sad",
+      "Sing"
+    ],
+    "correctAnswer": "Sing",
+    "explanation": "Sing means To make musical sounds with your voice."
+  },
+  {
+    "id": "eng-g2-147",
+    "question": "Which word means: \"To move your body to music.\"?",
+    "options": [
+      "Dog",
+      "Car",
+      "Dance",
+      "Run"
+    ],
+    "correctAnswer": "Dance",
+    "explanation": "Dance means To move your body to music."
+  },
+  {
+    "id": "eng-g2-148",
+    "question": "Which word means: \"Someone you like and play with.\"?",
+    "options": [
+      "Eat",
+      "Cat",
+      "Friend",
+      "Car"
+    ],
+    "correctAnswer": "Friend",
+    "explanation": "Friend means Someone you like and play with."
+  },
+  {
+    "id": "eng-g2-149",
+    "question": "Which word means: \"People related to you, like parents.\"?",
+    "options": [
+      "Eat",
+      "Dog",
+      "Family",
+      "Cat"
+    ],
+    "correctAnswer": "Family",
+    "explanation": "Family means People related to you, like parents."
+  },
+  {
+    "id": "eng-g2-150",
+    "question": "Which word means: \"A small furry pet that purrs.\"?",
+    "options": [
+      "Run",
+      "Hot",
+      "Car",
+      "Cat"
+    ],
+    "correctAnswer": "Cat",
+    "explanation": "Cat means A small furry pet that purrs."
+  },
+  {
+    "id": "eng-g2-151",
+    "question": "Which word means: \"Man's best friend that barks.\"?",
+    "options": [
+      "Dog",
+      "Apple",
+      "Cat",
+      "Sad"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog means Man's best friend that barks."
+  },
+  {
+    "id": "eng-g2-152",
+    "question": "Which word means: \"The bright yellow star in the sky.\"?",
+    "options": [
+      "Tree",
+      "Sun",
+      "Jump",
+      "Family"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun means The bright yellow star in the sky."
+  },
+  {
+    "id": "eng-g2-153",
+    "question": "Which word means: \"To move very fast on your feet.\"?",
+    "options": [
+      "Friend",
+      "Run",
+      "Fish",
+      "Big"
+    ],
+    "correctAnswer": "Run",
+    "explanation": "Run means To move very fast on your feet."
+  },
+  {
+    "id": "eng-g2-154",
+    "question": "Which word means: \"To leap into the air.\"?",
+    "options": [
+      "Jump",
+      "Bird",
+      "Cold",
+      "Run"
+    ],
+    "correctAnswer": "Jump",
+    "explanation": "Jump means To leap into the air."
+  },
+  {
+    "id": "eng-g2-155",
+    "question": "Which word means: \"A red or green crunchy fruit.\"?",
+    "options": [
+      "Apple",
+      "Book",
+      "Friend",
+      "Family"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple means A red or green crunchy fruit."
+  },
+  {
+    "id": "eng-g2-156",
+    "question": "Which word means: \"Pages with words and stories to read.\"?",
+    "options": [
+      "Play",
+      "Sun",
+      "Book",
+      "Drink"
+    ],
+    "correctAnswer": "Book",
+    "explanation": "Book means Pages with words and stories to read."
+  },
+  {
+    "id": "eng-g2-157",
+    "question": "Which word means: \"A tall plant with a trunk and leaves.\"?",
+    "options": [
+      "Small",
+      "Fish",
+      "Fast",
+      "Tree"
+    ],
+    "correctAnswer": "Tree",
+    "explanation": "Tree means A tall plant with a trunk and leaves."
+  },
+  {
+    "id": "eng-g2-158",
+    "question": "Which word means: \"A vehicle with four wheels you drive.\"?",
+    "options": [
+      "Bird",
+      "House",
+      "Run",
+      "Car"
+    ],
+    "correctAnswer": "Car",
+    "explanation": "Car means A vehicle with four wheels you drive."
+  },
+  {
+    "id": "eng-g2-159",
+    "question": "Which word means: \"A building where people live.\"?",
+    "options": [
+      "Sleep",
+      "Cat",
+      "Play",
+      "House"
+    ],
+    "correctAnswer": "House",
+    "explanation": "House means A building where people live."
+  },
+  {
+    "id": "eng-g2-160",
+    "question": "Which word means: \"An animal with wings that flies.\"?",
+    "options": [
+      "Slow",
+      "Book",
+      "Bird",
+      "Small"
+    ],
+    "correctAnswer": "Bird",
+    "explanation": "Bird means An animal with wings that flies."
+  },
+  {
+    "id": "eng-g2-161",
+    "question": "Which word means: \"An animal that swims underwater.\"?",
+    "options": [
+      "Fish",
+      "Drink",
+      "Dance",
+      "Cat"
+    ],
+    "correctAnswer": "Fish",
+    "explanation": "Fish means An animal that swims underwater."
+  },
+  {
+    "id": "eng-g2-162",
+    "question": "Which word means: \"Feeling joy and smiling.\"?",
+    "options": [
+      "Car",
+      "Cat",
+      "Happy",
+      "Tree"
+    ],
+    "correctAnswer": "Happy",
+    "explanation": "Happy means Feeling joy and smiling."
+  },
+  {
+    "id": "eng-g2-163",
+    "question": "Which word means: \"Feeling down or crying.\"?",
+    "options": [
+      "Hot",
+      "Play",
+      "House",
+      "Sad"
+    ],
+    "correctAnswer": "Sad",
+    "explanation": "Sad means Feeling down or crying."
+  },
+  {
+    "id": "eng-g2-164",
+    "question": "Which word means: \"Moving very quickly.\"?",
+    "options": [
+      "House",
+      "Book",
+      "Apple",
+      "Fast"
+    ],
+    "correctAnswer": "Fast",
+    "explanation": "Fast means Moving very quickly."
+  },
+  {
+    "id": "eng-g2-165",
+    "question": "Which word means: \"Moving very carefully and not fast.\"?",
+    "options": [
+      "Slow",
+      "Book",
+      "Sing",
+      "Friend"
+    ],
+    "correctAnswer": "Slow",
+    "explanation": "Slow means Moving very carefully and not fast."
+  },
+  {
+    "id": "eng-g2-166",
+    "question": "Which word means: \"Large in size.\"?",
+    "options": [
+      "Hot",
+      "Big",
+      "Sad",
+      "Dog"
+    ],
+    "correctAnswer": "Big",
+    "explanation": "Big means Large in size."
+  },
+  {
+    "id": "eng-g2-167",
+    "question": "Which word means: \"Tiny or little in size.\"?",
+    "options": [
+      "Dog",
+      "Write",
+      "Cat",
+      "Small"
+    ],
+    "correctAnswer": "Small",
+    "explanation": "Small means Tiny or little in size."
+  },
+  {
+    "id": "eng-g2-168",
+    "question": "Which word means: \"Having a high temperature, like fire.\"?",
+    "options": [
+      "Fast",
+      "Play",
+      "Cat",
+      "Hot"
+    ],
+    "correctAnswer": "Hot",
+    "explanation": "Hot means Having a high temperature, like fire."
+  },
+  {
+    "id": "eng-g2-169",
+    "question": "Which word means: \"Having a low temperature, like ice.\"?",
+    "options": [
+      "Car",
+      "Play",
+      "Fish",
+      "Cold"
+    ],
+    "correctAnswer": "Cold",
+    "explanation": "Cold means Having a low temperature, like ice."
+  },
+  {
+    "id": "eng-g2-170",
+    "question": "Which word means: \"To put food in your mouth and swallow.\"?",
+    "options": [
+      "Cat",
+      "Bird",
+      "Dog",
+      "Eat"
+    ],
+    "correctAnswer": "Eat",
+    "explanation": "Eat means To put food in your mouth and swallow."
+  },
+  {
+    "id": "eng-g2-171",
+    "question": "Which word means: \"To swallow water or juice.\"?",
+    "options": [
+      "Sleep",
+      "Book",
+      "Drink",
+      "Fast"
+    ],
+    "correctAnswer": "Drink",
+    "explanation": "Drink means To swallow water or juice."
+  },
+  {
+    "id": "eng-g2-172",
+    "question": "Which word means: \"To rest with your eyes closed at night.\"?",
+    "options": [
+      "Slow",
+      "Sad",
+      "Cat",
+      "Sleep"
+    ],
+    "correctAnswer": "Sleep",
+    "explanation": "Sleep means To rest with your eyes closed at night."
+  },
+  {
+    "id": "eng-g2-173",
+    "question": "Which word means: \"To have fun with toys or games.\"?",
+    "options": [
+      "Play",
+      "Read",
+      "Happy",
+      "Fish"
+    ],
+    "correctAnswer": "Play",
+    "explanation": "Play means To have fun with toys or games."
+  },
+  {
+    "id": "eng-g2-174",
+    "question": "Which word means: \"To look at words and understand them.\"?",
+    "options": [
+      "Happy",
+      "Slow",
+      "Small",
+      "Read"
+    ],
+    "correctAnswer": "Read",
+    "explanation": "Read means To look at words and understand them."
+  },
+  {
+    "id": "eng-g2-175",
+    "question": "Which word means: \"To make words with a pencil or pen.\"?",
+    "options": [
+      "Write",
+      "Cat",
+      "Apple",
+      "Big"
+    ],
+    "correctAnswer": "Write",
+    "explanation": "Write means To make words with a pencil or pen."
+  },
+  {
+    "id": "eng-g2-176",
+    "question": "Which word means: \"To make musical sounds with your voice.\"?",
+    "options": [
+      "Cat",
+      "Eat",
+      "Sleep",
+      "Sing"
+    ],
+    "correctAnswer": "Sing",
+    "explanation": "Sing means To make musical sounds with your voice."
+  },
+  {
+    "id": "eng-g2-177",
+    "question": "Which word means: \"To move your body to music.\"?",
+    "options": [
+      "Sun",
+      "Hot",
+      "Dance",
+      "Big"
+    ],
+    "correctAnswer": "Dance",
+    "explanation": "Dance means To move your body to music."
+  },
+  {
+    "id": "eng-g2-178",
+    "question": "Which word means: \"Someone you like and play with.\"?",
+    "options": [
+      "Tree",
+      "Friend",
+      "Apple",
+      "Sleep"
+    ],
+    "correctAnswer": "Friend",
+    "explanation": "Friend means Someone you like and play with."
+  },
+  {
+    "id": "eng-g2-179",
+    "question": "Which word means: \"People related to you, like parents.\"?",
+    "options": [
+      "Sing",
+      "Family",
+      "Hot",
+      "Dog"
+    ],
+    "correctAnswer": "Family",
+    "explanation": "Family means People related to you, like parents."
+  },
+  {
+    "id": "eng-g2-180",
+    "question": "Which word means: \"A small furry pet that purrs.\"?",
+    "options": [
+      "Fast",
+      "Big",
+      "Dog",
+      "Cat"
+    ],
+    "correctAnswer": "Cat",
+    "explanation": "Cat means A small furry pet that purrs."
+  },
+  {
+    "id": "eng-g2-181",
+    "question": "Which word means: \"Man's best friend that barks.\"?",
+    "options": [
+      "Book",
+      "Sad",
+      "Dance",
+      "Dog"
+    ],
+    "correctAnswer": "Dog",
+    "explanation": "Dog means Man's best friend that barks."
+  },
+  {
+    "id": "eng-g2-182",
+    "question": "Which word means: \"The bright yellow star in the sky.\"?",
+    "options": [
+      "Sun",
+      "Jump",
+      "Cold",
+      "Dance"
+    ],
+    "correctAnswer": "Sun",
+    "explanation": "Sun means The bright yellow star in the sky."
+  },
+  {
+    "id": "eng-g2-183",
+    "question": "Which word means: \"To move very fast on your feet.\"?",
+    "options": [
+      "Tree",
+      "Run",
+      "Fish",
+      "Sun"
+    ],
+    "correctAnswer": "Run",
+    "explanation": "Run means To move very fast on your feet."
+  },
+  {
+    "id": "eng-g2-184",
+    "question": "Which word means: \"To leap into the air.\"?",
+    "options": [
+      "Play",
+      "Big",
+      "Cat",
+      "Jump"
+    ],
+    "correctAnswer": "Jump",
+    "explanation": "Jump means To leap into the air."
+  },
+  {
+    "id": "eng-g2-185",
+    "question": "Which word means: \"A red or green crunchy fruit.\"?",
+    "options": [
+      "Sun",
+      "Hot",
+      "Big",
+      "Apple"
+    ],
+    "correctAnswer": "Apple",
+    "explanation": "Apple means A red or green crunchy fruit."
+  },
+  {
+    "id": "eng-g2-186",
+    "question": "Which word means: \"Pages with words and stories to read.\"?",
+    "options": [
+      "Bird",
+      "Apple",
+      "Sing",
+      "Book"
+    ],
+    "correctAnswer": "Book",
+    "explanation": "Book means Pages with words and stories to read."
+  },
+  {
+    "id": "eng-g2-187",
+    "question": "Which word means: \"A tall plant with a trunk and leaves.\"?",
+    "options": [
+      "Tree",
+      "Cat",
+      "Dance",
+      "Apple"
+    ],
+    "correctAnswer": "Tree",
+    "explanation": "Tree means A tall plant with a trunk and leaves."
+  },
+  {
+    "id": "eng-g2-188",
+    "question": "Which word means: \"A vehicle with four wheels you drive.\"?",
+    "options": [
+      "Play",
+      "Car",
+      "Big",
+      "Dog"
+    ],
+    "correctAnswer": "Car",
+    "explanation": "Car means A vehicle with four wheels you drive."
+  },
+  {
+    "id": "eng-g2-189",
+    "question": "Which word means: \"A building where people live.\"?",
+    "options": [
+      "House",
+      "Hot",
+      "Fast",
+      "Sleep"
+    ],
+    "correctAnswer": "House",
+    "explanation": "House means A building where people live."
+  },
+  {
+    "id": "eng-g2-190",
+    "question": "Which word means: \"An animal with wings that flies.\"?",
+    "options": [
+      "Small",
+      "Bird",
+      "Sun",
+      "Slow"
+    ],
+    "correctAnswer": "Bird",
+    "explanation": "Bird means An animal with wings that flies."
+  },
+  {
+    "id": "eng-g2-191",
+    "question": "Which word means: \"An animal that swims underwater.\"?",
+    "options": [
+      "Run",
+      "Tree",
+      "Book",
+      "Fish"
+    ],
+    "correctAnswer": "Fish",
+    "explanation": "Fish means An animal that swims underwater."
+  },
+  {
+    "id": "eng-g2-192",
+    "question": "Which word means: \"Feeling joy and smiling.\"?",
+    "options": [
+      "Fish",
+      "Fast",
+      "Happy",
+      "Drink"
+    ],
+    "correctAnswer": "Happy",
+    "explanation": "Happy means Feeling joy and smiling."
+  },
+  {
+    "id": "eng-g2-193",
+    "question": "Which word means: \"Feeling down or crying.\"?",
+    "options": [
+      "Sad",
+      "Tree",
+      "Cat",
+      "Play"
+    ],
+    "correctAnswer": "Sad",
+    "explanation": "Sad means Feeling down or crying."
+  },
+  {
+    "id": "eng-g2-194",
+    "question": "Which word means: \"Moving very quickly.\"?",
+    "options": [
+      "Cold",
+      "Fast",
+      "Write",
+      "Eat"
+    ],
+    "correctAnswer": "Fast",
+    "explanation": "Fast means Moving very quickly."
+  },
+  {
+    "id": "eng-g2-195",
+    "question": "Which word means: \"Moving very carefully and not fast.\"?",
+    "options": [
+      "Apple",
+      "Run",
+      "Fast",
+      "Slow"
+    ],
+    "correctAnswer": "Slow",
+    "explanation": "Slow means Moving very carefully and not fast."
+  },
+  {
+    "id": "eng-g2-196",
+    "question": "Which word means: \"Large in size.\"?",
+    "options": [
+      "Sad",
+      "Big",
+      "Sun",
+      "Dog"
+    ],
+    "correctAnswer": "Big",
+    "explanation": "Big means Large in size."
+  },
+  {
+    "id": "eng-g2-197",
+    "question": "Which word means: \"Tiny or little in size.\"?",
+    "options": [
+      "Friend",
+      "Run",
+      "Jump",
+      "Small"
+    ],
+    "correctAnswer": "Small",
+    "explanation": "Small means Tiny or little in size."
+  },
+  {
+    "id": "eng-g2-198",
+    "question": "Which word means: \"Having a high temperature, like fire.\"?",
+    "options": [
+      "Family",
+      "Dance",
+      "Jump",
+      "Hot"
+    ],
+    "correctAnswer": "Hot",
+    "explanation": "Hot means Having a high temperature, like fire."
+  },
+  {
+    "id": "eng-g2-199",
+    "question": "Which word means: \"Having a low temperature, like ice.\"?",
+    "options": [
+      "Family",
+      "Cold",
+      "Run",
+      "Sleep"
+    ],
+    "correctAnswer": "Cold",
+    "explanation": "Cold means Having a low temperature, like ice."
+  }
+]

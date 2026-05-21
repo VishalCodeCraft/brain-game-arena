@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "math-g1-0",
+    "question": "What is 7 + 5?",
+    "options": [
+      "11",
+      "14",
+      "13",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The correct answer is 12 because 7 + 5 equals 12."
+  },
+  {
+    "id": "math-g1-1",
+    "question": "What is 7 - 6?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 7 - 6 equals 1."
+  },
+  {
+    "id": "math-g1-2",
+    "question": "What is 4 + 4?",
+    "options": [
+      "9",
+      "7",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 4 + 4 equals 8."
+  },
+  {
+    "id": "math-g1-3",
+    "question": "What is 10 - 5?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 10 - 5 equals 5."
+  },
+  {
+    "id": "math-g1-4",
+    "question": "What is 4 + 10?",
+    "options": [
+      "15",
+      "16",
+      "14",
+      "13"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 4 + 10 equals 14."
+  },
+  {
+    "id": "math-g1-5",
+    "question": "What is 9 + 8?",
+    "options": [
+      "17",
+      "18",
+      "16",
+      "19"
+    ],
+    "correctAnswer": "17",
+    "explanation": "The correct answer is 17 because 9 + 8 equals 17."
+  },
+  {
+    "id": "math-g1-6",
+    "question": "What is 9 - 4?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 9 - 4 equals 5."
+  },
+  {
+    "id": "math-g1-7",
+    "question": "What is 10 - 4?",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 10 - 4 equals 6."
+  },
+  {
+    "id": "math-g1-8",
+    "question": "What is 7 + 10?",
+    "options": [
+      "19",
+      "16",
+      "18",
+      "17"
+    ],
+    "correctAnswer": "17",
+    "explanation": "The correct answer is 17 because 7 + 10 equals 17."
+  },
+  {
+    "id": "math-g1-9",
+    "question": "What is 9 + 7?",
+    "options": [
+      "18",
+      "16",
+      "15",
+      "17"
+    ],
+    "correctAnswer": "16",
+    "explanation": "The correct answer is 16 because 9 + 7 equals 16."
+  },
+  {
+    "id": "math-g1-10",
+    "question": "What is 7 + 10?",
+    "options": [
+      "17",
+      "18",
+      "19",
+      "16"
+    ],
+    "correctAnswer": "17",
+    "explanation": "The correct answer is 17 because 7 + 10 equals 17."
+  },
+  {
+    "id": "math-g1-11",
+    "question": "What is 3 - 1?",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 3 - 1 equals 2."
+  },
+  {
+    "id": "math-g1-12",
+    "question": "What is 6 - 4?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 6 - 4 equals 2."
+  },
+  {
+    "id": "math-g1-13",
+    "question": "What is 4 - 4?",
+    "options": [
+      "-1",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 4 - 4 equals 0."
+  },
+  {
+    "id": "math-g1-14",
+    "question": "What is 2 + 8?",
+    "options": [
+      "9",
+      "10",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The correct answer is 10 because 2 + 8 equals 10."
+  },
+  {
+    "id": "math-g1-15",
+    "question": "What is 8 + 1?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "11"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The correct answer is 9 because 8 + 1 equals 9."
+  },
+  {
+    "id": "math-g1-16",
+    "question": "What is 5 - 2?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 5 - 2 equals 3."
+  },
+  {
+    "id": "math-g1-17",
+    "question": "What is 5 - 1?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 5 - 1 equals 4."
+  },
+  {
+    "id": "math-g1-18",
+    "question": "What is 9 - 3?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 9 - 3 equals 6."
+  },
+  {
+    "id": "math-g1-19",
+    "question": "What is 3 - 1?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 3 - 1 equals 2."
+  },
+  {
+    "id": "math-g1-20",
+    "question": "What is 9 - 1?",
+    "options": [
+      "10",
+      "7",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 9 - 1 equals 8."
+  },
+  {
+    "id": "math-g1-21",
+    "question": "What is 9 - 8?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 9 - 8 equals 1."
+  },
+  {
+    "id": "math-g1-22",
+    "question": "What is 9 - 7?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 9 - 7 equals 2."
+  },
+  {
+    "id": "math-g1-23",
+    "question": "What is 10 - 2?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 10 - 2 equals 8."
+  },
+  {
+    "id": "math-g1-24",
+    "question": "What is 9 + 8?",
+    "options": [
+      "16",
+      "18",
+      "17",
+      "19"
+    ],
+    "correctAnswer": "17",
+    "explanation": "The correct answer is 17 because 9 + 8 equals 17."
+  },
+  {
+    "id": "math-g1-25",
+    "question": "What is 4 + 7?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "13"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 4 + 7 equals 11."
+  },
+  {
+    "id": "math-g1-26",
+    "question": "What is 10 - 2?",
+    "options": [
+      "10",
+      "7",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 10 - 2 equals 8."
+  },
+  {
+    "id": "math-g1-27",
+    "question": "What is 7 + 7?",
+    "options": [
+      "13",
+      "16",
+      "15",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 7 + 7 equals 14."
+  },
+  {
+    "id": "math-g1-28",
+    "question": "What is 2 + 9?",
+    "options": [
+      "13",
+      "10",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 2 + 9 equals 11."
+  },
+  {
+    "id": "math-g1-29",
+    "question": "What is 9 + 3?",
+    "options": [
+      "14",
+      "13",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The correct answer is 12 because 9 + 3 equals 12."
+  },
+  {
+    "id": "math-g1-30",
+    "question": "What is 6 - 1?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 6 - 1 equals 5."
+  },
+  {
+    "id": "math-g1-31",
+    "question": "What is 2 + 6?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 2 + 6 equals 8."
+  },
+  {
+    "id": "math-g1-32",
+    "question": "What is 9 + 1?",
+    "options": [
+      "9",
+      "12",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The correct answer is 10 because 9 + 1 equals 10."
+  },
+  {
+    "id": "math-g1-33",
+    "question": "What is 10 + 4?",
+    "options": [
+      "16",
+      "15",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 10 + 4 equals 14."
+  },
+  {
+    "id": "math-g1-34",
+    "question": "What is 8 + 3?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 8 + 3 equals 11."
+  },
+  {
+    "id": "math-g1-35",
+    "question": "What is 8 + 6?",
+    "options": [
+      "16",
+      "15",
+      "14",
+      "13"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 8 + 6 equals 14."
+  },
+  {
+    "id": "math-g1-36",
+    "question": "What is 5 - 4?",
+    "options": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 5 - 4 equals 1."
+  },
+  {
+    "id": "math-g1-37",
+    "question": "What is 6 + 7?",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "12"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The correct answer is 13 because 6 + 7 equals 13."
+  },
+  {
+    "id": "math-g1-38",
+    "question": "What is 5 + 7?",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The correct answer is 12 because 5 + 7 equals 12."
+  },
+  {
+    "id": "math-g1-39",
+    "question": "What is 8 + 8?",
+    "options": [
+      "18",
+      "16",
+      "17",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "The correct answer is 16 because 8 + 8 equals 16."
+  },
+  {
+    "id": "math-g1-40",
+    "question": "What is 9 - 7?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 9 - 7 equals 2."
+  },
+  {
+    "id": "math-g1-41",
+    "question": "What is 5 - 1?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 5 - 1 equals 4."
+  },
+  {
+    "id": "math-g1-42",
+    "question": "What is 3 + 3?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 3 + 3 equals 6."
+  },
+  {
+    "id": "math-g1-43",
+    "question": "What is 10 + 8?",
+    "options": [
+      "20",
+      "17",
+      "19",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "The correct answer is 18 because 10 + 8 equals 18."
+  },
+  {
+    "id": "math-g1-44",
+    "question": "What is 7 - 4?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 7 - 4 equals 3."
+  },
+  {
+    "id": "math-g1-45",
+    "question": "What is 10 - 9?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 10 - 9 equals 1."
+  },
+  {
+    "id": "math-g1-46",
+    "question": "What is 6 + 10?",
+    "options": [
+      "17",
+      "15",
+      "18",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "explanation": "The correct answer is 16 because 6 + 10 equals 16."
+  },
+  {
+    "id": "math-g1-47",
+    "question": "What is 3 + 1?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 3 + 1 equals 4."
+  },
+  {
+    "id": "math-g1-48",
+    "question": "What is 7 + 9?",
+    "options": [
+      "18",
+      "17",
+      "16",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "The correct answer is 16 because 7 + 9 equals 16."
+  },
+  {
+    "id": "math-g1-49",
+    "question": "What is 8 + 10?",
+    "options": [
+      "19",
+      "17",
+      "18",
+      "20"
+    ],
+    "correctAnswer": "18",
+    "explanation": "The correct answer is 18 because 8 + 10 equals 18."
+  },
+  {
+    "id": "math-g1-50",
+    "question": "What is 5 + 3?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 5 + 3 equals 8."
+  },
+  {
+    "id": "math-g1-51",
+    "question": "What is 5 + 9?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "13"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 5 + 9 equals 14."
+  },
+  {
+    "id": "math-g1-52",
+    "question": "What is 3 - 2?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 3 - 2 equals 1."
+  },
+  {
+    "id": "math-g1-53",
+    "question": "What is 6 - 5?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 6 - 5 equals 1."
+  },
+  {
+    "id": "math-g1-54",
+    "question": "What is 3 + 3?",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 3 + 3 equals 6."
+  },
+  {
+    "id": "math-g1-55",
+    "question": "What is 6 - 3?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 6 - 3 equals 3."
+  },
+  {
+    "id": "math-g1-56",
+    "question": "What is 10 - 8?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 10 - 8 equals 2."
+  },
+  {
+    "id": "math-g1-57",
+    "question": "What is 9 + 10?",
+    "options": [
+      "20",
+      "19",
+      "18",
+      "21"
+    ],
+    "correctAnswer": "19",
+    "explanation": "The correct answer is 19 because 9 + 10 equals 19."
+  },
+  {
+    "id": "math-g1-58",
+    "question": "What is 4 - 3?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 4 - 3 equals 1."
+  },
+  {
+    "id": "math-g1-59",
+    "question": "What is 8 - 6?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 8 - 6 equals 2."
+  },
+  {
+    "id": "math-g1-60",
+    "question": "What is 10 - 3?",
+    "options": [
+      "6",
+      "9",
+      "8",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The correct answer is 7 because 10 - 3 equals 7."
+  },
+  {
+    "id": "math-g1-61",
+    "question": "What is 3 - 2?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 3 - 2 equals 1."
+  },
+  {
+    "id": "math-g1-62",
+    "question": "What is 4 + 6?",
+    "options": [
+      "10",
+      "11",
+      "9",
+      "12"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The correct answer is 10 because 4 + 6 equals 10."
+  },
+  {
+    "id": "math-g1-63",
+    "question": "What is 10 - 7?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 10 - 7 equals 3."
+  },
+  {
+    "id": "math-g1-64",
+    "question": "What is 4 + 4?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 4 + 4 equals 8."
+  },
+  {
+    "id": "math-g1-65",
+    "question": "What is 10 - 9?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 10 - 9 equals 1."
+  },
+  {
+    "id": "math-g1-66",
+    "question": "What is 2 + 4?",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 2 + 4 equals 6."
+  },
+  {
+    "id": "math-g1-67",
+    "question": "What is 1 + 7?",
+    "options": [
+      "10",
+      "8",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 1 + 7 equals 8."
+  },
+  {
+    "id": "math-g1-68",
+    "question": "What is 3 + 3?",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 3 + 3 equals 6."
+  },
+  {
+    "id": "math-g1-69",
+    "question": "What is 8 - 8?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "-1"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 8 - 8 equals 0."
+  },
+  {
+    "id": "math-g1-70",
+    "question": "What is 10 + 5?",
+    "options": [
+      "17",
+      "15",
+      "16",
+      "14"
+    ],
+    "correctAnswer": "15",
+    "explanation": "The correct answer is 15 because 10 + 5 equals 15."
+  },
+  {
+    "id": "math-g1-71",
+    "question": "What is 9 - 3?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 9 - 3 equals 6."
+  },
+  {
+    "id": "math-g1-72",
+    "question": "What is 9 - 9?",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 9 - 9 equals 0."
+  },
+  {
+    "id": "math-g1-73",
+    "question": "What is 9 - 1?",
+    "options": [
+      "10",
+      "7",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 9 - 1 equals 8."
+  },
+  {
+    "id": "math-g1-74",
+    "question": "What is 8 + 7?",
+    "options": [
+      "17",
+      "14",
+      "15",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "The correct answer is 15 because 8 + 7 equals 15."
+  },
+  {
+    "id": "math-g1-75",
+    "question": "What is 9 - 6?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 9 - 6 equals 3."
+  },
+  {
+    "id": "math-g1-76",
+    "question": "What is 7 - 6?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 7 - 6 equals 1."
+  },
+  {
+    "id": "math-g1-77",
+    "question": "What is 7 - 7?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 7 - 7 equals 0."
+  },
+  {
+    "id": "math-g1-78",
+    "question": "What is 7 - 6?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 7 - 6 equals 1."
+  },
+  {
+    "id": "math-g1-79",
+    "question": "What is 8 - 6?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 8 - 6 equals 2."
+  },
+  {
+    "id": "math-g1-80",
+    "question": "What is 10 - 9?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 10 - 9 equals 1."
+  },
+  {
+    "id": "math-g1-81",
+    "question": "What is 6 + 9?",
+    "options": [
+      "17",
+      "15",
+      "16",
+      "14"
+    ],
+    "correctAnswer": "15",
+    "explanation": "The correct answer is 15 because 6 + 9 equals 15."
+  },
+  {
+    "id": "math-g1-82",
+    "question": "What is 8 - 2?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 8 - 2 equals 6."
+  },
+  {
+    "id": "math-g1-83",
+    "question": "What is 6 - 4?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 6 - 4 equals 2."
+  },
+  {
+    "id": "math-g1-84",
+    "question": "What is 10 - 2?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 10 - 2 equals 8."
+  },
+  {
+    "id": "math-g1-85",
+    "question": "What is 9 - 4?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 9 - 4 equals 5."
+  },
+  {
+    "id": "math-g1-86",
+    "question": "What is 2 + 3?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 2 + 3 equals 5."
+  },
+  {
+    "id": "math-g1-87",
+    "question": "What is 9 - 4?",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 9 - 4 equals 5."
+  },
+  {
+    "id": "math-g1-88",
+    "question": "What is 10 + 3?",
+    "options": [
+      "13",
+      "15",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The correct answer is 13 because 10 + 3 equals 13."
+  },
+  {
+    "id": "math-g1-89",
+    "question": "What is 10 - 2?",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 10 - 2 equals 8."
+  },
+  {
+    "id": "math-g1-90",
+    "question": "What is 4 - 3?",
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 4 - 3 equals 1."
+  },
+  {
+    "id": "math-g1-91",
+    "question": "What is 8 - 4?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 8 - 4 equals 4."
+  },
+  {
+    "id": "math-g1-92",
+    "question": "What is 3 + 5?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 3 + 5 equals 8."
+  },
+  {
+    "id": "math-g1-93",
+    "question": "What is 7 - 4?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 7 - 4 equals 3."
+  },
+  {
+    "id": "math-g1-94",
+    "question": "What is 2 - 1?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 2 - 1 equals 1."
+  },
+  {
+    "id": "math-g1-95",
+    "question": "What is 2 + 1?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 2 + 1 equals 3."
+  },
+  {
+    "id": "math-g1-96",
+    "question": "What is 9 - 4?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 9 - 4 equals 5."
+  },
+  {
+    "id": "math-g1-97",
+    "question": "What is 5 + 3?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 5 + 3 equals 8."
+  },
+  {
+    "id": "math-g1-98",
+    "question": "What is 7 + 8?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "correctAnswer": "15",
+    "explanation": "The correct answer is 15 because 7 + 8 equals 15."
+  },
+  {
+    "id": "math-g1-99",
+    "question": "What is 4 - 3?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 4 - 3 equals 1."
+  },
+  {
+    "id": "math-g1-100",
+    "question": "What is 4 - 2?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 4 - 2 equals 2."
+  },
+  {
+    "id": "math-g1-101",
+    "question": "What is 6 - 1?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 6 - 1 equals 5."
+  },
+  {
+    "id": "math-g1-102",
+    "question": "What is 10 - 5?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 10 - 5 equals 5."
+  },
+  {
+    "id": "math-g1-103",
+    "question": "What is 5 + 10?",
+    "options": [
+      "17",
+      "14",
+      "16",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "The correct answer is 15 because 5 + 10 equals 15."
+  },
+  {
+    "id": "math-g1-104",
+    "question": "What is 9 + 7?",
+    "options": [
+      "18",
+      "15",
+      "16",
+      "17"
+    ],
+    "correctAnswer": "16",
+    "explanation": "The correct answer is 16 because 9 + 7 equals 16."
+  },
+  {
+    "id": "math-g1-105",
+    "question": "What is 9 + 6?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "The correct answer is 15 because 9 + 6 equals 15."
+  },
+  {
+    "id": "math-g1-106",
+    "question": "What is 10 + 2?",
+    "options": [
+      "12",
+      "14",
+      "11",
+      "13"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The correct answer is 12 because 10 + 2 equals 12."
+  },
+  {
+    "id": "math-g1-107",
+    "question": "What is 5 + 1?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 5 + 1 equals 6."
+  },
+  {
+    "id": "math-g1-108",
+    "question": "What is 4 + 10?",
+    "options": [
+      "15",
+      "14",
+      "13",
+      "16"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 4 + 10 equals 14."
+  },
+  {
+    "id": "math-g1-109",
+    "question": "What is 10 - 9?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 10 - 9 equals 1."
+  },
+  {
+    "id": "math-g1-110",
+    "question": "What is 6 - 4?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 6 - 4 equals 2."
+  },
+  {
+    "id": "math-g1-111",
+    "question": "What is 1 - 1?",
+    "options": [
+      "2",
+      "-1",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 1 - 1 equals 0."
+  },
+  {
+    "id": "math-g1-112",
+    "question": "What is 8 + 10?",
+    "options": [
+      "18",
+      "19",
+      "17",
+      "20"
+    ],
+    "correctAnswer": "18",
+    "explanation": "The correct answer is 18 because 8 + 10 equals 18."
+  },
+  {
+    "id": "math-g1-113",
+    "question": "What is 7 + 7?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "13"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 7 + 7 equals 14."
+  },
+  {
+    "id": "math-g1-114",
+    "question": "What is 7 + 2?",
+    "options": [
+      "8",
+      "11",
+      "10",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The correct answer is 9 because 7 + 2 equals 9."
+  },
+  {
+    "id": "math-g1-115",
+    "question": "What is 5 + 3?",
+    "options": [
+      "7",
+      "10",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 5 + 3 equals 8."
+  },
+  {
+    "id": "math-g1-116",
+    "question": "What is 8 + 4?",
+    "options": [
+      "14",
+      "12",
+      "11",
+      "13"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The correct answer is 12 because 8 + 4 equals 12."
+  },
+  {
+    "id": "math-g1-117",
+    "question": "What is 5 - 4?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 5 - 4 equals 1."
+  },
+  {
+    "id": "math-g1-118",
+    "question": "What is 10 - 3?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The correct answer is 7 because 10 - 3 equals 7."
+  },
+  {
+    "id": "math-g1-119",
+    "question": "What is 9 - 2?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The correct answer is 7 because 9 - 2 equals 7."
+  },
+  {
+    "id": "math-g1-120",
+    "question": "What is 9 - 4?",
+    "options": [
+      "7",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 9 - 4 equals 5."
+  },
+  {
+    "id": "math-g1-121",
+    "question": "What is 8 - 2?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 8 - 2 equals 6."
+  },
+  {
+    "id": "math-g1-122",
+    "question": "What is 7 - 1?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 7 - 1 equals 6."
+  },
+  {
+    "id": "math-g1-123",
+    "question": "What is 3 + 1?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 3 + 1 equals 4."
+  },
+  {
+    "id": "math-g1-124",
+    "question": "What is 8 - 2?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 8 - 2 equals 6."
+  },
+  {
+    "id": "math-g1-125",
+    "question": "What is 7 - 1?",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 7 - 1 equals 6."
+  },
+  {
+    "id": "math-g1-126",
+    "question": "What is 2 + 3?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 2 + 3 equals 5."
+  },
+  {
+    "id": "math-g1-127",
+    "question": "What is 3 + 2?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 3 + 2 equals 5."
+  },
+  {
+    "id": "math-g1-128",
+    "question": "What is 5 - 3?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 5 - 3 equals 2."
+  },
+  {
+    "id": "math-g1-129",
+    "question": "What is 8 - 7?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 8 - 7 equals 1."
+  },
+  {
+    "id": "math-g1-130",
+    "question": "What is 6 - 4?",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 6 - 4 equals 2."
+  },
+  {
+    "id": "math-g1-131",
+    "question": "What is 10 + 3?",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "12"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The correct answer is 13 because 10 + 3 equals 13."
+  },
+  {
+    "id": "math-g1-132",
+    "question": "What is 9 - 9?",
+    "options": [
+      "-1",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 9 - 9 equals 0."
+  },
+  {
+    "id": "math-g1-133",
+    "question": "What is 3 - 3?",
+    "options": [
+      "-1",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 3 - 3 equals 0."
+  },
+  {
+    "id": "math-g1-134",
+    "question": "What is 7 + 10?",
+    "options": [
+      "18",
+      "19",
+      "17",
+      "16"
+    ],
+    "correctAnswer": "17",
+    "explanation": "The correct answer is 17 because 7 + 10 equals 17."
+  },
+  {
+    "id": "math-g1-135",
+    "question": "What is 4 + 7?",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "10"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 4 + 7 equals 11."
+  },
+  {
+    "id": "math-g1-136",
+    "question": "What is 9 + 1?",
+    "options": [
+      "12",
+      "10",
+      "11",
+      "9"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The correct answer is 10 because 9 + 1 equals 10."
+  },
+  {
+    "id": "math-g1-137",
+    "question": "What is 3 + 2?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 3 + 2 equals 5."
+  },
+  {
+    "id": "math-g1-138",
+    "question": "What is 10 - 6?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 10 - 6 equals 4."
+  },
+  {
+    "id": "math-g1-139",
+    "question": "What is 10 - 9?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 10 - 9 equals 1."
+  },
+  {
+    "id": "math-g1-140",
+    "question": "What is 9 - 3?",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 9 - 3 equals 6."
+  },
+  {
+    "id": "math-g1-141",
+    "question": "What is 6 - 3?",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 6 - 3 equals 3."
+  },
+  {
+    "id": "math-g1-142",
+    "question": "What is 3 + 4?",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The correct answer is 7 because 3 + 4 equals 7."
+  },
+  {
+    "id": "math-g1-143",
+    "question": "What is 5 - 4?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 5 - 4 equals 1."
+  },
+  {
+    "id": "math-g1-144",
+    "question": "What is 10 - 10?",
+    "options": [
+      "1",
+      "2",
+      "-1",
+      "0"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 10 - 10 equals 0."
+  },
+  {
+    "id": "math-g1-145",
+    "question": "What is 10 - 2?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 10 - 2 equals 8."
+  },
+  {
+    "id": "math-g1-146",
+    "question": "What is 8 - 7?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 8 - 7 equals 1."
+  },
+  {
+    "id": "math-g1-147",
+    "question": "What is 1 + 4?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 1 + 4 equals 5."
+  },
+  {
+    "id": "math-g1-148",
+    "question": "What is 8 - 4?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 8 - 4 equals 4."
+  },
+  {
+    "id": "math-g1-149",
+    "question": "What is 7 + 2?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "11"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The correct answer is 9 because 7 + 2 equals 9."
+  },
+  {
+    "id": "math-g1-150",
+    "question": "What is 10 - 2?",
+    "options": [
+      "10",
+      "7",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 10 - 2 equals 8."
+  },
+  {
+    "id": "math-g1-151",
+    "question": "What is 9 + 1?",
+    "options": [
+      "12",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The correct answer is 10 because 9 + 1 equals 10."
+  },
+  {
+    "id": "math-g1-152",
+    "question": "What is 9 + 5?",
+    "options": [
+      "14",
+      "15",
+      "13",
+      "16"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 9 + 5 equals 14."
+  },
+  {
+    "id": "math-g1-153",
+    "question": "What is 2 + 5?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The correct answer is 7 because 2 + 5 equals 7."
+  },
+  {
+    "id": "math-g1-154",
+    "question": "What is 4 + 1?",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 4 + 1 equals 5."
+  },
+  {
+    "id": "math-g1-155",
+    "question": "What is 8 + 9?",
+    "options": [
+      "19",
+      "16",
+      "18",
+      "17"
+    ],
+    "correctAnswer": "17",
+    "explanation": "The correct answer is 17 because 8 + 9 equals 17."
+  },
+  {
+    "id": "math-g1-156",
+    "question": "What is 8 - 3?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 8 - 3 equals 5."
+  },
+  {
+    "id": "math-g1-157",
+    "question": "What is 1 + 8?",
+    "options": [
+      "8",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The correct answer is 9 because 1 + 8 equals 9."
+  },
+  {
+    "id": "math-g1-158",
+    "question": "What is 1 + 8?",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The correct answer is 9 because 1 + 8 equals 9."
+  },
+  {
+    "id": "math-g1-159",
+    "question": "What is 6 - 5?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 6 - 5 equals 1."
+  },
+  {
+    "id": "math-g1-160",
+    "question": "What is 9 + 4?",
+    "options": [
+      "15",
+      "14",
+      "12",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The correct answer is 13 because 9 + 4 equals 13."
+  },
+  {
+    "id": "math-g1-161",
+    "question": "What is 7 - 4?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 7 - 4 equals 3."
+  },
+  {
+    "id": "math-g1-162",
+    "question": "What is 10 + 1?",
+    "options": [
+      "13",
+      "10",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 10 + 1 equals 11."
+  },
+  {
+    "id": "math-g1-163",
+    "question": "What is 10 + 1?",
+    "options": [
+      "13",
+      "10",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 10 + 1 equals 11."
+  },
+  {
+    "id": "math-g1-164",
+    "question": "What is 7 - 3?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 7 - 3 equals 4."
+  },
+  {
+    "id": "math-g1-165",
+    "question": "What is 2 + 10?",
+    "options": [
+      "13",
+      "11",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The correct answer is 12 because 2 + 10 equals 12."
+  },
+  {
+    "id": "math-g1-166",
+    "question": "What is 4 + 7?",
+    "options": [
+      "11",
+      "12",
+      "10",
+      "13"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 4 + 7 equals 11."
+  },
+  {
+    "id": "math-g1-167",
+    "question": "What is 3 + 8?",
+    "options": [
+      "13",
+      "10",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 3 + 8 equals 11."
+  },
+  {
+    "id": "math-g1-168",
+    "question": "What is 9 - 1?",
+    "options": [
+      "10",
+      "7",
+      "9",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The correct answer is 8 because 9 - 1 equals 8."
+  },
+  {
+    "id": "math-g1-169",
+    "question": "What is 9 + 6?",
+    "options": [
+      "14",
+      "16",
+      "17",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "The correct answer is 15 because 9 + 6 equals 15."
+  },
+  {
+    "id": "math-g1-170",
+    "question": "What is 9 + 5?",
+    "options": [
+      "16",
+      "14",
+      "15",
+      "13"
+    ],
+    "correctAnswer": "14",
+    "explanation": "The correct answer is 14 because 9 + 5 equals 14."
+  },
+  {
+    "id": "math-g1-171",
+    "question": "What is 8 - 1?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The correct answer is 7 because 8 - 1 equals 7."
+  },
+  {
+    "id": "math-g1-172",
+    "question": "What is 4 - 1?",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 4 - 1 equals 3."
+  },
+  {
+    "id": "math-g1-173",
+    "question": "What is 10 - 8?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 10 - 8 equals 2."
+  },
+  {
+    "id": "math-g1-174",
+    "question": "What is 5 + 7?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The correct answer is 12 because 5 + 7 equals 12."
+  },
+  {
+    "id": "math-g1-175",
+    "question": "What is 9 + 4?",
+    "options": [
+      "13",
+      "15",
+      "12",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The correct answer is 13 because 9 + 4 equals 13."
+  },
+  {
+    "id": "math-g1-176",
+    "question": "What is 2 + 2?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 2 + 2 equals 4."
+  },
+  {
+    "id": "math-g1-177",
+    "question": "What is 6 - 2?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The correct answer is 4 because 6 - 2 equals 4."
+  },
+  {
+    "id": "math-g1-178",
+    "question": "What is 7 + 3?",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The correct answer is 10 because 7 + 3 equals 10."
+  },
+  {
+    "id": "math-g1-179",
+    "question": "What is 7 - 2?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 7 - 2 equals 5."
+  },
+  {
+    "id": "math-g1-180",
+    "question": "What is 3 - 1?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 3 - 1 equals 2."
+  },
+  {
+    "id": "math-g1-181",
+    "question": "What is 6 + 4?",
+    "options": [
+      "12",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The correct answer is 10 because 6 + 4 equals 10."
+  },
+  {
+    "id": "math-g1-182",
+    "question": "What is 9 + 3?",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The correct answer is 12 because 9 + 3 equals 12."
+  },
+  {
+    "id": "math-g1-183",
+    "question": "What is 6 + 3?",
+    "options": [
+      "8",
+      "11",
+      "10",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The correct answer is 9 because 6 + 3 equals 9."
+  },
+  {
+    "id": "math-g1-184",
+    "question": "What is 6 - 6?",
+    "options": [
+      "-1",
+      "1",
+      "0",
+      "2"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The correct answer is 0 because 6 - 6 equals 0."
+  },
+  {
+    "id": "math-g1-185",
+    "question": "What is 1 + 10?",
+    "options": [
+      "13",
+      "10",
+      "12",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 1 + 10 equals 11."
+  },
+  {
+    "id": "math-g1-186",
+    "question": "What is 8 - 7?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "The correct answer is 1 because 8 - 7 equals 1."
+  },
+  {
+    "id": "math-g1-187",
+    "question": "What is 7 - 4?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 7 - 4 equals 3."
+  },
+  {
+    "id": "math-g1-188",
+    "question": "What is 7 - 2?",
+    "options": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 7 - 2 equals 5."
+  },
+  {
+    "id": "math-g1-189",
+    "question": "What is 4 - 2?",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 4 - 2 equals 2."
+  },
+  {
+    "id": "math-g1-190",
+    "question": "What is 10 - 5?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 10 - 5 equals 5."
+  },
+  {
+    "id": "math-g1-191",
+    "question": "What is 1 + 2?",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 1 + 2 equals 3."
+  },
+  {
+    "id": "math-g1-192",
+    "question": "What is 1 + 2?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 1 + 2 equals 3."
+  },
+  {
+    "id": "math-g1-193",
+    "question": "What is 10 - 8?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 10 - 8 equals 2."
+  },
+  {
+    "id": "math-g1-194",
+    "question": "What is 10 + 1?",
+    "options": [
+      "13",
+      "11",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The correct answer is 11 because 10 + 1 equals 11."
+  },
+  {
+    "id": "math-g1-195",
+    "question": "What is 9 - 2?",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The correct answer is 7 because 9 - 2 equals 7."
+  },
+  {
+    "id": "math-g1-196",
+    "question": "What is 8 - 5?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The correct answer is 3 because 8 - 5 equals 3."
+  },
+  {
+    "id": "math-g1-197",
+    "question": "What is 3 - 1?",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The correct answer is 2 because 3 - 1 equals 2."
+  },
+  {
+    "id": "math-g1-198",
+    "question": "What is 9 - 4?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The correct answer is 5 because 9 - 4 equals 5."
+  },
+  {
+    "id": "math-g1-199",
+    "question": "What is 9 - 3?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The correct answer is 6 because 9 - 3 equals 6."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "math",
+    "name": "Mathematics",
+    "icon": "calculator",
+    "color": "from-chart-1 to-chart-2"
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "icon": "microscope",
+    "color": "from-chart-3 to-chart-4"
+  },
+  {
+    "id": "logic",
+    "name": "Logical Reasoning",
+    "icon": "puzzle",
+    "color": "from-chart-5 to-primary"
+  }
+]

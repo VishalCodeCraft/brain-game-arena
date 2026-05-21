@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "g1-hindi-0",
+    "question": "What comes after द?",
+    "options": [
+      "ध",
+      "थ",
+      "न",
+      "द"
+    ],
+    "correctAnswer": "ध",
+    "explanation": "ध follows द."
+  },
+  {
+    "id": "g1-hindi-1",
+    "question": "What comes after ञ?",
+    "options": [
+      "ट",
+      "ठ",
+      "ञ",
+      "झ"
+    ],
+    "correctAnswer": "ट",
+    "explanation": "ट follows ञ."
+  },
+  {
+    "id": "g1-hindi-2",
+    "question": "What comes after ह?",
+    "options": [
+      "ह",
+      "क्ष",
+      "त्र",
+      "स"
+    ],
+    "correctAnswer": "क्ष",
+    "explanation": "क्ष follows ह."
+  },
+  {
+    "id": "g1-hindi-3",
+    "question": "What comes after त्र?",
+    "options": [
+      "क्ष",
+      "त्र",
+      "अ",
+      "ज्ञ"
+    ],
+    "correctAnswer": "ज्ञ",
+    "explanation": "ज्ञ follows त्र."
+  },
+  {
+    "id": "g1-hindi-4",
+    "question": "What comes after औ?",
+    "options": [
+      "ओ",
+      "औ",
+      "अः",
+      "अं"
+    ],
+    "correctAnswer": "अं",
+    "explanation": "अं follows औ."
+  },
+  {
+    "id": "g1-hindi-5",
+    "question": "What comes after ऐ?",
+    "options": [
+      "ए",
+      "ऐ",
+      "औ",
+      "ओ"
+    ],
+    "correctAnswer": "ओ",
+    "explanation": "ओ follows ऐ."
+  },
+  {
+    "id": "g1-hindi-6",
+    "question": "What comes after ञ?",
+    "options": [
+      "ट",
+      "ठ",
+      "ञ",
+      "झ"
+    ],
+    "correctAnswer": "ट",
+    "explanation": "ट follows ञ."
+  },
+  {
+    "id": "g1-hindi-7",
+    "question": "What comes after ल?",
+    "options": [
+      "र",
+      "श",
+      "व",
+      "ल"
+    ],
+    "correctAnswer": "व",
+    "explanation": "व follows ल."
+  },
+  {
+    "id": "g1-hindi-8",
+    "question": "What comes after ञ?",
+    "options": [
+      "ञ",
+      "ठ",
+      "ट",
+      "झ"
+    ],
+    "correctAnswer": "ट",
+    "explanation": "ट follows ञ."
+  },
+  {
+    "id": "g1-hindi-9",
+    "question": "What comes after भ?",
+    "options": [
+      "म",
+      "भ",
+      "ब",
+      "य"
+    ],
+    "correctAnswer": "म",
+    "explanation": "म follows भ."
+  },
+  {
+    "id": "g1-hindi-10",
+    "question": "What comes after च?",
+    "options": [
+      "ङ",
+      "च",
+      "छ",
+      "ज"
+    ],
+    "correctAnswer": "छ",
+    "explanation": "छ follows च."
+  },
+  {
+    "id": "g1-hindi-11",
+    "question": "What comes after प?",
+    "options": [
+      "ब",
+      "फ",
+      "न",
+      "प"
+    ],
+    "correctAnswer": "फ",
+    "explanation": "फ follows प."
+  },
+  {
+    "id": "g1-hindi-12",
+    "question": "What comes after द?",
+    "options": [
+      "ध",
+      "न",
+      "द",
+      "थ"
+    ],
+    "correctAnswer": "ध",
+    "explanation": "ध follows द."
+  },
+  {
+    "id": "g1-hindi-13",
+    "question": "What comes after फ?",
+    "options": [
+      "ब",
+      "भ",
+      "फ",
+      "प"
+    ],
+    "correctAnswer": "ब",
+    "explanation": "ब follows फ."
+  },
+  {
+    "id": "g1-hindi-14",
+    "question": "What comes after स?",
+    "options": [
+      "ष",
+      "स",
+      "क्ष",
+      "ह"
+    ],
+    "correctAnswer": "ह",
+    "explanation": "ह follows स."
+  },
+  {
+    "id": "g1-hindi-15",
+    "question": "What comes after ए?",
+    "options": [
+      "ओ",
+      "ऋ",
+      "ऐ",
+      "ए"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-16",
+    "question": "What comes after अं?",
+    "options": [
+      "क",
+      "अं",
+      "औ",
+      "अः"
+    ],
+    "correctAnswer": "अः",
+    "explanation": "अः follows अं."
+  },
+  {
+    "id": "g1-hindi-17",
+    "question": "What comes after श?",
+    "options": [
+      "स",
+      "श",
+      "व",
+      "ष"
+    ],
+    "correctAnswer": "ष",
+    "explanation": "ष follows श."
+  },
+  {
+    "id": "g1-hindi-18",
+    "question": "What comes after आ?",
+    "options": [
+      "इ",
+      "ई",
+      "आ",
+      "अ"
+    ],
+    "correctAnswer": "इ",
+    "explanation": "इ follows आ."
+  },
+  {
+    "id": "g1-hindi-19",
+    "question": "What comes after ध?",
+    "options": [
+      "द",
+      "ध",
+      "प",
+      "न"
+    ],
+    "correctAnswer": "न",
+    "explanation": "न follows ध."
+  },
+  {
+    "id": "g1-hindi-20",
+    "question": "What comes after घ?",
+    "options": [
+      "ङ",
+      "च",
+      "ग",
+      "घ"
+    ],
+    "correctAnswer": "ङ",
+    "explanation": "ङ follows घ."
+  },
+  {
+    "id": "g1-hindi-21",
+    "question": "What comes after झ?",
+    "options": [
+      "ज",
+      "झ",
+      "ट",
+      "ञ"
+    ],
+    "correctAnswer": "ञ",
+    "explanation": "ञ follows झ."
+  },
+  {
+    "id": "g1-hindi-22",
+    "question": "What comes after इ?",
+    "options": [
+      "ई",
+      "उ",
+      "आ",
+      "इ"
+    ],
+    "correctAnswer": "ई",
+    "explanation": "ई follows इ."
+  },
+  {
+    "id": "g1-hindi-23",
+    "question": "What comes after उ?",
+    "options": [
+      "ई",
+      "उ",
+      "ऋ",
+      "ऊ"
+    ],
+    "correctAnswer": "ऊ",
+    "explanation": "ऊ follows उ."
+  },
+  {
+    "id": "g1-hindi-24",
+    "question": "What comes after प?",
+    "options": [
+      "न",
+      "प",
+      "ब",
+      "फ"
+    ],
+    "correctAnswer": "फ",
+    "explanation": "फ follows प."
+  },
+  {
+    "id": "g1-hindi-25",
+    "question": "What comes after ट?",
+    "options": [
+      "ञ",
+      "ठ",
+      "ड",
+      "ट"
+    ],
+    "correctAnswer": "ठ",
+    "explanation": "ठ follows ट."
+  },
+  {
+    "id": "g1-hindi-26",
+    "question": "What comes after प?",
+    "options": [
+      "फ",
+      "न",
+      "प",
+      "ब"
+    ],
+    "correctAnswer": "फ",
+    "explanation": "फ follows प."
+  },
+  {
+    "id": "g1-hindi-27",
+    "question": "What comes after च?",
+    "options": [
+      "ज",
+      "ङ",
+      "छ",
+      "च"
+    ],
+    "correctAnswer": "छ",
+    "explanation": "छ follows च."
+  },
+  {
+    "id": "g1-hindi-28",
+    "question": "What comes after ऐ?",
+    "options": [
+      "ऐ",
+      "औ",
+      "ओ",
+      "ए"
+    ],
+    "correctAnswer": "ओ",
+    "explanation": "ओ follows ऐ."
+  },
+  {
+    "id": "g1-hindi-29",
+    "question": "What comes after प?",
+    "options": [
+      "न",
+      "ब",
+      "फ",
+      "प"
+    ],
+    "correctAnswer": "फ",
+    "explanation": "फ follows प."
+  },
+  {
+    "id": "g1-hindi-30",
+    "question": "What comes after स?",
+    "options": [
+      "स",
+      "क्ष",
+      "ह",
+      "ष"
+    ],
+    "correctAnswer": "ह",
+    "explanation": "ह follows स."
+  },
+  {
+    "id": "g1-hindi-31",
+    "question": "What comes after स?",
+    "options": [
+      "ह",
+      "क्ष",
+      "स",
+      "ष"
+    ],
+    "correctAnswer": "ह",
+    "explanation": "ह follows स."
+  },
+  {
+    "id": "g1-hindi-32",
+    "question": "What comes after व?",
+    "options": [
+      "ष",
+      "श",
+      "व",
+      "ल"
+    ],
+    "correctAnswer": "श",
+    "explanation": "श follows व."
+  },
+  {
+    "id": "g1-hindi-33",
+    "question": "What comes after स?",
+    "options": [
+      "ह",
+      "क्ष",
+      "स",
+      "ष"
+    ],
+    "correctAnswer": "ह",
+    "explanation": "ह follows स."
+  },
+  {
+    "id": "g1-hindi-34",
+    "question": "What comes after ई?",
+    "options": [
+      "उ",
+      "ऊ",
+      "ई",
+      "इ"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-35",
+    "question": "What comes after आ?",
+    "options": [
+      "आ",
+      "अ",
+      "ई",
+      "इ"
+    ],
+    "correctAnswer": "इ",
+    "explanation": "इ follows आ."
+  },
+  {
+    "id": "g1-hindi-36",
+    "question": "What comes after ई?",
+    "options": [
+      "उ",
+      "ऊ",
+      "ई",
+      "इ"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-37",
+    "question": "What comes after अः?",
+    "options": [
+      "अं",
+      "क",
+      "ख",
+      "अः"
+    ],
+    "correctAnswer": "क",
+    "explanation": "क follows अः."
+  },
+  {
+    "id": "g1-hindi-38",
+    "question": "What comes after ऊ?",
+    "options": [
+      "ऊ",
+      "उ",
+      "ए",
+      "ऋ"
+    ],
+    "correctAnswer": "ऋ",
+    "explanation": "ऋ follows ऊ."
+  },
+  {
+    "id": "g1-hindi-39",
+    "question": "What comes after ञ?",
+    "options": [
+      "ठ",
+      "ञ",
+      "ट",
+      "झ"
+    ],
+    "correctAnswer": "ट",
+    "explanation": "ट follows ञ."
+  },
+  {
+    "id": "g1-hindi-40",
+    "question": "What comes after थ?",
+    "options": [
+      "द",
+      "ध",
+      "थ",
+      "त"
+    ],
+    "correctAnswer": "द",
+    "explanation": "द follows थ."
+  },
+  {
+    "id": "g1-hindi-41",
+    "question": "What comes after ष?",
+    "options": [
+      "स",
+      "श",
+      "ह",
+      "ष"
+    ],
+    "correctAnswer": "स",
+    "explanation": "स follows ष."
+  },
+  {
+    "id": "g1-hindi-42",
+    "question": "What comes after ब?",
+    "options": [
+      "फ",
+      "ब",
+      "म",
+      "भ"
+    ],
+    "correctAnswer": "भ",
+    "explanation": "भ follows ब."
+  },
+  {
+    "id": "g1-hindi-43",
+    "question": "What comes after क्ष?",
+    "options": [
+      "ह",
+      "क्ष",
+      "ज्ञ",
+      "त्र"
+    ],
+    "correctAnswer": "त्र",
+    "explanation": "त्र follows क्ष."
+  },
+  {
+    "id": "g1-hindi-44",
+    "question": "What comes after क?",
+    "options": [
+      "ग",
+      "अः",
+      "ख",
+      "क"
+    ],
+    "correctAnswer": "ख",
+    "explanation": "ख follows क."
+  },
+  {
+    "id": "g1-hindi-45",
+    "question": "What comes after ऊ?",
+    "options": [
+      "उ",
+      "ऊ",
+      "ऋ",
+      "ए"
+    ],
+    "correctAnswer": "ऋ",
+    "explanation": "ऋ follows ऊ."
+  },
+  {
+    "id": "g1-hindi-46",
+    "question": "What comes after ए?",
+    "options": [
+      "ए",
+      "ऐ",
+      "ऋ",
+      "ओ"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-47",
+    "question": "What comes after न?",
+    "options": [
+      "प",
+      "फ",
+      "न",
+      "ध"
+    ],
+    "correctAnswer": "प",
+    "explanation": "प follows न."
+  },
+  {
+    "id": "g1-hindi-48",
+    "question": "What comes after आ?",
+    "options": [
+      "ई",
+      "इ",
+      "अ",
+      "आ"
+    ],
+    "correctAnswer": "इ",
+    "explanation": "इ follows आ."
+  },
+  {
+    "id": "g1-hindi-49",
+    "question": "What comes after आ?",
+    "options": [
+      "ई",
+      "इ",
+      "अ",
+      "आ"
+    ],
+    "correctAnswer": "इ",
+    "explanation": "इ follows आ."
+  },
+  {
+    "id": "g1-hindi-50",
+    "question": "What comes after त?",
+    "options": [
+      "थ",
+      "द",
+      "त",
+      "ण"
+    ],
+    "correctAnswer": "थ",
+    "explanation": "थ follows त."
+  },
+  {
+    "id": "g1-hindi-51",
+    "question": "What comes after ई?",
+    "options": [
+      "उ",
+      "ऊ",
+      "इ",
+      "ई"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-52",
+    "question": "What comes after अ?",
+    "options": [
+      "क",
+      "अ",
+      "इ",
+      "आ"
+    ],
+    "correctAnswer": "आ",
+    "explanation": "आ follows अ."
+  },
+  {
+    "id": "g1-hindi-53",
+    "question": "What comes after ई?",
+    "options": [
+      "इ",
+      "ई",
+      "ऊ",
+      "उ"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-54",
+    "question": "What comes after थ?",
+    "options": [
+      "थ",
+      "त",
+      "द",
+      "ध"
+    ],
+    "correctAnswer": "द",
+    "explanation": "द follows थ."
+  },
+  {
+    "id": "g1-hindi-55",
+    "question": "What comes after अ?",
+    "options": [
+      "क",
+      "अ",
+      "इ",
+      "आ"
+    ],
+    "correctAnswer": "आ",
+    "explanation": "आ follows अ."
+  },
+  {
+    "id": "g1-hindi-56",
+    "question": "What comes after ष?",
+    "options": [
+      "श",
+      "ह",
+      "स",
+      "ष"
+    ],
+    "correctAnswer": "स",
+    "explanation": "स follows ष."
+  },
+  {
+    "id": "g1-hindi-57",
+    "question": "What comes after ण?",
+    "options": [
+      "ढ",
+      "ण",
+      "थ",
+      "त"
+    ],
+    "correctAnswer": "त",
+    "explanation": "त follows ण."
+  },
+  {
+    "id": "g1-hindi-58",
+    "question": "What comes after ण?",
+    "options": [
+      "ढ",
+      "त",
+      "थ",
+      "ण"
+    ],
+    "correctAnswer": "त",
+    "explanation": "त follows ण."
+  },
+  {
+    "id": "g1-hindi-59",
+    "question": "What comes after ऐ?",
+    "options": [
+      "ओ",
+      "औ",
+      "ऐ",
+      "ए"
+    ],
+    "correctAnswer": "ओ",
+    "explanation": "ओ follows ऐ."
+  },
+  {
+    "id": "g1-hindi-60",
+    "question": "What comes after ण?",
+    "options": [
+      "ण",
+      "ढ",
+      "थ",
+      "त"
+    ],
+    "correctAnswer": "त",
+    "explanation": "त follows ण."
+  },
+  {
+    "id": "g1-hindi-61",
+    "question": "What comes after ऐ?",
+    "options": [
+      "ओ",
+      "औ",
+      "ऐ",
+      "ए"
+    ],
+    "correctAnswer": "ओ",
+    "explanation": "ओ follows ऐ."
+  },
+  {
+    "id": "g1-hindi-62",
+    "question": "What comes after स?",
+    "options": [
+      "ष",
+      "क्ष",
+      "ह",
+      "स"
+    ],
+    "correctAnswer": "ह",
+    "explanation": "ह follows स."
+  },
+  {
+    "id": "g1-hindi-63",
+    "question": "What comes after उ?",
+    "options": [
+      "ऋ",
+      "ई",
+      "ऊ",
+      "उ"
+    ],
+    "correctAnswer": "ऊ",
+    "explanation": "ऊ follows उ."
+  },
+  {
+    "id": "g1-hindi-64",
+    "question": "What comes after ए?",
+    "options": [
+      "ओ",
+      "ए",
+      "ऋ",
+      "ऐ"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-65",
+    "question": "What comes after ओ?",
+    "options": [
+      "ओ",
+      "अं",
+      "ऐ",
+      "औ"
+    ],
+    "correctAnswer": "औ",
+    "explanation": "औ follows ओ."
+  },
+  {
+    "id": "g1-hindi-66",
+    "question": "What comes after छ?",
+    "options": [
+      "च",
+      "छ",
+      "झ",
+      "ज"
+    ],
+    "correctAnswer": "ज",
+    "explanation": "ज follows छ."
+  },
+  {
+    "id": "g1-hindi-67",
+    "question": "What comes after ए?",
+    "options": [
+      "ए",
+      "ऋ",
+      "ओ",
+      "ऐ"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-68",
+    "question": "What comes after थ?",
+    "options": [
+      "ध",
+      "थ",
+      "त",
+      "द"
+    ],
+    "correctAnswer": "द",
+    "explanation": "द follows थ."
+  },
+  {
+    "id": "g1-hindi-69",
+    "question": "What comes after भ?",
+    "options": [
+      "म",
+      "ब",
+      "भ",
+      "य"
+    ],
+    "correctAnswer": "म",
+    "explanation": "म follows भ."
+  },
+  {
+    "id": "g1-hindi-70",
+    "question": "What comes after त?",
+    "options": [
+      "ण",
+      "त",
+      "द",
+      "थ"
+    ],
+    "correctAnswer": "थ",
+    "explanation": "थ follows त."
+  },
+  {
+    "id": "g1-hindi-71",
+    "question": "What comes after व?",
+    "options": [
+      "ष",
+      "श",
+      "ल",
+      "व"
+    ],
+    "correctAnswer": "श",
+    "explanation": "श follows व."
+  },
+  {
+    "id": "g1-hindi-72",
+    "question": "What comes after औ?",
+    "options": [
+      "अं",
+      "औ",
+      "ओ",
+      "अः"
+    ],
+    "correctAnswer": "अं",
+    "explanation": "अं follows औ."
+  },
+  {
+    "id": "g1-hindi-73",
+    "question": "What comes after क?",
+    "options": [
+      "अः",
+      "क",
+      "ग",
+      "ख"
+    ],
+    "correctAnswer": "ख",
+    "explanation": "ख follows क."
+  },
+  {
+    "id": "g1-hindi-74",
+    "question": "What comes after इ?",
+    "options": [
+      "आ",
+      "इ",
+      "उ",
+      "ई"
+    ],
+    "correctAnswer": "ई",
+    "explanation": "ई follows इ."
+  },
+  {
+    "id": "g1-hindi-75",
+    "question": "What comes after स?",
+    "options": [
+      "ष",
+      "स",
+      "क्ष",
+      "ह"
+    ],
+    "correctAnswer": "ह",
+    "explanation": "ह follows स."
+  },
+  {
+    "id": "g1-hindi-76",
+    "question": "What comes after ओ?",
+    "options": [
+      "औ",
+      "अं",
+      "ओ",
+      "ऐ"
+    ],
+    "correctAnswer": "औ",
+    "explanation": "औ follows ओ."
+  },
+  {
+    "id": "g1-hindi-77",
+    "question": "What comes after औ?",
+    "options": [
+      "औ",
+      "ओ",
+      "अं",
+      "अः"
+    ],
+    "correctAnswer": "अं",
+    "explanation": "अं follows औ."
+  },
+  {
+    "id": "g1-hindi-78",
+    "question": "What comes after ठ?",
+    "options": [
+      "ड",
+      "ढ",
+      "ठ",
+      "ट"
+    ],
+    "correctAnswer": "ड",
+    "explanation": "ड follows ठ."
+  },
+  {
+    "id": "g1-hindi-79",
+    "question": "What comes after ह?",
+    "options": [
+      "क्ष",
+      "त्र",
+      "ह",
+      "स"
+    ],
+    "correctAnswer": "क्ष",
+    "explanation": "क्ष follows ह."
+  },
+  {
+    "id": "g1-hindi-80",
+    "question": "What comes after म?",
+    "options": [
+      "य",
+      "म",
+      "र",
+      "भ"
+    ],
+    "correctAnswer": "य",
+    "explanation": "य follows म."
+  },
+  {
+    "id": "g1-hindi-81",
+    "question": "What comes after भ?",
+    "options": [
+      "भ",
+      "य",
+      "म",
+      "ब"
+    ],
+    "correctAnswer": "म",
+    "explanation": "म follows भ."
+  },
+  {
+    "id": "g1-hindi-82",
+    "question": "What comes after ढ?",
+    "options": [
+      "ण",
+      "त",
+      "ढ",
+      "ड"
+    ],
+    "correctAnswer": "ण",
+    "explanation": "ण follows ढ."
+  },
+  {
+    "id": "g1-hindi-83",
+    "question": "What comes after ग?",
+    "options": [
+      "घ",
+      "ङ",
+      "ख",
+      "ग"
+    ],
+    "correctAnswer": "घ",
+    "explanation": "घ follows ग."
+  },
+  {
+    "id": "g1-hindi-84",
+    "question": "What comes after ओ?",
+    "options": [
+      "औ",
+      "अं",
+      "ऐ",
+      "ओ"
+    ],
+    "correctAnswer": "औ",
+    "explanation": "औ follows ओ."
+  },
+  {
+    "id": "g1-hindi-85",
+    "question": "What comes after ठ?",
+    "options": [
+      "ट",
+      "ढ",
+      "ठ",
+      "ड"
+    ],
+    "correctAnswer": "ड",
+    "explanation": "ड follows ठ."
+  },
+  {
+    "id": "g1-hindi-86",
+    "question": "What comes after घ?",
+    "options": [
+      "ङ",
+      "ग",
+      "च",
+      "घ"
+    ],
+    "correctAnswer": "ङ",
+    "explanation": "ङ follows घ."
+  },
+  {
+    "id": "g1-hindi-87",
+    "question": "What comes after त?",
+    "options": [
+      "द",
+      "ण",
+      "त",
+      "थ"
+    ],
+    "correctAnswer": "थ",
+    "explanation": "थ follows त."
+  },
+  {
+    "id": "g1-hindi-88",
+    "question": "What comes after श?",
+    "options": [
+      "श",
+      "स",
+      "ष",
+      "व"
+    ],
+    "correctAnswer": "ष",
+    "explanation": "ष follows श."
+  },
+  {
+    "id": "g1-hindi-89",
+    "question": "What comes after ई?",
+    "options": [
+      "उ",
+      "ऊ",
+      "ई",
+      "इ"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-90",
+    "question": "What comes after ज?",
+    "options": [
+      "ज",
+      "छ",
+      "ञ",
+      "झ"
+    ],
+    "correctAnswer": "झ",
+    "explanation": "झ follows ज."
+  },
+  {
+    "id": "g1-hindi-91",
+    "question": "What comes after इ?",
+    "options": [
+      "उ",
+      "आ",
+      "इ",
+      "ई"
+    ],
+    "correctAnswer": "ई",
+    "explanation": "ई follows इ."
+  },
+  {
+    "id": "g1-hindi-92",
+    "question": "What comes after ए?",
+    "options": [
+      "ऐ",
+      "ओ",
+      "ऋ",
+      "ए"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-93",
+    "question": "What comes after ऊ?",
+    "options": [
+      "उ",
+      "ऋ",
+      "ए",
+      "ऊ"
+    ],
+    "correctAnswer": "ऋ",
+    "explanation": "ऋ follows ऊ."
+  },
+  {
+    "id": "g1-hindi-94",
+    "question": "What comes after ष?",
+    "options": [
+      "ह",
+      "ष",
+      "स",
+      "श"
+    ],
+    "correctAnswer": "स",
+    "explanation": "स follows ष."
+  },
+  {
+    "id": "g1-hindi-95",
+    "question": "What comes after व?",
+    "options": [
+      "ल",
+      "व",
+      "ष",
+      "श"
+    ],
+    "correctAnswer": "श",
+    "explanation": "श follows व."
+  },
+  {
+    "id": "g1-hindi-96",
+    "question": "What comes after स?",
+    "options": [
+      "ष",
+      "स",
+      "ह",
+      "क्ष"
+    ],
+    "correctAnswer": "ह",
+    "explanation": "ह follows स."
+  },
+  {
+    "id": "g1-hindi-97",
+    "question": "What comes after म?",
+    "options": [
+      "य",
+      "र",
+      "म",
+      "भ"
+    ],
+    "correctAnswer": "य",
+    "explanation": "य follows म."
+  },
+  {
+    "id": "g1-hindi-98",
+    "question": "What comes after औ?",
+    "options": [
+      "अः",
+      "अं",
+      "ओ",
+      "औ"
+    ],
+    "correctAnswer": "अं",
+    "explanation": "अं follows औ."
+  },
+  {
+    "id": "g1-hindi-99",
+    "question": "What comes after श?",
+    "options": [
+      "स",
+      "व",
+      "ष",
+      "श"
+    ],
+    "correctAnswer": "ष",
+    "explanation": "ष follows श."
+  },
+  {
+    "id": "g1-hindi-100",
+    "question": "What comes after ढ?",
+    "options": [
+      "ढ",
+      "त",
+      "ड",
+      "ण"
+    ],
+    "correctAnswer": "ण",
+    "explanation": "ण follows ढ."
+  },
+  {
+    "id": "g1-hindi-101",
+    "question": "What comes after क्ष?",
+    "options": [
+      "ह",
+      "क्ष",
+      "ज्ञ",
+      "त्र"
+    ],
+    "correctAnswer": "त्र",
+    "explanation": "त्र follows क्ष."
+  },
+  {
+    "id": "g1-hindi-102",
+    "question": "What comes after स?",
+    "options": [
+      "ह",
+      "क्ष",
+      "स",
+      "ष"
+    ],
+    "correctAnswer": "ह",
+    "explanation": "ह follows स."
+  },
+  {
+    "id": "g1-hindi-103",
+    "question": "What comes after ए?",
+    "options": [
+      "ऐ",
+      "ऋ",
+      "ओ",
+      "ए"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-104",
+    "question": "What comes after त?",
+    "options": [
+      "थ",
+      "द",
+      "त",
+      "ण"
+    ],
+    "correctAnswer": "थ",
+    "explanation": "थ follows त."
+  },
+  {
+    "id": "g1-hindi-105",
+    "question": "What comes after आ?",
+    "options": [
+      "इ",
+      "ई",
+      "आ",
+      "अ"
+    ],
+    "correctAnswer": "इ",
+    "explanation": "इ follows आ."
+  },
+  {
+    "id": "g1-hindi-106",
+    "question": "What comes after ष?",
+    "options": [
+      "स",
+      "श",
+      "ह",
+      "ष"
+    ],
+    "correctAnswer": "स",
+    "explanation": "स follows ष."
+  },
+  {
+    "id": "g1-hindi-107",
+    "question": "What comes after ध?",
+    "options": [
+      "प",
+      "द",
+      "ध",
+      "न"
+    ],
+    "correctAnswer": "न",
+    "explanation": "न follows ध."
+  },
+  {
+    "id": "g1-hindi-108",
+    "question": "What comes after ज?",
+    "options": [
+      "झ",
+      "ञ",
+      "छ",
+      "ज"
+    ],
+    "correctAnswer": "झ",
+    "explanation": "झ follows ज."
+  },
+  {
+    "id": "g1-hindi-109",
+    "question": "What comes after त?",
+    "options": [
+      "त",
+      "द",
+      "ण",
+      "थ"
+    ],
+    "correctAnswer": "थ",
+    "explanation": "थ follows त."
+  },
+  {
+    "id": "g1-hindi-110",
+    "question": "What comes after ङ?",
+    "options": [
+      "घ",
+      "ङ",
+      "च",
+      "छ"
+    ],
+    "correctAnswer": "च",
+    "explanation": "च follows ङ."
+  },
+  {
+    "id": "g1-hindi-111",
+    "question": "What comes after ङ?",
+    "options": [
+      "घ",
+      "ङ",
+      "छ",
+      "च"
+    ],
+    "correctAnswer": "च",
+    "explanation": "च follows ङ."
+  },
+  {
+    "id": "g1-hindi-112",
+    "question": "What comes after य?",
+    "options": [
+      "र",
+      "ल",
+      "म",
+      "य"
+    ],
+    "correctAnswer": "र",
+    "explanation": "र follows य."
+  },
+  {
+    "id": "g1-hindi-113",
+    "question": "What comes after ट?",
+    "options": [
+      "ठ",
+      "ञ",
+      "ड",
+      "ट"
+    ],
+    "correctAnswer": "ठ",
+    "explanation": "ठ follows ट."
+  },
+  {
+    "id": "g1-hindi-114",
+    "question": "What comes after ऐ?",
+    "options": [
+      "ऐ",
+      "औ",
+      "ए",
+      "ओ"
+    ],
+    "correctAnswer": "ओ",
+    "explanation": "ओ follows ऐ."
+  },
+  {
+    "id": "g1-hindi-115",
+    "question": "What comes after च?",
+    "options": [
+      "ज",
+      "च",
+      "ङ",
+      "छ"
+    ],
+    "correctAnswer": "छ",
+    "explanation": "छ follows च."
+  },
+  {
+    "id": "g1-hindi-116",
+    "question": "What comes after र?",
+    "options": [
+      "र",
+      "व",
+      "य",
+      "ल"
+    ],
+    "correctAnswer": "ल",
+    "explanation": "ल follows र."
+  },
+  {
+    "id": "g1-hindi-117",
+    "question": "What comes after घ?",
+    "options": [
+      "घ",
+      "ग",
+      "ङ",
+      "च"
+    ],
+    "correctAnswer": "ङ",
+    "explanation": "ङ follows घ."
+  },
+  {
+    "id": "g1-hindi-118",
+    "question": "What comes after ई?",
+    "options": [
+      "उ",
+      "ऊ",
+      "इ",
+      "ई"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-119",
+    "question": "What comes after छ?",
+    "options": [
+      "छ",
+      "झ",
+      "च",
+      "ज"
+    ],
+    "correctAnswer": "ज",
+    "explanation": "ज follows छ."
+  },
+  {
+    "id": "g1-hindi-120",
+    "question": "What comes after ङ?",
+    "options": [
+      "च",
+      "ङ",
+      "घ",
+      "छ"
+    ],
+    "correctAnswer": "च",
+    "explanation": "च follows ङ."
+  },
+  {
+    "id": "g1-hindi-121",
+    "question": "What comes after फ?",
+    "options": [
+      "प",
+      "फ",
+      "भ",
+      "ब"
+    ],
+    "correctAnswer": "ब",
+    "explanation": "ब follows फ."
+  },
+  {
+    "id": "g1-hindi-122",
+    "question": "What comes after थ?",
+    "options": [
+      "द",
+      "ध",
+      "त",
+      "थ"
+    ],
+    "correctAnswer": "द",
+    "explanation": "द follows थ."
+  },
+  {
+    "id": "g1-hindi-123",
+    "question": "What comes after अं?",
+    "options": [
+      "अः",
+      "औ",
+      "क",
+      "अं"
+    ],
+    "correctAnswer": "अः",
+    "explanation": "अः follows अं."
+  },
+  {
+    "id": "g1-hindi-124",
+    "question": "What comes after ञ?",
+    "options": [
+      "ट",
+      "ठ",
+      "झ",
+      "ञ"
+    ],
+    "correctAnswer": "ट",
+    "explanation": "ट follows ञ."
+  },
+  {
+    "id": "g1-hindi-125",
+    "question": "What comes after य?",
+    "options": [
+      "र",
+      "ल",
+      "य",
+      "म"
+    ],
+    "correctAnswer": "र",
+    "explanation": "र follows य."
+  },
+  {
+    "id": "g1-hindi-126",
+    "question": "What comes after अः?",
+    "options": [
+      "क",
+      "ख",
+      "अः",
+      "अं"
+    ],
+    "correctAnswer": "क",
+    "explanation": "क follows अः."
+  },
+  {
+    "id": "g1-hindi-127",
+    "question": "What comes after ठ?",
+    "options": [
+      "ड",
+      "ढ",
+      "ट",
+      "ठ"
+    ],
+    "correctAnswer": "ड",
+    "explanation": "ड follows ठ."
+  },
+  {
+    "id": "g1-hindi-128",
+    "question": "What comes after द?",
+    "options": [
+      "न",
+      "ध",
+      "थ",
+      "द"
+    ],
+    "correctAnswer": "ध",
+    "explanation": "ध follows द."
+  },
+  {
+    "id": "g1-hindi-129",
+    "question": "What comes after ञ?",
+    "options": [
+      "ञ",
+      "ठ",
+      "झ",
+      "ट"
+    ],
+    "correctAnswer": "ट",
+    "explanation": "ट follows ञ."
+  },
+  {
+    "id": "g1-hindi-130",
+    "question": "What comes after ग?",
+    "options": [
+      "ङ",
+      "ग",
+      "ख",
+      "घ"
+    ],
+    "correctAnswer": "घ",
+    "explanation": "घ follows ग."
+  },
+  {
+    "id": "g1-hindi-131",
+    "question": "What comes after च?",
+    "options": [
+      "छ",
+      "च",
+      "ज",
+      "ङ"
+    ],
+    "correctAnswer": "छ",
+    "explanation": "छ follows च."
+  },
+  {
+    "id": "g1-hindi-132",
+    "question": "What comes after व?",
+    "options": [
+      "ल",
+      "व",
+      "ष",
+      "श"
+    ],
+    "correctAnswer": "श",
+    "explanation": "श follows व."
+  },
+  {
+    "id": "g1-hindi-133",
+    "question": "What comes after फ?",
+    "options": [
+      "प",
+      "ब",
+      "फ",
+      "भ"
+    ],
+    "correctAnswer": "ब",
+    "explanation": "ब follows फ."
+  },
+  {
+    "id": "g1-hindi-134",
+    "question": "What comes after ऊ?",
+    "options": [
+      "ऋ",
+      "ए",
+      "उ",
+      "ऊ"
+    ],
+    "correctAnswer": "ऋ",
+    "explanation": "ऋ follows ऊ."
+  },
+  {
+    "id": "g1-hindi-135",
+    "question": "What comes after ठ?",
+    "options": [
+      "ठ",
+      "ट",
+      "ड",
+      "ढ"
+    ],
+    "correctAnswer": "ड",
+    "explanation": "ड follows ठ."
+  },
+  {
+    "id": "g1-hindi-136",
+    "question": "What comes after घ?",
+    "options": [
+      "ङ",
+      "च",
+      "घ",
+      "ग"
+    ],
+    "correctAnswer": "ङ",
+    "explanation": "ङ follows घ."
+  },
+  {
+    "id": "g1-hindi-137",
+    "question": "What comes after भ?",
+    "options": [
+      "म",
+      "य",
+      "ब",
+      "भ"
+    ],
+    "correctAnswer": "म",
+    "explanation": "म follows भ."
+  },
+  {
+    "id": "g1-hindi-138",
+    "question": "What comes after ख?",
+    "options": [
+      "ग",
+      "घ",
+      "क",
+      "ख"
+    ],
+    "correctAnswer": "ग",
+    "explanation": "ग follows ख."
+  },
+  {
+    "id": "g1-hindi-139",
+    "question": "What comes after ई?",
+    "options": [
+      "ऊ",
+      "इ",
+      "उ",
+      "ई"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-140",
+    "question": "What comes after क्ष?",
+    "options": [
+      "ह",
+      "क्ष",
+      "ज्ञ",
+      "त्र"
+    ],
+    "correctAnswer": "त्र",
+    "explanation": "त्र follows क्ष."
+  },
+  {
+    "id": "g1-hindi-141",
+    "question": "What comes after क्ष?",
+    "options": [
+      "त्र",
+      "ज्ञ",
+      "क्ष",
+      "ह"
+    ],
+    "correctAnswer": "त्र",
+    "explanation": "त्र follows क्ष."
+  },
+  {
+    "id": "g1-hindi-142",
+    "question": "What comes after ई?",
+    "options": [
+      "उ",
+      "ऊ",
+      "इ",
+      "ई"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-143",
+    "question": "What comes after घ?",
+    "options": [
+      "ग",
+      "ङ",
+      "च",
+      "घ"
+    ],
+    "correctAnswer": "ङ",
+    "explanation": "ङ follows घ."
+  },
+  {
+    "id": "g1-hindi-144",
+    "question": "What comes after ऊ?",
+    "options": [
+      "ऋ",
+      "ए",
+      "उ",
+      "ऊ"
+    ],
+    "correctAnswer": "ऋ",
+    "explanation": "ऋ follows ऊ."
+  },
+  {
+    "id": "g1-hindi-145",
+    "question": "What comes after ए?",
+    "options": [
+      "ऐ",
+      "ऋ",
+      "ओ",
+      "ए"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-146",
+    "question": "What comes after व?",
+    "options": [
+      "ष",
+      "ल",
+      "व",
+      "श"
+    ],
+    "correctAnswer": "श",
+    "explanation": "श follows व."
+  },
+  {
+    "id": "g1-hindi-147",
+    "question": "What comes after च?",
+    "options": [
+      "ज",
+      "ङ",
+      "च",
+      "छ"
+    ],
+    "correctAnswer": "छ",
+    "explanation": "छ follows च."
+  },
+  {
+    "id": "g1-hindi-148",
+    "question": "What comes after घ?",
+    "options": [
+      "ङ",
+      "च",
+      "घ",
+      "ग"
+    ],
+    "correctAnswer": "ङ",
+    "explanation": "ङ follows घ."
+  },
+  {
+    "id": "g1-hindi-149",
+    "question": "What comes after ई?",
+    "options": [
+      "उ",
+      "ऊ",
+      "इ",
+      "ई"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-150",
+    "question": "What comes after व?",
+    "options": [
+      "ल",
+      "श",
+      "ष",
+      "व"
+    ],
+    "correctAnswer": "श",
+    "explanation": "श follows व."
+  },
+  {
+    "id": "g1-hindi-151",
+    "question": "What comes after घ?",
+    "options": [
+      "ग",
+      "ङ",
+      "च",
+      "घ"
+    ],
+    "correctAnswer": "ङ",
+    "explanation": "ङ follows घ."
+  },
+  {
+    "id": "g1-hindi-152",
+    "question": "What comes after द?",
+    "options": [
+      "थ",
+      "द",
+      "न",
+      "ध"
+    ],
+    "correctAnswer": "ध",
+    "explanation": "ध follows द."
+  },
+  {
+    "id": "g1-hindi-153",
+    "question": "What comes after क्ष?",
+    "options": [
+      "ह",
+      "क्ष",
+      "त्र",
+      "ज्ञ"
+    ],
+    "correctAnswer": "त्र",
+    "explanation": "त्र follows क्ष."
+  },
+  {
+    "id": "g1-hindi-154",
+    "question": "What comes after च?",
+    "options": [
+      "ङ",
+      "च",
+      "ज",
+      "छ"
+    ],
+    "correctAnswer": "छ",
+    "explanation": "छ follows च."
+  },
+  {
+    "id": "g1-hindi-155",
+    "question": "What comes after ह?",
+    "options": [
+      "क्ष",
+      "त्र",
+      "स",
+      "ह"
+    ],
+    "correctAnswer": "क्ष",
+    "explanation": "क्ष follows ह."
+  },
+  {
+    "id": "g1-hindi-156",
+    "question": "What comes after य?",
+    "options": [
+      "म",
+      "य",
+      "ल",
+      "र"
+    ],
+    "correctAnswer": "र",
+    "explanation": "र follows य."
+  },
+  {
+    "id": "g1-hindi-157",
+    "question": "What comes after श?",
+    "options": [
+      "व",
+      "स",
+      "ष",
+      "श"
+    ],
+    "correctAnswer": "ष",
+    "explanation": "ष follows श."
+  },
+  {
+    "id": "g1-hindi-158",
+    "question": "What comes after इ?",
+    "options": [
+      "ई",
+      "आ",
+      "उ",
+      "इ"
+    ],
+    "correctAnswer": "ई",
+    "explanation": "ई follows इ."
+  },
+  {
+    "id": "g1-hindi-159",
+    "question": "What comes after न?",
+    "options": [
+      "प",
+      "फ",
+      "न",
+      "ध"
+    ],
+    "correctAnswer": "प",
+    "explanation": "प follows न."
+  },
+  {
+    "id": "g1-hindi-160",
+    "question": "What comes after ए?",
+    "options": [
+      "ऐ",
+      "ओ",
+      "ए",
+      "ऋ"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-161",
+    "question": "What comes after च?",
+    "options": [
+      "च",
+      "ज",
+      "छ",
+      "ङ"
+    ],
+    "correctAnswer": "छ",
+    "explanation": "छ follows च."
+  },
+  {
+    "id": "g1-hindi-162",
+    "question": "What comes after ङ?",
+    "options": [
+      "छ",
+      "ङ",
+      "घ",
+      "च"
+    ],
+    "correctAnswer": "च",
+    "explanation": "च follows ङ."
+  },
+  {
+    "id": "g1-hindi-163",
+    "question": "What comes after ण?",
+    "options": [
+      "ढ",
+      "थ",
+      "त",
+      "ण"
+    ],
+    "correctAnswer": "त",
+    "explanation": "त follows ण."
+  },
+  {
+    "id": "g1-hindi-164",
+    "question": "What comes after क?",
+    "options": [
+      "ग",
+      "ख",
+      "अः",
+      "क"
+    ],
+    "correctAnswer": "ख",
+    "explanation": "ख follows क."
+  },
+  {
+    "id": "g1-hindi-165",
+    "question": "What comes after च?",
+    "options": [
+      "छ",
+      "ज",
+      "ङ",
+      "च"
+    ],
+    "correctAnswer": "छ",
+    "explanation": "छ follows च."
+  },
+  {
+    "id": "g1-hindi-166",
+    "question": "What comes after ध?",
+    "options": [
+      "द",
+      "प",
+      "ध",
+      "न"
+    ],
+    "correctAnswer": "न",
+    "explanation": "न follows ध."
+  },
+  {
+    "id": "g1-hindi-167",
+    "question": "What comes after ऐ?",
+    "options": [
+      "ऐ",
+      "ए",
+      "औ",
+      "ओ"
+    ],
+    "correctAnswer": "ओ",
+    "explanation": "ओ follows ऐ."
+  },
+  {
+    "id": "g1-hindi-168",
+    "question": "What comes after द?",
+    "options": [
+      "द",
+      "न",
+      "ध",
+      "थ"
+    ],
+    "correctAnswer": "ध",
+    "explanation": "ध follows द."
+  },
+  {
+    "id": "g1-hindi-169",
+    "question": "What comes after र?",
+    "options": [
+      "य",
+      "ल",
+      "व",
+      "र"
+    ],
+    "correctAnswer": "ल",
+    "explanation": "ल follows र."
+  },
+  {
+    "id": "g1-hindi-170",
+    "question": "What comes after घ?",
+    "options": [
+      "च",
+      "ङ",
+      "ग",
+      "घ"
+    ],
+    "correctAnswer": "ङ",
+    "explanation": "ङ follows घ."
+  },
+  {
+    "id": "g1-hindi-171",
+    "question": "What comes after व?",
+    "options": [
+      "ष",
+      "ल",
+      "श",
+      "व"
+    ],
+    "correctAnswer": "श",
+    "explanation": "श follows व."
+  },
+  {
+    "id": "g1-hindi-172",
+    "question": "What comes after अः?",
+    "options": [
+      "अः",
+      "क",
+      "ख",
+      "अं"
+    ],
+    "correctAnswer": "क",
+    "explanation": "क follows अः."
+  },
+  {
+    "id": "g1-hindi-173",
+    "question": "What comes after त?",
+    "options": [
+      "त",
+      "थ",
+      "द",
+      "ण"
+    ],
+    "correctAnswer": "थ",
+    "explanation": "थ follows त."
+  },
+  {
+    "id": "g1-hindi-174",
+    "question": "What comes after ब?",
+    "options": [
+      "फ",
+      "ब",
+      "म",
+      "भ"
+    ],
+    "correctAnswer": "भ",
+    "explanation": "भ follows ब."
+  },
+  {
+    "id": "g1-hindi-175",
+    "question": "What comes after अः?",
+    "options": [
+      "क",
+      "ख",
+      "अः",
+      "अं"
+    ],
+    "correctAnswer": "क",
+    "explanation": "क follows अः."
+  },
+  {
+    "id": "g1-hindi-176",
+    "question": "What comes after द?",
+    "options": [
+      "द",
+      "ध",
+      "न",
+      "थ"
+    ],
+    "correctAnswer": "ध",
+    "explanation": "ध follows द."
+  },
+  {
+    "id": "g1-hindi-177",
+    "question": "What comes after र?",
+    "options": [
+      "य",
+      "र",
+      "व",
+      "ल"
+    ],
+    "correctAnswer": "ल",
+    "explanation": "ल follows र."
+  },
+  {
+    "id": "g1-hindi-178",
+    "question": "What comes after म?",
+    "options": [
+      "र",
+      "य",
+      "भ",
+      "म"
+    ],
+    "correctAnswer": "य",
+    "explanation": "य follows म."
+  },
+  {
+    "id": "g1-hindi-179",
+    "question": "What comes after क?",
+    "options": [
+      "अः",
+      "क",
+      "ग",
+      "ख"
+    ],
+    "correctAnswer": "ख",
+    "explanation": "ख follows क."
+  },
+  {
+    "id": "g1-hindi-180",
+    "question": "What comes after झ?",
+    "options": [
+      "ट",
+      "झ",
+      "ज",
+      "ञ"
+    ],
+    "correctAnswer": "ञ",
+    "explanation": "ञ follows झ."
+  },
+  {
+    "id": "g1-hindi-181",
+    "question": "What comes after अं?",
+    "options": [
+      "क",
+      "अं",
+      "अः",
+      "औ"
+    ],
+    "correctAnswer": "अः",
+    "explanation": "अः follows अं."
+  },
+  {
+    "id": "g1-hindi-182",
+    "question": "What comes after ध?",
+    "options": [
+      "ध",
+      "प",
+      "न",
+      "द"
+    ],
+    "correctAnswer": "न",
+    "explanation": "न follows ध."
+  },
+  {
+    "id": "g1-hindi-183",
+    "question": "What comes after ई?",
+    "options": [
+      "उ",
+      "ऊ",
+      "ई",
+      "इ"
+    ],
+    "correctAnswer": "उ",
+    "explanation": "उ follows ई."
+  },
+  {
+    "id": "g1-hindi-184",
+    "question": "What comes after ड?",
+    "options": [
+      "ढ",
+      "ठ",
+      "ण",
+      "ड"
+    ],
+    "correctAnswer": "ढ",
+    "explanation": "ढ follows ड."
+  },
+  {
+    "id": "g1-hindi-185",
+    "question": "What comes after ग?",
+    "options": [
+      "ख",
+      "ग",
+      "ङ",
+      "घ"
+    ],
+    "correctAnswer": "घ",
+    "explanation": "घ follows ग."
+  },
+  {
+    "id": "g1-hindi-186",
+    "question": "What comes after थ?",
+    "options": [
+      "द",
+      "ध",
+      "त",
+      "थ"
+    ],
+    "correctAnswer": "द",
+    "explanation": "द follows थ."
+  },
+  {
+    "id": "g1-hindi-187",
+    "question": "What comes after ग?",
+    "options": [
+      "ग",
+      "ङ",
+      "ख",
+      "घ"
+    ],
+    "correctAnswer": "घ",
+    "explanation": "घ follows ग."
+  },
+  {
+    "id": "g1-hindi-188",
+    "question": "What comes after भ?",
+    "options": [
+      "भ",
+      "ब",
+      "म",
+      "य"
+    ],
+    "correctAnswer": "म",
+    "explanation": "म follows भ."
+  },
+  {
+    "id": "g1-hindi-189",
+    "question": "What comes after थ?",
+    "options": [
+      "थ",
+      "द",
+      "ध",
+      "त"
+    ],
+    "correctAnswer": "द",
+    "explanation": "द follows थ."
+  },
+  {
+    "id": "g1-hindi-190",
+    "question": "What comes after छ?",
+    "options": [
+      "च",
+      "छ",
+      "झ",
+      "ज"
+    ],
+    "correctAnswer": "ज",
+    "explanation": "ज follows छ."
+  },
+  {
+    "id": "g1-hindi-191",
+    "question": "What comes after ल?",
+    "options": [
+      "श",
+      "र",
+      "ल",
+      "व"
+    ],
+    "correctAnswer": "व",
+    "explanation": "व follows ल."
+  },
+  {
+    "id": "g1-hindi-192",
+    "question": "What comes after आ?",
+    "options": [
+      "अ",
+      "आ",
+      "ई",
+      "इ"
+    ],
+    "correctAnswer": "इ",
+    "explanation": "इ follows आ."
+  },
+  {
+    "id": "g1-hindi-193",
+    "question": "What comes after झ?",
+    "options": [
+      "झ",
+      "ट",
+      "ञ",
+      "ज"
+    ],
+    "correctAnswer": "ञ",
+    "explanation": "ञ follows झ."
+  },
+  {
+    "id": "g1-hindi-194",
+    "question": "What comes after झ?",
+    "options": [
+      "झ",
+      "ज",
+      "ट",
+      "ञ"
+    ],
+    "correctAnswer": "ञ",
+    "explanation": "ञ follows झ."
+  },
+  {
+    "id": "g1-hindi-195",
+    "question": "What comes after ङ?",
+    "options": [
+      "च",
+      "छ",
+      "ङ",
+      "घ"
+    ],
+    "correctAnswer": "च",
+    "explanation": "च follows ङ."
+  },
+  {
+    "id": "g1-hindi-196",
+    "question": "What comes after श?",
+    "options": [
+      "ष",
+      "स",
+      "श",
+      "व"
+    ],
+    "correctAnswer": "ष",
+    "explanation": "ष follows श."
+  },
+  {
+    "id": "g1-hindi-197",
+    "question": "What comes after य?",
+    "options": [
+      "र",
+      "ल",
+      "य",
+      "म"
+    ],
+    "correctAnswer": "र",
+    "explanation": "र follows य."
+  },
+  {
+    "id": "g1-hindi-198",
+    "question": "What comes after ए?",
+    "options": [
+      "ऋ",
+      "ऐ",
+      "ओ",
+      "ए"
+    ],
+    "correctAnswer": "ऐ",
+    "explanation": "ऐ follows ए."
+  },
+  {
+    "id": "g1-hindi-199",
+    "question": "What comes after थ?",
+    "options": [
+      "त",
+      "थ",
+      "ध",
+      "द"
+    ],
+    "correctAnswer": "द",
+    "explanation": "द follows थ."
+  }
+]
